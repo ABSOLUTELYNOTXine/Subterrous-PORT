@@ -261,7 +261,7 @@ public class STBlockFamilyCreator {
 
     public STBlockFamilyCreator fenceGate(WoodType woodType) {
         Supplier<Block> block = registerBlock(name + "_fence_gate",
-                () -> new FenceGateBlock(woodType, properties.get()));
+                () -> new FenceGateBlock(properties.get(), woodType));
         FENCE_GATES.add(block);
         return this;
     }
@@ -344,7 +344,7 @@ public class STBlockFamilyCreator {
 
     public STBlockFamilyCreator leaves(SoundType sounds, boolean tint) {
         Supplier<Block> block = registerBlock(name + "_leaves", Mineables.HOE, MinMiningToolTier.NONE,
-                () -> new LeavesBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_LEAVES).sound(sounds)));
+                () -> new LeavesBlock(BlockBehaviour.Properties.copy(Blocks.OAK_LEAVES).sound(sounds)));
         LEAVES.add(block);
         if (tint) FOLIAGE_TINTED.add(block);
         return this;
@@ -360,7 +360,7 @@ public class STBlockFamilyCreator {
         Supplier<Block> block = registerBlock(leafName + "_" + name + "_leaves",
                 Mineables.HOE,
                 MinMiningToolTier.NONE,
-                () -> new LeavesBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_LEAVES)
+                () -> new LeavesBlock(BlockBehaviour.Properties.copy(Blocks.OAK_LEAVES)
                         .sound(sounds).mapColor(mapColor)));
         LEAVES.add(block);
         if (flowering) FLOWERS.add(block);
