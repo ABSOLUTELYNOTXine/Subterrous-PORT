@@ -1,6 +1,5 @@
 package net.hecco.subterrous.definition.block;
 
-import com.mojang.serialization.MapCodec;
 import net.hecco.subterrous.registry.content.STItems;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
@@ -27,8 +26,6 @@ public class RootFruitBlock extends BushBlock implements BonemealableBlock {
 
     public static final IntegerProperty AGE = BlockStateProperties.AGE_3;
     public static final DirectionProperty FACING = BlockStateProperties.FACING;
-
-    public static final MapCodec<RootFruitBlock> CODEC = RootFruitBlock.simpleCodec(RootFruitBlock::new);
 
     public static final VoxelShape[] UP_SHAPES = new VoxelShape[]{
             Block.box(6, 0, 6, 10, 4, 10),
@@ -86,11 +83,6 @@ public class RootFruitBlock extends BushBlock implements BonemealableBlock {
     }
 
     @Override
-    protected MapCodec<? extends BushBlock> codec() {
-        return CODEC;
-    }
-
-    @Override
     protected void createBlockStateDefinition(StateDefinition.Builder<Block, BlockState> builder) {
         builder.add(AGE, FACING);
     }
@@ -99,7 +91,6 @@ public class RootFruitBlock extends BushBlock implements BonemealableBlock {
     protected BlockState updateShape(BlockState state, Direction direction, BlockState neighborState, LevelAccessor world, BlockPos pos, BlockPos neighborPos) {
         return world.getBlockState(pos.relative(state.getValue(FACING).getOpposite())).isFaceSturdy(world, pos.relative(state.getValue(FACING).getOpposite()), state.getValue(FACING)) ? state : Blocks.AIR.defaultBlockState();
     }
-
 
     @Override
     public void randomTick(BlockState state, ServerLevel world, BlockPos pos, RandomSource random) {
