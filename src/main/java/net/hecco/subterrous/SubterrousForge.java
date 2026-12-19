@@ -1,6 +1,8 @@
 package net.hecco.subterrous;
 
+import net.hecco.subterrous.registry.STRegistries;
 import net.minecraftforge.fml.common.Mod;
+import net.minecraftforge.fml.javafmlmod.FMLJavaModLoadingContext;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
@@ -10,6 +12,7 @@ public final class SubterrousForge {
     public static final Logger LOGGER = LoggerFactory.getLogger("Subterrous");
 
     public SubterrousForge() {
-        LOGGER.info("Subterrous Forge 1.20.1 bootstrap loaded");
+        STRegistries.registerAll(FMLJavaModLoadingContext.get().getModEventBus());
+        LOGGER.info("Subterrous Forge 1.20.1 No-Lib bootstrap loaded");
     }
 }
