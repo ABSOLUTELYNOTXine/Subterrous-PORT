@@ -40,7 +40,7 @@ Each group must compile before the next group is added. Do not mark a subsystem 
 
 ## No-Lib policy and dependency audit
 
-- **NexusLib is intentionally not used.** It is absent from the Forge target dependencies and has been removed from the reference MultiLoader Gradle dependency declarations. Do not re-add a NexusLib JAR.
+- **NexusLib is intentionally not used by the root Forge 1.20.1 target.** The root `build.gradle` has no NexusLib dependency, and the root `settings.gradle` does not include the copied MultiLoader projects. The upstream reference files `common/build.gradle` and `neoforge/build.gradle` still contain their original NexusLib declarations; they are reference-only and are not part of the target build. Do not add NexusLib to the root Forge dependency graph.
 - Replace only the library functionality Subterrous actually calls with small, local Forge 1.20.1 implementations. The first local foundation is `STRegistries`; the remaining areas are listed below.
 - Optional third-party integrations (JEI, Sodium, Farmer's Delight, Bountiful Fares, Caverns & Chasms, etc.) must be isolated. The base mod must launch without them.
 - **Lithostitched:** the upstream NeoForge metadata declares it as required. Audit actual worldgen usage before deciding whether to port the behavior internally or make the integration optional. Do not assume a Forge 1.20.1 artifact exists.
@@ -59,6 +59,20 @@ Each group must compile before the next group is added. Do not mark a subsystem 
 
 The port must not retain `net.hecco.nexuslib` imports in its Forge source set. The original `common/`, `fabric/`, and `neoforge/` trees remain reference material only.
 
+
+## Current no-lib target state
+
+The root Forge source set contains local compatibility foundations rather than a NexusLib dependency:
+
+- `STRegistries`: Forge DeferredRegister-backed registry entry points.
+- `STBlockFamilyCreator`: local block-family construction and tag bookkeeping.
+- `Mineables` and `MinMiningToolTier`: local mining-category metadata.
+- `STPlatform`: Forge mod-presence and development-environment checks.
+- `STNetwork`: Forge 1.20.1 SimpleChannel wrapper.
+- `STItemData`: NBT-backed item data helpers for the pre-Data-Components target.
+- `STSounds`, `STParticles`, and `STMath`: local content and utility foundations.
+
+These are infrastructure pieces, not proof that all Subterrous content has been ported. Each copied gameplay class still needs its 1.20.1 API migration, local-library call-site replacement, and build/runtime verification. The original MultiLoader source trees remain references and are not compiled by the root Forge build.
 
 ## NexusLib call-site inventory
 
