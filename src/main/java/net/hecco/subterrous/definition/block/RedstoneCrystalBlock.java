@@ -1,6 +1,5 @@
 package net.hecco.subterrous.definition.block;
 
-import com.mojang.serialization.MapCodec;
 import net.hecco.subterrous.platform.Services;
 import net.hecco.subterrous.registry.content.STBlocks;
 import net.hecco.subterrous.registry.content.STParticles;
@@ -26,11 +25,6 @@ public class RedstoneCrystalBlock extends Block {
     public RedstoneCrystalBlock(Properties settings) {
         super(settings);
         this.registerDefaultState(this.getStateDefinition().any().setValue(FACING, Direction.UP).setValue(PULSE_POWER, 0));
-    }
-
-    @Override
-    protected MapCodec<? extends DirectionalBlock> codec() {
-        return null;
     }
 
     @Override
