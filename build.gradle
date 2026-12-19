@@ -115,3 +115,29 @@ tasks.named('jar').configure {
     }
     finalizedBy 'reobfJar'
 }
+
+
+tasks.register('verifyNoLib') {
+    group = 'verification'
+    description = 'Ensures the Forge target source set has no NexusLib dependency.'
+
+    doLast {
+        def sourceFiles = fileTree('src/main/java') {
+            include '**/*.java'
+        }
+        def offenders = sourceFiles.findAll { file ->
+            file.getText('UTF-8').contains('net.hecco.nexuslib')
+        }
+
+        if (!offenders.isEmpty()) {
+            throw new GradleException(
+                'NexusLib imports are forbidden in the Forge target source set: ' +
+                offenders.collect { project.relativePath(it) }.join(', ')
+            )
+        }
+    }
+}
+
+tasks.named('check') {
+    dependsOn tasks.named('verifyNoLib')
+}
