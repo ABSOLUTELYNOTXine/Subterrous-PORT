@@ -8,20 +8,12 @@ repositories {
 }
 
 dependencies {
-//    implementation files(rootProject.file("_dependencies/nexuslib-neoforge-1.21.1-${nexuslib_version}.jar"))
-//    implementation files(rootProject.file("_dependencies/biolith-neoforge-3.0.14.jar"))
-    implementation("curse.maven:nexuslib-1279113:10400058")
-
-    //JEI
     compileOnlyApi ("curse.maven:jei-238222:7420587")
-
-    //Sodium compatibility
     compileOnly("curse.maven:sodium-394468:6382651")
 }
 
 neoForge {
     neoFormVersion = neo_form_version
-    // Automatically enable AccessTransformers if the file exists
     def at = file('src/main/resources/META-INF/accesstransformer.cfg')
     if (at.exists()) {
         accessTransformers.from(at.absolutePath)
@@ -34,7 +26,6 @@ neoForge {
 
 dependencies {
     compileOnly group: 'org.spongepowered', name: 'mixin', version: '0.8.5'
-    // fabric and neoforge both bundle mixinextras, so it is safe to use it in common
     compileOnly group: 'io.github.llamalad7', name: 'mixinextras-common', version: '0.3.5'
     annotationProcessor group: 'io.github.llamalad7', name: 'mixinextras-common', version: '0.3.5'
 }
@@ -54,4 +45,3 @@ artifacts {
     commonJava sourceSets.main.java.sourceDirectories.singleFile
     commonResources sourceSets.main.resources.sourceDirectories.singleFile
 }
-
