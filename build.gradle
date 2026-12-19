@@ -20,7 +20,7 @@ minecraft {
     copyIdeResources = true
 
     runs {
-        configureEach {
+        client {
             workingDirectory project.file('run')
             property 'forge.logging.markers', 'REGISTRIES'
             property 'forge.logging.console.level', 'info'
@@ -31,11 +31,16 @@ minecraft {
             }
         }
 
-        client {
-        }
-
         server {
+            workingDirectory project.file('run')
+            property 'forge.logging.markers', 'REGISTRIES'
+            property 'forge.logging.console.level', 'info'
             args '--nogui'
+            mods {
+                subterrous {
+                    source sourceSets.main
+                }
+            }
         }
     }
 }
@@ -60,7 +65,7 @@ dependencies {
     minecraft "net.minecraftforge:forge:${minecraft_version}-${forge_version}"
 }
 
-tasks.named('processResources', ProcessResources).configure {
+tasks.named('processResources').configure {
     inputs.property 'version', project.version
     inputs.property 'mod_id', mod_id
     inputs.property 'mod_name', mod_name
@@ -83,11 +88,9 @@ tasks.named('processResources', ProcessResources).configure {
     }
 
     from('common/src/main/resources') {
-        exclude 'META-INF/**'
-        exclude 'data/**'
-        exclude 'pack.mcmeta'
-        exclude '**/*.mixins.json'
-        exclude '**/*.accesswidener'
+        include 'assets/**'
+        include 'resourcepacks/**'
+        include 'subterrous.png'
     }
 
     from('common/src/main/generated') {
@@ -99,14 +102,14 @@ tasks.named('processResources', ProcessResources).configure {
     }
 }
 
-tasks.named('jar', Jar).configure {
+tasks.named('jar').configure {
     manifest {
         attributes([
             'Specification-Title'     : mod_name,
             'Specification-Vendor'    : mod_authors,
             'Specification-Version'   : '1',
             'Implementation-Title'    : project.name,
-            'Implementation-Version'  : project.jar.archiveVersion,
+            'Implementation-Version'  : project.version,
             'Implementation-Vendor'   : mod_authors
         ])
     }
