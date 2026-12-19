@@ -1,6 +1,5 @@
 package net.hecco.subterrous.definition.block;
 
-import com.mojang.serialization.MapCodec;
 import net.hecco.subterrous.registry.content.STBlocks;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
@@ -12,13 +11,9 @@ import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.material.Fluids;
 
 public class BuddingCitrineBlock extends CitrineBlock {
-    public static final MapCodec<BuddingCitrineBlock> CODEC = simpleCodec(BuddingCitrineBlock::new);
     public static final int GROW_CHANCE = 5;
     private static final Direction[] DIRECTIONS = Direction.values();
 
-    public MapCodec<BuddingCitrineBlock> codec() {
-        return CODEC;
-    }
     public BuddingCitrineBlock(Properties settings) {
         super(settings);
     }
