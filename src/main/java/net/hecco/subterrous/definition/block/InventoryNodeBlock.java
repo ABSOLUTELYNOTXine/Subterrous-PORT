@@ -1,6 +1,5 @@
 package net.hecco.subterrous.definition.block;
 
-import com.mojang.serialization.MapCodec;
 import net.hecco.subterrous.registry.content.STParticles;
 import net.hecco.subterrous.registry.misc.STTags;
 import net.minecraft.core.BlockPos;
@@ -222,8 +221,4 @@ public class InventoryNodeBlock extends FaceAttachedHorizontalDirectionalBlock {
         builder.add(FACE, FACING, POWERED, LOWER);
     }
 
-    @Override
-    protected MapCodec<? extends FaceAttachedHorizontalDirectionalBlock> codec() {
-        return null;
-    }
 }
