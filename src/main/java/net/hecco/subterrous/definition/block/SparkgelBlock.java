@@ -1,6 +1,5 @@
 package net.hecco.subterrous.definition.block;
 
-import com.mojang.serialization.MapCodec;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.world.entity.Entity;
@@ -25,11 +24,6 @@ public class SparkgelBlock extends FaceAttachedHorizontalDirectionalBlock {
     }
 
     @Override
-    protected MapCodec<? extends FaceAttachedHorizontalDirectionalBlock> codec() {
-        return simpleCodec(SparkgelBlock::new);
-    }
-
-    @Override
     protected boolean canSurvive(BlockState state, LevelReader level, BlockPos pos) {
         return true;
     }
@@ -43,7 +37,6 @@ public class SparkgelBlock extends FaceAttachedHorizontalDirectionalBlock {
     protected boolean skipRendering(BlockState state, BlockState adjacentBlockState, Direction side) {
         return false;
     }
-
 
     @Override
     public void fallOn(Level level, BlockState state, BlockPos pos, Entity entity, float fallDistance) {
