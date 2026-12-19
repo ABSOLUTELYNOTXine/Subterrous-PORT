@@ -57,12 +57,6 @@ public final class STNetwork {
     }
 
     public static void sendToAllInChunk(ServerLevel level, BlockPos position, Object message) {
-        CHANNEL.send(PacketDistributor.NEAR.with(() -> new PacketDistributor.TargetPoint(
-                position.getX() + 0.5,
-                position.getY() + 0.5,
-                position.getZ() + 0.5,
-                0.0,
-                level.dimension()
-        )), message);
+        sendToTrackingChunk(level, position, message);
     }
 }
