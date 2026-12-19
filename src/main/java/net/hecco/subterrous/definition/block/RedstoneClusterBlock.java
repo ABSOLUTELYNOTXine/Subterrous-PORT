@@ -1,6 +1,5 @@
 package net.hecco.subterrous.definition.block;
 
-import com.mojang.serialization.MapCodec;
 import net.hecco.subterrous.definition.effect.RedFeverEffect;
 import net.hecco.subterrous.platform.Services;
 import net.hecco.subterrous.registry.content.STBlocks;
@@ -48,11 +47,6 @@ public class RedstoneClusterBlock extends Block {
     public RedstoneClusterBlock(Properties settings) {
         super(settings);
         this.registerDefaultState(this.getStateDefinition().any().setValue(FACE, Direction.UP).setValue(PULSING, false));
-    }
-
-    @Override
-    protected MapCodec<? extends BaseEntityBlock> codec() {
-        return null;
     }
 
     @Override
