@@ -1,0 +1,3 @@
+[submodule "upstream/Subterrous"]
+	path = upstream/Subterrous
+	url = https://github.com/Heccology/Subterrous.git
