@@ -10,7 +10,7 @@ import net.minecraft.util.valueproviders.UniformInt;
 import net.minecraft.world.item.DyeColor;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
-import net.minecraft.world.level.block.ColoredFallingBlock;
+import net.minecraft.world.level.block.SandBlock;
 import net.minecraft.world.level.block.DropExperienceBlock;
 import net.minecraft.world.level.block.DoorBlock;
 import net.minecraft.world.level.block.RotatedPillarBlock;
@@ -37,15 +37,19 @@ public final class STBlocks {
     public static final Supplier<Block> MARL = registerBlock("marl", Mineables.SHOVEL,
             () -> new Block(BlockBehaviour.Properties.copy(Blocks.CLAY).strength(0.8F)));
     public static final Supplier<Block> GRUS = registerBlock("grus", Mineables.SHOVEL,
-            () -> new ColoredFallingBlock(-9542316,
+            () -> new SandBlock(-9542316,
                     BlockBehaviour.Properties.copy(Blocks.GRAVEL).mapColor(MapColor.TERRACOTTA_BROWN)));
 
     public static final Supplier<Block> WOLFRAM_ORE = registerBlock("wolfram_ore", Mineables.PICKAXE, MinMiningToolTier.IRON,
-            () -> new DropExperienceBlock(UniformInt.of(3, 7),
-                    BlockBehaviour.Properties.copy(Blocks.IRON_ORE).strength(3.0F, 3.0F)));
+            () -> new DropExperienceBlock(
+                    BlockBehaviour.Properties.copy(Blocks.IRON_ORE).strength(3.0F, 3.0F),
+                    UniformInt.of(3, 7)
+            ));
     public static final Supplier<Block> DEEPSLATE_WOLFRAM_ORE = registerBlock("deepslate_wolfram_ore", Mineables.PICKAXE, MinMiningToolTier.IRON,
-            () -> new DropExperienceBlock(UniformInt.of(3, 7),
-                    BlockBehaviour.Properties.copy(Blocks.DEEPSLATE_IRON_ORE).strength(4.5F, 3.0F)));
+            () -> new DropExperienceBlock(
+                    BlockBehaviour.Properties.copy(Blocks.DEEPSLATE_IRON_ORE).strength(4.5F, 3.0F),
+                    UniformInt.of(3, 7)
+            ));
     public static final Supplier<Block> RAW_WOLFRAM_BLOCK = registerBlock("raw_wolfram_block", Mineables.PICKAXE, MinMiningToolTier.IRON,
             () -> new Block(BlockBehaviour.Properties.copy(Blocks.RAW_IRON_BLOCK)
                     .mapColor(MapColor.GLOW_LICHEN).strength(7.0F, 200.0F).pushReaction(PushReaction.BLOCK)));
