@@ -38,11 +38,26 @@ Each group must compile before the next group is added. Do not mark a subsystem 
 - **World generation:** port biome modifiers and codecs to the Forge 1.20.1 data/registry model. Keep 1.21.1 worldgen JSON out of the runtime resources until each schema is checked.
 - **Mixins/access transformers:** verify every target class, method descriptor and injection point against 1.20.1. The 1.21.1 configs are references, not drop-in files.
 
-## Dependency blockers
+## No-Lib policy and dependency audit
 
-- **NexusLib:** upstream currently publishes 1.21/1.21.1 builds for Fabric and NeoForge, not a Forge 1.20.1 artifact. Do not add the 1.21.1 JAR to this build. Audit the actual Subterrous call sites, then port only the required library APIs into a local compatibility package or replace them with small Forge-native helpers.
-- **Lithostitched:** it is declared as a required NeoForge-side dependency in the original metadata. Verify whether its required behavior is used by Subterrous and whether a Forge 1.20.1 equivalent exists before adding a dependency.
-- JEI and Sodium integrations are optional. They must not prevent the base mod from compiling or launching without those mods.
+- **NexusLib is intentionally not used.** It is absent from the Forge target dependencies and has been removed from the reference MultiLoader Gradle dependency declarations. Do not re-add a NexusLib JAR.
+- Replace only the library functionality Subterrous actually calls with small, local Forge 1.20.1 implementations. The first local foundation is `STRegistries`; the remaining areas are listed below.
+- Optional third-party integrations (JEI, Sodium, Farmer's Delight, Bountiful Fares, Caverns & Chasms, etc.) must be isolated. The base mod must launch without them.
+- **Lithostitched:** the upstream NeoForge metadata declares it as required. Audit actual worldgen usage before deciding whether to port the behavior internally or make the integration optional. Do not assume a Forge 1.20.1 artifact exists.
+
+### NexusLib functionality to replace locally
+
+1. Registry helpers: blocks/items/block items, entities, block entities, sounds, particles, effects, POIs, recipe serializers, structures, features, criteria and creative tabs.
+2. Platform detection: Forge `ModList` and `FMLEnvironment`/`FMLLoader` checks.
+3. Networking: replace payload helpers with Forge 1.20.1 `SimpleChannel` messages and explicit `FriendlyByteBuf` codecs.
+4. Block-family generation: implement only the stairs/slabs/walls/doors/trapdoors/fences/wood families and mineable-tag bookkeeping actually used by Subterrous.
+5. Tool actions, dripstone conversions, fluid interactions, fuel registration and resource-pack registration through Forge events and registries.
+6. Client rendering: cutout/translucent render-layer assignment, model bake hooks, item property overrides, shader/fog hooks and selected-item tooltip behaviour.
+7. Compatibility manager: replace with isolated optional integrations guarded by `ModList`; no general dependency framework is required.
+8. Feature replacement and palette/template matrix hooks: port the behavior locally only where Subterrous uses it; otherwise remove dead hooks without changing default world generation.
+9. Data components: Minecraft 1.20.1 has no 1.21 item Data Component API. Migrate each used value to namespaced ItemStack NBT (or a Forge capability only where data sharing requires it), with explicit serialization and client/server sync.
+
+The port must not retain `net.hecco.nexuslib` imports in its Forge source set. The original `common/`, `fabric/`, and `neoforge/` trees remain reference material only.
 
 
 ## NexusLib call-site inventory
