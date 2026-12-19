@@ -1,6 +1,5 @@
 package net.hecco.subterrous.definition.block;
 
-import com.mojang.serialization.MapCodec;
 import net.hecco.subterrous.Subterrous;
 import net.hecco.subterrous.definition.entity.erythmite.Erythmite;
 import net.hecco.subterrous.registry.content.STBiomes;
@@ -40,7 +39,6 @@ import org.jetbrains.annotations.Nullable;
 import static net.hecco.subterrous.definition.block.RedstoneHeartBlock.RADIUS;
 
 public class ErythmiteEggsBlock extends DirectionalBlock {
-    public static final MapCodec<ErythmiteEggsBlock> CODEC = simpleCodec(ErythmiteEggsBlock::new);
     public static final IntegerProperty AGE = IntegerProperty.create("age", 0, 3);
     public static final BooleanProperty POWERED = BlockStateProperties.POWERED;
 
@@ -58,11 +56,6 @@ public class ErythmiteEggsBlock extends DirectionalBlock {
                 .setValue(AGE, 0)
                 .setValue(POWERED, false)
         );
-    }
-
-    @Override
-    protected MapCodec<? extends DirectionalBlock> codec() {
-        return CODEC;
     }
 
     @Override
