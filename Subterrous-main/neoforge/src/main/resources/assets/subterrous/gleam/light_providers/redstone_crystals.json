@@ -1,0 +1,11 @@
+{
+  "emitters": [
+    "subterrous:redstone_cluster"
+  ],
+  "light_properties": {
+    "encoding": "hex",
+    "hex": "#D30000",
+    "radius": 1.5,
+    "intensity": 0.8
+  }
+}

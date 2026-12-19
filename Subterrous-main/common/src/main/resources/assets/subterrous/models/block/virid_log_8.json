@@ -1,0 +1,12 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "particle": "subterrous:block/virid_log",
+    "down": "subterrous:block/virid_log_top",
+    "up": "subterrous:block/virid_log_top",
+    "north": "subterrous:block/virid_log_hollow_4",
+    "east": "subterrous:block/virid_log",
+    "south": "subterrous:block/virid_log_hollow_2",
+    "west": "subterrous:block/virid_log"
+  }
+}

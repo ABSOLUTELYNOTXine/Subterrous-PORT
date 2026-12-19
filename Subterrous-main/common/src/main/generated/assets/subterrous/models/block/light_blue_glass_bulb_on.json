@@ -1,0 +1,6 @@
+{
+  "parent": "subterrous:block/template_glass_bulb_on",
+  "textures": {
+    "texture": "subterrous:block/glass_bulb/light_blue_on"
+  }
+}

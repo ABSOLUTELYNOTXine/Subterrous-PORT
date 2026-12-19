@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "redstone_crust",
+  "key": {
+    "#": {
+      "item": "minecraft:stone"
+    },
+    "B": {
+      "item": "subterrous:redstone_buds"
+    }
+  },
+  "pattern": [
+    "B",
+    "#"
+  ],
+  "result": {
+    "count": 1,
+    "id": "subterrous:redstone_crust"
+  }
+}

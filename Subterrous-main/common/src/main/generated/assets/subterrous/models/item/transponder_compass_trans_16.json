@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "subterrous:item/transponder_compass_trans_16",
+    "layer1": "subterrous:item/transponder_compass_overlay"
+  }
+}

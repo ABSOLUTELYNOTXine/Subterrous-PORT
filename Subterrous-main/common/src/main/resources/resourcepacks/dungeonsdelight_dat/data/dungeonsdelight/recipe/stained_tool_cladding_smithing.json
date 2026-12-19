@@ -1,0 +1,12 @@
+{
+  "type": "subterrous:cladding",
+  "addition": {
+    "item": "dungeonsdelight:stained_scrap"
+  },
+  "base": {
+    "tag": "subterrous:claddable_tools"
+  },
+  "template": {
+    "item": "subterrous:tool_cladding_smithing_template"
+  }
+}

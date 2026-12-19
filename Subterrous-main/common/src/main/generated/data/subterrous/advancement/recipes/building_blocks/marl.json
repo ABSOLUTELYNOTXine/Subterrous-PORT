@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_marl_ball": {
+      "conditions": {
+        "items": [
+          {
+            "items": "subterrous:marl_ball"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "subterrous:marl"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_marl_ball"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "subterrous:marl"
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "namespace": "caverns_and_chasms",
+  "asset_name": "spinel",
+  "description": {
+    "color": "#bc5186",
+    "translate": "cladding_material.caverns_and_chasms.spinel"
+  },
+  "ingredient": "caverns_and_chasms:spinel",
+  "effects": {
+    "subterrous:particle_effect": {
+      "type": "caverns_and_chasms:mime_energy"
+    },
+    "subterrous:interact_sound": {
+      "sound_id": "caverns_and_chasms:block.spinel.step"
+    }
+  }
+}
+
+

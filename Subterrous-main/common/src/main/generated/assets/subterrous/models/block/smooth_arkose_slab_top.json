@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab_top",
+  "textures": {
+    "bottom": "subterrous:block/arkose_top",
+    "side": "subterrous:block/arkose_top",
+    "top": "subterrous:block/arkose_top"
+  }
+}

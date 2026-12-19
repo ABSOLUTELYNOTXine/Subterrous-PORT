@@ -1,0 +1,6 @@
+{
+  "parent": "subterrous:block/template_crystal_torch_wall",
+  "textures": {
+    "torch": "caverns_and_chasms:block/spinel_torch"
+  }
+}

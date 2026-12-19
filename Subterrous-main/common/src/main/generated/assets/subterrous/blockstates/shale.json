@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "subterrous:block/shale_1"
+      },
+      {
+        "model": "subterrous:block/shale_2"
+      },
+      {
+        "model": "subterrous:block/shale_3"
+      }
+    ]
+  }
+}

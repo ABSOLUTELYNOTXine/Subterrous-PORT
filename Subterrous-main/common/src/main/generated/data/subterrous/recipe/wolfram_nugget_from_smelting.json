@@ -1,0 +1,38 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "cookingtime": 200,
+  "experience": 0.1,
+  "ingredient": [
+    {
+      "item": "subterrous:wolfram_pickaxe"
+    },
+    {
+      "item": "subterrous:wolfram_shovel"
+    },
+    {
+      "item": "subterrous:wolfram_axe"
+    },
+    {
+      "item": "subterrous:wolfram_hoe"
+    },
+    {
+      "item": "subterrous:wolfram_sword"
+    },
+    {
+      "item": "subterrous:wolfram_helmet"
+    },
+    {
+      "item": "subterrous:wolfram_chestplate"
+    },
+    {
+      "item": "subterrous:wolfram_leggings"
+    },
+    {
+      "item": "subterrous:wolfram_boots"
+    }
+  ],
+  "result": {
+    "id": "subterrous:wolfram_nugget"
+  }
+}

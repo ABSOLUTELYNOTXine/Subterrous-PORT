@@ -1,0 +1,12 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "nomansland:block/rootwood_bookshelf"
+      },
+      {
+        "model": "nomansland:block/rootwood_bookshelf_alt"
+      }
+    ]
+  }
+}

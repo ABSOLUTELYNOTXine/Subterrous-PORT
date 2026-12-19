@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "marlstone_bricks",
+  "key": {
+    "S": {
+      "item": "delicate_dyes:rose_marlstone"
+    }
+  },
+  "pattern": [
+    "SS",
+    "SS"
+  ],
+  "result": {
+    "count": 4,
+    "id": "delicate_dyes:rose_marlstone_bricks"
+  }
+}

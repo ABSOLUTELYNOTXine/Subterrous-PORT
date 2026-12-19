@@ -1,0 +1,12 @@
+{
+  "emitters": [
+    "caverns_and_chasms:turquoise_torch",
+    "caverns_and_chasms:turquoise_wall_torch"
+  ],
+  "light_properties": {
+    "encoding": "hex",
+    "hex": "#9ce4c3",
+    "radius": 8,
+    "intensity": 0.9
+  }
+}

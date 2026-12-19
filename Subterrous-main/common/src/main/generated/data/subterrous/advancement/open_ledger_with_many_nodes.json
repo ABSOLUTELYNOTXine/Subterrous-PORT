@@ -1,0 +1,30 @@
+{
+  "parent": "subterrous:open_ledger",
+  "criteria": {
+    "open_ledger_with_many_nodes": {
+      "conditions": {
+        "connectedNodeCount": 16
+      },
+      "trigger": "subterrous:ledger"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.subterrous.open_ledger_with_many_nodes.description"
+    },
+    "frame": "challenge",
+    "icon": {
+      "count": 1,
+      "id": "subterrous:magenta_inventory_node"
+    },
+    "title": {
+      "translate": "advancement.subterrous.open_ledger_with_many_nodes"
+    }
+  },
+  "requirements": [
+    [
+      "open_ledger_with_many_nodes"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

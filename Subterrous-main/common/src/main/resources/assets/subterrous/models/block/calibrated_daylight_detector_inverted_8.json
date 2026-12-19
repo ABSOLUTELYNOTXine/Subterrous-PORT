@@ -1,0 +1,7 @@
+{
+  "parent": "subterrous:block/template_calibrated_daylight_detector",
+  "textures": {
+    "top": "subterrous:block/calibrated_daylight_detector_inverted",
+    "side": "subterrous:block/calibrated_daylight_detector_inverted_side_8"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "type": "lithostitched:replace_effects",
+  "biomes": [
+    "minecraft:lush_caves"
+  ],
+  "effects": {
+    "water_color": 4492731,
+    "water_fog_color": 4492731
+  }
+}

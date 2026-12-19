@@ -1,0 +1,102 @@
+{
+  "variants": {
+    "facing=west,age=0": {
+      "model": "subterrous:block/erythmite_eggs_stage0",
+      "y": 90
+    },
+    "facing=south,age=0": {
+      "model": "subterrous:block/erythmite_eggs_stage0"
+    },
+    "facing=north,age=0": {
+      "model": "subterrous:block/erythmite_eggs_stage0",
+      "y": 180
+    },
+    "facing=east,age=0": {
+      "model": "subterrous:block/erythmite_eggs_stage0",
+      "y": 270
+    },
+    "facing=down,age=0": {
+      "model": "subterrous:block/erythmite_eggs_stage0",
+      "x": -90
+    },
+    "facing=up,age=0": {
+      "model": "subterrous:block/erythmite_eggs_stage0",
+      "x": 90
+    },
+
+
+    "facing=west,age=1": {
+      "model": "subterrous:block/erythmite_eggs_stage1",
+      "y": 90
+    },
+    "facing=south,age=1": {
+      "model": "subterrous:block/erythmite_eggs_stage1"
+    },
+    "facing=north,age=1": {
+      "model": "subterrous:block/erythmite_eggs_stage1",
+      "y": 180
+    },
+    "facing=east,age=1": {
+      "model": "subterrous:block/erythmite_eggs_stage1",
+      "y": 270
+    },
+    "facing=down,age=1": {
+      "model": "subterrous:block/erythmite_eggs_stage1",
+      "x": -90
+    },
+    "facing=up,age=1": {
+      "model": "subterrous:block/erythmite_eggs_stage1",
+      "x": 90
+    },
+
+
+    "facing=west,age=2": {
+      "model": "subterrous:block/erythmite_eggs_stage2",
+      "y": 90
+    },
+    "facing=south,age=2": {
+      "model": "subterrous:block/erythmite_eggs_stage2"
+    },
+    "facing=north,age=2": {
+      "model": "subterrous:block/erythmite_eggs_stage2",
+      "y": 180
+    },
+    "facing=east,age=2": {
+      "model": "subterrous:block/erythmite_eggs_stage2",
+      "y": 270
+    },
+    "facing=down,age=2": {
+      "model": "subterrous:block/erythmite_eggs_stage2",
+      "x": -90
+    },
+    "facing=up,age=2": {
+      "model": "subterrous:block/erythmite_eggs_stage2",
+      "x": 90
+    },
+
+
+    "facing=west,age=3": {
+      "model": "subterrous:block/erythmite_eggs_stage3",
+      "y": 90
+    },
+    "facing=south,age=3": {
+      "model": "subterrous:block/erythmite_eggs_stage3"
+    },
+    "facing=north,age=3": {
+      "model": "subterrous:block/erythmite_eggs_stage3",
+      "y": 180
+    },
+    "facing=east,age=3": {
+      "model": "subterrous:block/erythmite_eggs_stage3",
+      "y": 270
+    },
+    "facing=down,age=3": {
+      "model": "subterrous:block/erythmite_eggs_stage3",
+      "x": -90
+    },
+    "facing=up,age=3": {
+      "model": "subterrous:block/erythmite_eggs_stage3",
+      "x": 90
+    }
+  }
+}

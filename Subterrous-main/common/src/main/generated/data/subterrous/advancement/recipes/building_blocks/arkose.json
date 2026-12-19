@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_grus": {
+      "conditions": {
+        "items": [
+          {
+            "items": "subterrous:grus"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "subterrous:arkose"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_grus"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "subterrous:arkose"
+    ]
+  }
+}

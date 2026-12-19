@@ -1,0 +1,6 @@
+{
+  "parent": "subterrous:block/template_inventory_node_on",
+  "textures": {
+    "texture": "subterrous:block/red_inventory_node"
+  }
+}

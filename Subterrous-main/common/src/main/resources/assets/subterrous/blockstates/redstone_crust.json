@@ -1,0 +1,11 @@
+{
+  "variants": {
+    "face=up": {
+      "model": "subterrous:block/redstone_crust"
+    },
+    "face=down": {
+      "model": "subterrous:block/redstone_crust",
+      "x": 180
+    }
+  }
+}

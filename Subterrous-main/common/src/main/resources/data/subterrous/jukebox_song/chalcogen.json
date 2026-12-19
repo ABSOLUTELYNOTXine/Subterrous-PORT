@@ -1,0 +1,8 @@
+{
+  "comparator_output": 8,
+  "description": {
+    "translate": "item.subterrous.music_disc_chalcogen.desc"
+  },
+  "length_in_seconds": 395.0,
+  "sound_event": "subterrous:disc_chalcogen"
+}

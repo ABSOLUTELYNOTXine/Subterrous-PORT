@@ -1,0 +1,14 @@
+{
+  "emitters": [
+    "subterrous:medium_citrine_bud",
+    "subterrous:citrine_rose[charges=4]",
+    "subterrous:citrine_rose[charges=5]",
+    "subterrous:citrine_rose[charges=6]"
+  ],
+  "light_properties": {
+    "encoding": "hex",
+    "hex": "#ff7a13",
+    "radius": 3.0,
+    "intensity": 0.7
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "emitters": [
+    "caverns_and_chasms:zirconia_torch",
+    "caverns_and_chasms:zirconia_wall_torch"
+  ],
+  "light_properties": {
+    "encoding": "hex",
+    "hex": "#fbf5ee",
+    "radius": 8,
+    "intensity": 0.9
+  }
+}

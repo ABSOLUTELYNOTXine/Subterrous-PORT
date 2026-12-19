@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "stable=false,pulsing=false": {
+      "model": "subterrous:block/redstone_heart"
+    },
+    "stable=true,pulsing=false": {
+      "model": "subterrous:block/redstone_heart_off"
+    },
+    "stable=false,pulsing=true": {
+      "model": "subterrous:block/redstone_heart_pulsing"
+    },
+    "stable=true,pulsing=true": {
+      "model": "subterrous:block/redstone_heart_pulsing"
+    }
+  }
+}

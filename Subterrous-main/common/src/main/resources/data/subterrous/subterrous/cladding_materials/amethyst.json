@@ -1,0 +1,19 @@
+{
+  "namespace": "subterrous",
+  "asset_name": "amethyst",
+  "description": {
+    "color": "#9A5CC6",
+    "translate": "cladding_material.minecraft.amethyst"
+  },
+  "ingredient": "minecraft:amethyst_shard",
+  "effects": {
+    "subterrous:particle_effect": {
+      "type": "subterrous:amethyst_cladding_effect"
+    },
+    "subterrous:interact_sound": {
+      "sound_id": "minecraft:block.amethyst_block.chime"
+    }
+  }
+}
+
+

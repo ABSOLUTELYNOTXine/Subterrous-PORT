@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "marlstone_wall",
+  "key": {
+    "#": {
+      "item": "delicate_dyes:canary_marlstone"
+    }
+  },
+  "pattern": [
+    "###",
+    "###"
+  ],
+  "result": {
+    "count": 6,
+    "id": "delicate_dyes:canary_marlstone_wall"
+  }
+}

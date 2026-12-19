@@ -1,0 +1,76 @@
+{
+  "variants": {
+    "time=0,inverted=false": {
+      "model": "subterrous:block/calibrated_daylight_detector_0"
+    },
+    "time=1,inverted=false": {
+      "model": "subterrous:block/calibrated_daylight_detector_1"
+    },
+    "time=2,inverted=false": {
+      "model": "subterrous:block/calibrated_daylight_detector_2"
+    },
+    "time=3,inverted=false": {
+      "model": "subterrous:block/calibrated_daylight_detector_3"
+    },
+    "time=4,inverted=false": {
+      "model": "subterrous:block/calibrated_daylight_detector_4"
+    },
+    "time=5,inverted=false": {
+      "model": "subterrous:block/calibrated_daylight_detector_5"
+    },
+    "time=6,inverted=false": {
+      "model": "subterrous:block/calibrated_daylight_detector_6"
+    },
+    "time=7,inverted=false": {
+      "model": "subterrous:block/calibrated_daylight_detector_7"
+    },
+    "time=8,inverted=false": {
+      "model": "subterrous:block/calibrated_daylight_detector_8"
+    },
+    "time=9,inverted=false": {
+      "model": "subterrous:block/calibrated_daylight_detector_9"
+    },
+    "time=10,inverted=false": {
+      "model": "subterrous:block/calibrated_daylight_detector_10"
+    },
+    "time=11,inverted=false": {
+      "model": "subterrous:block/calibrated_daylight_detector_11"
+    },
+    "time=0,inverted=true": {
+      "model": "subterrous:block/calibrated_daylight_detector_inverted_0"
+    },
+    "time=1,inverted=true": {
+      "model": "subterrous:block/calibrated_daylight_detector_inverted_1"
+    },
+    "time=2,inverted=true": {
+      "model": "subterrous:block/calibrated_daylight_detector_inverted_2"
+    },
+    "time=3,inverted=true": {
+      "model": "subterrous:block/calibrated_daylight_detector_inverted_3"
+    },
+    "time=4,inverted=true": {
+      "model": "subterrous:block/calibrated_daylight_detector_inverted_4"
+    },
+    "time=5,inverted=true": {
+      "model": "subterrous:block/calibrated_daylight_detector_inverted_5"
+    },
+    "time=6,inverted=true": {
+      "model": "subterrous:block/calibrated_daylight_detector_inverted_6"
+    },
+    "time=7,inverted=true": {
+      "model": "subterrous:block/calibrated_daylight_detector_inverted_7"
+    },
+    "time=8,inverted=true": {
+      "model": "subterrous:block/calibrated_daylight_detector_inverted_8"
+    },
+    "time=9,inverted=true": {
+      "model": "subterrous:block/calibrated_daylight_detector_inverted_9"
+    },
+    "time=10,inverted=true": {
+      "model": "subterrous:block/calibrated_daylight_detector_inverted_10"
+    },
+    "time=11,inverted=true": {
+      "model": "subterrous:block/calibrated_daylight_detector_inverted_11"
+    }
+  }
+}

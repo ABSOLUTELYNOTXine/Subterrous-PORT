@@ -1,0 +1,12 @@
+{
+  "values": [
+    {
+      "id": "subterrous:battering",
+      "required": false
+    },
+    {
+      "id": "minecraft:knockback",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "subterrous:block/stripped_virid_wood",
+      "x": 90,
+      "y": 90
+    },
+    "axis=y": {
+      "model": "subterrous:block/stripped_virid_wood"
+    },
+    "axis=z": {
+      "model": "subterrous:block/stripped_virid_wood",
+      "x": 90
+    }
+  }
+}

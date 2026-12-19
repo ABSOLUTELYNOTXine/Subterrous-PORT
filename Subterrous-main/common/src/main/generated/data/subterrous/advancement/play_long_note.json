@@ -1,0 +1,29 @@
+{
+  "parent": "subterrous:obtain_note_channel",
+  "criteria": {
+    "play_long_note": {
+      "conditions": {
+        "ticks": 20
+      },
+      "trigger": "subterrous:play_note_channel"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.subterrous.play_long_note.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "subterrous:note_channel"
+    },
+    "title": {
+      "translate": "advancement.subterrous.play_long_note"
+    }
+  },
+  "requirements": [
+    [
+      "play_long_note"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

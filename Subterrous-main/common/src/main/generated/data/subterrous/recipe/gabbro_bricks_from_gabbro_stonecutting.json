@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "subterrous:gabbro"
+  },
+  "result": {
+    "count": 1,
+    "id": "subterrous:gabbro_bricks"
+  }
+}

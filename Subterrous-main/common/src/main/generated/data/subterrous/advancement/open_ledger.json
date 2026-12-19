@@ -1,0 +1,29 @@
+{
+  "parent": "subterrous:obtain_antenna",
+  "criteria": {
+    "open_ledger": {
+      "conditions": {
+        "listedItemCount": 1
+      },
+      "trigger": "subterrous:ledger"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.subterrous.open_ledger.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "subterrous:lime_ledger"
+    },
+    "title": {
+      "translate": "advancement.subterrous.open_ledger"
+    }
+  },
+  "requirements": [
+    [
+      "open_ledger"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

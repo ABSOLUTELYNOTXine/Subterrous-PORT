@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "subterrous:gabbro_tiles"
+  },
+  "result": {
+    "count": 1,
+    "id": "subterrous:gabbro_tile_stairs"
+  }
+}

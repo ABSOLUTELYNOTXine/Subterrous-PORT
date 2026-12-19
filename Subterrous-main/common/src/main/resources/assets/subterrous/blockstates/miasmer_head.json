@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "subterrous:block/miasmer_head",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "subterrous:block/miasmer_head"
+    },
+    "facing=south": {
+      "model": "subterrous:block/miasmer_head",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "subterrous:block/miasmer_head",
+      "y": 270
+    }
+  }
+}

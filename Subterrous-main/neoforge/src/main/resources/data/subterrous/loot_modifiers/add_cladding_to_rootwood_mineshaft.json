@@ -1,0 +1,11 @@
+{
+  "type": "subterrous:replace_item",
+  "conditions":
+  [
+    {
+      "condition": "neoforge:loot_table_id",
+      "loot_table_id": "subterrous:chests/abandoned_rootwood_mineshaft"
+    }
+  ],
+  "lootTable": "subterrous:chests/subterrous_rootwood_mineshaft_loot"
+}

@@ -1,0 +1,58 @@
+{
+	"credit": "Made with Blockbench by Hecco",
+	"ambientocclusion": false,
+	"textures": {
+		"stem": "subterrous:block/azalea_lilies_stem",
+		"particle": "#flowerbed"
+	},
+	"elements": [
+		{
+			"from": [6.5, -6, 12],
+			"to": [6.5, 1, 15],
+			"rotation": {"angle": 45, "axis": "y", "origin": [6.5, -0.5, 13.5]},
+			"shade": false,
+			"faces": {
+				"east": {"uv": [7, 0, 4, 7], "texture": "#stem"},
+				"west": {"uv": [7, 0, 4, 7], "texture": "#stem"}
+			}
+		},
+		{
+			"from": [6.5, -6, 12],
+			"to": [6.5, 1, 15],
+			"rotation": {"angle": -45, "axis": "y", "origin": [6.5, -0.5, 13.5]},
+			"shade": false,
+			"faces": {
+				"east": {"uv": [7, 0, 4, 7], "texture": "#stem"},
+				"west": {"uv": [7, 0, 4, 7], "texture": "#stem"}
+			}
+		},
+		{
+			"from": [1.5, -6, 10],
+			"to": [1.5, 1, 13],
+			"rotation": {"angle": -45, "axis": "y", "origin": [1.5, -0.5, 11.5]},
+			"shade": false,
+			"faces": {
+				"east": {"uv": [13, 0, 16, 7], "texture": "#stem"},
+				"west": {"uv": [13, 0, 16, 7], "texture": "#stem"}
+			}
+		},
+		{
+			"from": [1.5, -6, 10],
+			"to": [1.5, 1, 13],
+			"rotation": {"angle": 45, "axis": "y", "origin": [1.5, -0.5, 11.5]},
+			"shade": false,
+			"faces": {
+				"east": {"uv": [13, 0, 16, 7], "texture": "#stem"},
+				"west": {"uv": [13, 0, 16, 7], "texture": "#stem"}
+			}
+		},
+		{
+			"from": [0, 1, 9],
+			"to": [8, 1, 16],
+			"faces": {
+				"up": {"uv": [0, 9, 8, 16], "texture": "#flowerbed"},
+				"down": {"uv": [0, 16, 8, 9], "texture": "#flowerbed"}
+			}
+		}
+	]
+}

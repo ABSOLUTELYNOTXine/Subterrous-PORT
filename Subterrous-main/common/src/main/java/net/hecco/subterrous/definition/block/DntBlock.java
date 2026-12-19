@@ -1,0 +1,134 @@
+package net.hecco.subterrous.definition.block;
+
+import com.mojang.serialization.MapCodec;
+import net.hecco.subterrous.definition.entity.dnt.DntEntity;
+import net.hecco.subterrous.definition.entity.sparkgel_arrow.SparkgelArrow;
+import net.hecco.subterrous.registry.content.STSounds;
+import net.minecraft.core.BlockPos;
+import net.minecraft.sounds.SoundEvents;
+import net.minecraft.sounds.SoundSource;
+import net.minecraft.stats.Stats;
+import net.minecraft.world.InteractionHand;
+import net.minecraft.world.ItemInteractionResult;
+import net.minecraft.world.entity.Entity;
+import net.minecraft.world.entity.LivingEntity;
+import net.minecraft.world.entity.player.Player;
+import net.minecraft.world.entity.projectile.Projectile;
+import net.minecraft.world.item.Item;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.item.Items;
+import net.minecraft.world.level.Explosion;
+import net.minecraft.world.level.Level;
+import net.minecraft.world.level.block.Block;
+import net.minecraft.world.level.block.Blocks;
+import net.minecraft.world.level.block.state.BlockState;
+import net.minecraft.world.level.block.state.StateDefinition;
+import net.minecraft.world.level.block.state.properties.BlockStateProperties;
+import net.minecraft.world.level.block.state.properties.BooleanProperty;
+import net.minecraft.world.level.gameevent.GameEvent;
+import net.minecraft.world.phys.BlockHitResult;
+import org.jetbrains.annotations.Nullable;
+
+public class DntBlock extends Block {
+    public static final MapCodec<DntBlock> CODEC = simpleCodec(DntBlock::new);
+    public static final BooleanProperty UNSTABLE = BlockStateProperties.UNSTABLE;
+
+    public MapCodec<DntBlock> codec() {
+        return CODEC;
+    }
+
+    public DntBlock(Properties properties) {
+        super(properties);
+        this.registerDefaultState(this.defaultBlockState().setValue(UNSTABLE, false));
+    }
+
+    protected void onPlace(BlockState state, Level level, BlockPos pos, BlockState oldState, boolean isMoving) {
+        if (!oldState.is(state.getBlock()) && level.hasNeighborSignal(pos)) {
+            explode(level, pos);
+            level.removeBlock(pos, false);
+        }
+
+    }
+
+    protected void neighborChanged(BlockState state, Level level, BlockPos pos, Block block, BlockPos fromPos, boolean isMoving) {
+        if (level.hasNeighborSignal(pos)) {
+            explode(level, pos);
+            level.removeBlock(pos, false);
+        }
+
+    }
+
+    public BlockState playerWillDestroy(Level level, BlockPos pos, BlockState state, Player player) {
+        if (!level.isClientSide() && !player.isCreative() && state.getValue(UNSTABLE)) {
+            explode(level, pos);
+        }
+        return super.playerWillDestroy(level, pos, state, player);
+    }
+
+    public void wasExploded(Level level, BlockPos pos, Explosion explosion) {
+        if (!level.isClientSide) {
+            DntEntity primedtnt = new DntEntity(level, (double)pos.getX() + (double)0.5F, pos.getY(), (double)pos.getZ() + (double)0.5F, explosion.getIndirectSourceEntity());
+            int i = primedtnt.getFuse();
+            primedtnt.setFuse((short)(level.random.nextInt(i / 4) + i / 8));
+            level.addFreshEntity(primedtnt);
+        }
+    }
+
+    public static void explode(Level level, BlockPos pos) {
+        explode(level, pos, null, 0);
+    }
+
+    private static void explode(Level level, BlockPos pos, @Nullable LivingEntity entity, int fuse) {
+        if (!level.isClientSide) {
+            DntEntity primedtnt = new DntEntity(level, (double)pos.getX() + (double)0.5F, pos.getY(), (double)pos.getZ() + (double)0.5F, entity);
+            if (fuse != 0) {
+                primedtnt.setFuse(fuse);
+            }
+            level.addFreshEntity(primedtnt);
+            level.playSound(null, primedtnt.getX(), primedtnt.getY(), primedtnt.getZ(), STSounds.DNT_PRIMED
+                    .get(), SoundSource.BLOCKS, 1.0F, 1.0F);
+            level.gameEvent(entity, GameEvent.PRIME_FUSE, pos);
+        }
+
+    }
+
+    protected ItemInteractionResult useItemOn(ItemStack stack, BlockState state, Level level, BlockPos pos, Player player, InteractionHand hand, BlockHitResult hitResult) {
+        if (!stack.is(Items.FLINT_AND_STEEL) && !stack.is(Items.FIRE_CHARGE)) {
+            return super.useItemOn(stack, state, level, pos, player, hand, hitResult);
+        } else {
+            explode(level, pos, player, 0);
+            level.setBlock(pos, Blocks.AIR.defaultBlockState(), 11);
+            Item item = stack.getItem();
+            if (stack.is(Items.FLINT_AND_STEEL)) {
+                stack.hurtAndBreak(1, player, LivingEntity.getSlotForHand(hand));
+            } else {
+                stack.consume(1, player);
+            }
+
+            player.awardStat(Stats.ITEM_USED.get(item));
+            return ItemInteractionResult.sidedSuccess(level.isClientSide);
+        }
+    }
+
+    protected void onProjectileHit(Level level, BlockState state, BlockHitResult hit, Projectile projectile) {
+        if (!level.isClientSide) {
+            BlockPos blockpos = hit.getBlockPos();
+            Entity entity = projectile.getOwner();
+            if (projectile instanceof SparkgelArrow && projectile.mayInteract(level, blockpos)) {
+                explode(level, blockpos, entity instanceof LivingEntity ? (LivingEntity)entity : null, 10);
+                level.removeBlock(blockpos, false);
+            } else if (projectile.isOnFire() && projectile.mayInteract(level, blockpos)) {
+                explode(level, blockpos, entity instanceof LivingEntity ? (LivingEntity)entity : null, 0);
+                level.removeBlock(blockpos, false);
+            }
+        }
+    }
+
+    public boolean dropFromExplosion(Explosion explosion) {
+        return false;
+    }
+
+    protected void createBlockStateDefinition(StateDefinition.Builder<Block, BlockState> builder) {
+        builder.add(UNSTABLE);
+    }
+}

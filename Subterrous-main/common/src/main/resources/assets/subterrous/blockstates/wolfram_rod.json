@@ -1,0 +1,61 @@
+{
+  "multipart": [
+    {
+      "apply": {
+        "model": "subterrous:block/wolfram_rod"
+      },
+      "when": {
+        "y": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "subterrous:block/wolfram_rod",
+        "x": 90,
+        "y": 90
+      },
+      "when": {
+        "x": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "subterrous:block/wolfram_rod",
+        "x": 90
+      },
+      "when": {
+        "z": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "subterrous:block/wolfram_rod_cube"
+      },
+      "when": {
+        "x": "true",
+        "y": "true",
+        "z": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "subterrous:block/wolfram_rod_cube"
+      },
+      "when": {
+        "x": "true",
+        "y": "false",
+        "z": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "subterrous:block/wolfram_rod_cube"
+      },
+      "when": {
+        "x": "false",
+        "y": "true",
+        "z": "true"
+      }
+    }
+  ]
+}

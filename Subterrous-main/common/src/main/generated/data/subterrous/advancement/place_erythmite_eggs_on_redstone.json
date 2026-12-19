@@ -1,0 +1,26 @@
+{
+  "parent": "subterrous:breed_erythmites",
+  "criteria": {
+    "relocate": {
+      "trigger": "subterrous:relocate_erythmite_eggs"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.subterrous.place_erythmite_eggs_on_redstone.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "subterrous:erythmite_eggs"
+    },
+    "title": {
+      "translate": "advancement.subterrous.place_erythmite_eggs_on_redstone"
+    }
+  },
+  "requirements": [
+    [
+      "relocate"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

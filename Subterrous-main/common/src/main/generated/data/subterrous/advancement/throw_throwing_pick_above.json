@@ -1,0 +1,32 @@
+{
+  "parent": "subterrous:root",
+  "criteria": {
+    "throw_throwing_pick_above": {
+      "conditions": {
+        "above": true,
+        "hitEntity": false,
+        "minDistance": 6.0,
+        "minedBlock": true
+      },
+      "trigger": "subterrous:throwing_pick"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.subterrous.throw_throwing_pick_above.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "subterrous:throwing_pick"
+    },
+    "title": {
+      "translate": "advancement.subterrous.throw_throwing_pick_above"
+    }
+  },
+  "requirements": [
+    [
+      "throw_throwing_pick_above"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

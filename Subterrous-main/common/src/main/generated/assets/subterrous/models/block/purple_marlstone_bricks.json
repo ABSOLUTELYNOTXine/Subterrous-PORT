@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "subterrous:block/purple_marlstone_bricks"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "values": [
+    "minecraft:warden",
+    {
+      "id": "#twilightforest:bosses",
+      "required": false
+    }
+  ]
+}

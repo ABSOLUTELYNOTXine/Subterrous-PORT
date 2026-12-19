@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "#": {
+      "item": "minecraft:compass"
+    },
+    "A": {
+      "item": "subterrous:antenna"
+    },
+    "R": {
+      "item": "minecraft:redstone"
+    }
+  },
+  "pattern": [
+    " A ",
+    "R#R",
+    " A "
+  ],
+  "result": {
+    "count": 1,
+    "id": "subterrous:transponder_compass"
+  }
+}

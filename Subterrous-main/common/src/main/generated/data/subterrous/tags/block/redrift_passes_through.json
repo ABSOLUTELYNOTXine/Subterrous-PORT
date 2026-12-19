@@ -1,0 +1,39 @@
+{
+  "values": [
+    "minecraft:iron_bars",
+    "#minecraft:fences",
+    "#minecraft:fence_gates",
+    "minecraft:chain",
+    "minecraft:lightning_rod",
+    "subterrous:wolfram_rod",
+    "minecraft:copper_grate",
+    "minecraft:exposed_copper_grate",
+    "minecraft:weathered_copper_grate",
+    "minecraft:oxidized_copper_grate",
+    "minecraft:waxed_copper_grate",
+    "minecraft:waxed_exposed_copper_grate",
+    "minecraft:waxed_weathered_copper_grate",
+    "minecraft:waxed_oxidized_copper_grate",
+    "minecraft:pointed_dripstone",
+    "minecraft:bamboo",
+    "minecraft:big_dripleaf",
+    "minecraft:small_dripleaf",
+    "minecraft:scaffolding",
+    {
+      "id": "dungeonsdelight:stained_scrap_grate",
+      "required": false
+    },
+    {
+      "id": "dungeonsdelight:stained_scrap_chain",
+      "required": false
+    },
+    {
+      "id": "dungeonsdelight:stained_scrap_gate",
+      "required": false
+    },
+    {
+      "id": "dungeonsdelight:stained_scrap_bars",
+      "required": false
+    }
+  ]
+}

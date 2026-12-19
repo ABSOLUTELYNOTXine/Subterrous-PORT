@@ -1,0 +1,31 @@
+{
+  "variants": {
+    "charges=0": {
+      "model": "subterrous:block/potted_citrine_rose_closed"
+    },
+    "charges=1": {
+      "model": "subterrous:block/potted_citrine_rose_opening"
+    },
+    "charges=2": {
+      "model": "subterrous:block/potted_citrine_rose_opening"
+    },
+    "charges=3": {
+      "model": "subterrous:block/potted_citrine_rose_opening"
+    },
+    "charges=4": {
+      "model": "subterrous:block/potted_citrine_rose_opening"
+    },
+    "charges=5": {
+      "model": "subterrous:block/potted_citrine_rose"
+    },
+    "charges=6": {
+      "model": "subterrous:block/potted_citrine_rose"
+    },
+    "charges=7": {
+      "model": "subterrous:block/potted_citrine_rose"
+    },
+    "charges=8": {
+      "model": "subterrous:block/potted_citrine_rose"
+    }
+  }
+}

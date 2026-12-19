@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "redstone",
+  "group": "ledger",
+  "ingredients": [
+    {
+      "item": "minecraft:book"
+    },
+    {
+      "item": "minecraft:ink_sac"
+    },
+    {
+      "item": "minecraft:feather"
+    },
+    {
+      "item": "subterrous:antenna"
+    },
+    {
+      "item": "subterrous:antenna"
+    },
+    {
+      "item": "delicate_dyes:sangria_dye"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "delicate_dyes:sangria_ledger"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "namespace": "subterrous",
+  "asset_name": "emerald",
+  "description": {
+    "color": "#11A036",
+    "translate": "cladding_material.minecraft.emerald"
+  },
+  "ingredient": "minecraft:emerald",
+  "effects": {
+    "subterrous:particle_effect": {
+      "type": "subterrous:emerald_cladding_effect"
+    }
+  }
+}

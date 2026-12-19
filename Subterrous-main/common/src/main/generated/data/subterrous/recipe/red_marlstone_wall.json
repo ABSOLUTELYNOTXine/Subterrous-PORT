@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "marlstone_wall",
+  "key": {
+    "#": {
+      "item": "subterrous:red_marlstone"
+    }
+  },
+  "pattern": [
+    "###",
+    "###"
+  ],
+  "result": {
+    "count": 6,
+    "id": "subterrous:red_marlstone_wall"
+  }
+}

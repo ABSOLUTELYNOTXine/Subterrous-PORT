@@ -1,0 +1,325 @@
+{
+  "multipart": [
+    {
+      "apply": {
+        "model": "subterrous:block/stochastor"
+      },
+      "when": {
+        "facing": "south",
+        "powered": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "subterrous:block/stochastor",
+        "y": 90
+      },
+      "when": {
+        "facing": "west",
+        "powered": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "subterrous:block/stochastor",
+        "y": 180
+      },
+      "when": {
+        "facing": "north",
+        "powered": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "subterrous:block/stochastor",
+        "y": 270
+      },
+      "when": {
+        "facing": "east",
+        "powered": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "subterrous:block/stochastor_powered"
+      },
+      "when": {
+        "facing": "south",
+        "powered": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "subterrous:block/stochastor_powered",
+        "y": 90
+      },
+      "when": {
+        "facing": "west",
+        "powered": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "subterrous:block/stochastor_powered",
+        "y": 180
+      },
+      "when": {
+        "facing": "north",
+        "powered": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "subterrous:block/stochastor_powered",
+        "y": 270
+      },
+      "when": {
+        "facing": "east",
+        "powered": "true"
+      }
+    },
+
+
+
+    {
+      "apply": {
+        "model": "subterrous:block/stochastor_north_off"
+      },
+      "when": {
+        "facing": "south",
+        "front": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "subterrous:block/stochastor_north_off",
+        "y": 90
+      },
+      "when": {
+        "facing": "west",
+        "front": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "subterrous:block/stochastor_north_off",
+        "y": 180
+      },
+      "when": {
+        "facing": "north",
+        "front": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "subterrous:block/stochastor_north_off",
+        "y": 270
+      },
+      "when": {
+        "facing": "east",
+        "front": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "subterrous:block/stochastor_north_on"
+      },
+      "when": {
+        "facing": "south",
+        "front": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "subterrous:block/stochastor_north_on",
+        "y": 90
+      },
+      "when": {
+        "facing": "west",
+        "front": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "subterrous:block/stochastor_north_on",
+        "y": 180
+      },
+      "when": {
+        "facing": "north",
+        "front": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "subterrous:block/stochastor_north_on",
+        "y": 270
+      },
+      "when": {
+        "facing": "east",
+        "front": "true"
+      }
+    },
+
+
+
+    {
+      "apply": {
+        "model": "subterrous:block/stochastor_east_off"
+      },
+      "when": {
+        "facing": "south",
+        "right": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "subterrous:block/stochastor_east_off",
+        "y": 90
+      },
+      "when": {
+        "facing": "west",
+        "right": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "subterrous:block/stochastor_east_off",
+        "y": 180
+      },
+      "when": {
+        "facing": "north",
+        "right": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "subterrous:block/stochastor_east_off",
+        "y": 270
+      },
+      "when": {
+        "facing": "east",
+        "right": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "subterrous:block/stochastor_east_on"
+      },
+      "when": {
+        "facing": "south",
+        "right": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "subterrous:block/stochastor_east_on",
+        "y": 90
+      },
+      "when": {
+        "facing": "west",
+        "right": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "subterrous:block/stochastor_east_on",
+        "y": 180
+      },
+      "when": {
+        "facing": "north",
+        "right": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "subterrous:block/stochastor_east_on",
+        "y": 270
+      },
+      "when": {
+        "facing": "east",
+        "right": "true"
+      }
+    },
+
+
+
+    {
+      "apply": {
+        "model": "subterrous:block/stochastor_west_off"
+      },
+      "when": {
+        "facing": "south",
+        "left": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "subterrous:block/stochastor_west_off",
+        "y": 90
+      },
+      "when": {
+        "facing": "west",
+        "left": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "subterrous:block/stochastor_west_off",
+        "y": 180
+      },
+      "when": {
+        "facing": "north",
+        "left": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "subterrous:block/stochastor_west_off",
+        "y": 270
+      },
+      "when": {
+        "facing": "east",
+        "left": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "subterrous:block/stochastor_west_on"
+      },
+      "when": {
+        "facing": "south",
+        "left": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "subterrous:block/stochastor_west_on",
+        "y": 90
+      },
+      "when": {
+        "facing": "west",
+        "left": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "subterrous:block/stochastor_west_on",
+        "y": 180
+      },
+      "when": {
+        "facing": "north",
+        "left": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "subterrous:block/stochastor_west_on",
+        "y": 270
+      },
+      "when": {
+        "facing": "east",
+        "left": "true"
+      }
+    }
+  ]
+}

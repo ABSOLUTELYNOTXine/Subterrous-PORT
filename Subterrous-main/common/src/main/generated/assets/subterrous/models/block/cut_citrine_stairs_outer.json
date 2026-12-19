@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/outer_stairs",
+  "textures": {
+    "bottom": "subterrous:block/cut_citrine",
+    "side": "subterrous:block/cut_citrine",
+    "top": "subterrous:block/cut_citrine"
+  }
+}

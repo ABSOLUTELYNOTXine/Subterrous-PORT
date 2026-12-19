@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "subterrous:block/redstone_crystal_block_top_1",
+    "side": "subterrous:block/redstone_crystal_block_1"
+  }
+}

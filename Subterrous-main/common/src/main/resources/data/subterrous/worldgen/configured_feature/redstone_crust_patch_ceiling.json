@@ -1,0 +1,37 @@
+{
+  "type": "subterrous:crust_patch",
+  "config": {
+    "depth": 1,
+    "extra_edge_column_chance": 0.3,
+    "stone_ground_state": {
+      "type": "minecraft:simple_state_provider",
+      "state": {
+        "Name": "subterrous:redstone_crust",
+        "Properties": {
+          "face": "down"
+        }
+      }
+    },
+    "deepslate_ground_state": {
+      "type": "minecraft:simple_state_provider",
+      "state": {
+        "Name": "subterrous:deepslate_redstone_crust",
+        "Properties": {
+          "face": "down"
+        }
+      }
+    },
+    "surface": "ceiling",
+    "vegetation_chance": 0.1,
+    "vegetation_feature": {
+      "feature": "subterrous:redstone_vegetation_ceiling",
+      "placement": []
+    },
+    "vertical_range": 5,
+    "xz_radius": {
+      "type": "minecraft:uniform",
+      "max_inclusive": 6,
+      "min_inclusive": 4
+    }
+  }
+}

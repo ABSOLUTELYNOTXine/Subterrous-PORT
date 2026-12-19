@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "delicate_dyes:sacramento_marlstone"
+  },
+  "result": {
+    "count": 1,
+    "id": "delicate_dyes:sacramento_marlstone_brick_stairs"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "nomansland:block/virid_bookshelf"
+      },
+      {
+        "model": "nomansland:block/virid_bookshelf_alt"
+      }
+    ]
+  }
+}

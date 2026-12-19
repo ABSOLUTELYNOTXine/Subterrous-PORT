@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "delicate_dyes:block/sangria_marlstone_brick_slab"
+    },
+    "type=double": {
+      "model": "delicate_dyes:block/sangria_marlstone_bricks"
+    },
+    "type=top": {
+      "model": "delicate_dyes:block/sangria_marlstone_brick_slab_top"
+    }
+  }
+}

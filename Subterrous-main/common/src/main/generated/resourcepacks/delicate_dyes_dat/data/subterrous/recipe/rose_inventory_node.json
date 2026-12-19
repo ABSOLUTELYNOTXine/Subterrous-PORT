@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "group": "inventory_node",
+  "key": {
+    "#": {
+      "item": "delicate_dyes:rose_dye"
+    },
+    "A": {
+      "item": "subterrous:antenna"
+    },
+    "R": {
+      "item": "minecraft:redstone"
+    },
+    "S": {
+      "item": "minecraft:stick"
+    }
+  },
+  "pattern": [
+    "SAS",
+    "S#S",
+    "SRS"
+  ],
+  "result": {
+    "count": 1,
+    "id": "delicate_dyes:rose_inventory_node"
+  }
+}

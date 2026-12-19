@@ -1,0 +1,33 @@
+{
+  "parent": "subterrous:obtain_geode_crystals",
+  "criteria": {
+    "obtain_glimmering_rosebud": {
+      "conditions": {
+        "items": [
+          {
+            "items": "subterrous:glimmering_rosebud"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.subterrous.obtain_glimmering_rosebud.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "subterrous:glimmering_rosebud"
+    },
+    "title": {
+      "translate": "advancement.subterrous.obtain_glimmering_rosebud"
+    }
+  },
+  "requirements": [
+    [
+      "obtain_glimmering_rosebud"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

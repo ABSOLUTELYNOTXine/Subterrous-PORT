@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_redstone_buds": {
+      "conditions": {
+        "items": [
+          {
+            "items": "subterrous:redstone_buds"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "subterrous:deepslate_redstone_crust"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_redstone_buds"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "subterrous:deepslate_redstone_crust"
+    ]
+  }
+}

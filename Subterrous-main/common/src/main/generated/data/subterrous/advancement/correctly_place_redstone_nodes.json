@@ -1,0 +1,26 @@
+{
+  "parent": "subterrous:obtain_antenna",
+  "criteria": {
+    "correctly_place_redstone_nodes": {
+      "trigger": "subterrous:place_redstone_nodes"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.subterrous.correctly_place_redstone_nodes.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "subterrous:redstone_node"
+    },
+    "title": {
+      "translate": "advancement.subterrous.correctly_place_redstone_nodes"
+    }
+  },
+  "requirements": [
+    [
+      "correctly_place_redstone_nodes"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

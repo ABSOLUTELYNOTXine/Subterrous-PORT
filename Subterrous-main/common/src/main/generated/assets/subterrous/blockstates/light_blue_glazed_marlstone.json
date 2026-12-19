@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "subterrous:block/light_blue_glazed_marlstone",
+      "y": 270
+    },
+    "facing=north": {
+      "model": "subterrous:block/light_blue_glazed_marlstone",
+      "y": 180
+    },
+    "facing=south": {
+      "model": "subterrous:block/light_blue_glazed_marlstone"
+    },
+    "facing=west": {
+      "model": "subterrous:block/light_blue_glazed_marlstone",
+      "y": 90
+    }
+  }
+}

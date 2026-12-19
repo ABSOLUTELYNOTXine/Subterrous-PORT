@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "subterrous:lime_marlstone"
+  },
+  "result": {
+    "count": 1,
+    "id": "subterrous:lime_marlstone_stairs"
+  }
+}

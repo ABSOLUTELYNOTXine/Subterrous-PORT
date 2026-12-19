@@ -1,0 +1,33 @@
+{
+  "parent": "subterrous:enter_redstone_caves",
+  "criteria": {
+    "obtain_redrift_bottle": {
+      "conditions": {
+        "items": [
+          {
+            "items": "subterrous:redrift_bottle"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.subterrous.obtain_redrift_bottle.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "subterrous:redrift_bottle"
+    },
+    "title": {
+      "translate": "advancement.subterrous.obtain_redrift_bottle"
+    }
+  },
+  "requirements": [
+    [
+      "obtain_redrift_bottle"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

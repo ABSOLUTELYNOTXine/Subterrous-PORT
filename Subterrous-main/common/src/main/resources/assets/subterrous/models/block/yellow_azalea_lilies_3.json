@@ -1,0 +1,6 @@
+{
+  "parent": "subterrous:block/template_azalea_lilies_2",
+  "textures": {
+    "flowerbed": "subterrous:block/yellow_azalea_lilies"
+  }
+}

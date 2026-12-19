@@ -1,0 +1,40 @@
+{
+  "parent": "subterrous:root",
+  "criteria": {
+    "enter_dwelling": {
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": "#subterrous:cave_dwellings"
+              }
+            }
+          }
+        ]
+      },
+      "trigger": "minecraft:location"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.subterrous.enter_dwelling.description"
+    },
+    "frame": "task",
+    "icon": {
+      "count": 1,
+      "id": "subterrous:rootwood_log"
+    },
+    "title": {
+      "translate": "advancement.subterrous.enter_dwelling"
+    }
+  },
+  "requirements": [
+    [
+      "enter_dwelling"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

@@ -1,0 +1,35 @@
+{
+	"format_version": "1.9.0",
+	"credit": "Made with Blockbench by Hecco",
+	"textures": {
+		"0": "subterrous:item/dealmaker_head"
+	},
+	"elements": [
+		{
+			"from": [8.5, 2, 3.5],
+			"to": [12.5, 5, 4.5],
+			"rotation": {"angle": 0, "axis": "y", "origin": [4.5, -2, 3.5]},
+			"faces": {
+				"north": {"uv": [0, 1, 4, 4], "texture": "#0"},
+				"east": {"uv": [9, 6, 8, 9], "texture": "#0"},
+				"south": {"uv": [4, 1, 0, 4], "texture": "#0"}
+			}
+		},
+		{
+			"from": [3.5, 2, 3.5],
+			"to": [7.5, 5, 4.5],
+			"rotation": {"angle": 0, "axis": "y", "origin": [-0.5, -2, 3.5]},
+			"faces": {
+				"north": {"uv": [5, 1, 9, 4], "texture": "#0"},
+				"south": {"uv": [9, 1, 5, 4], "texture": "#0"},
+				"west": {"uv": [0, 11, 1, 14], "texture": "#0"}
+			}
+		}
+	],
+	"display": {
+		"head": {
+			"translation": [0, 6.4, 0],
+			"scale": [1.6, 1.6, 1.6]
+		}
+	}
+}

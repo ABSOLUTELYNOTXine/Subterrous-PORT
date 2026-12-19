@@ -1,0 +1,26 @@
+{
+  "parent": "subterrous:obtain_redrift_bottle",
+  "criteria": {
+    "obtain_miasmer_head": {
+      "trigger": "subterrous:decapitate_miasmer"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.subterrous.obtain_miasmer_head.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "subterrous:miasmer_head"
+    },
+    "title": {
+      "translate": "advancement.subterrous.obtain_miasmer_head"
+    }
+  },
+  "requirements": [
+    [
+      "obtain_miasmer_head"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

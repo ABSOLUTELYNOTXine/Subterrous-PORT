@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "#": {
+      "item": "subterrous:rootwood_slab"
+    },
+    "_": {
+      "item": "subterrous:rootwood_trapdoor"
+    }
+  },
+  "pattern": [
+    "###",
+    "_ _",
+    "###"
+  ],
+  "result": {
+    "count": 1,
+    "id": "farmersdelight:rootwood_cabinet"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "subterrous:polished_dacite"
+  },
+  "result": {
+    "count": 1,
+    "id": "subterrous:polished_dacite_brick_stairs"
+  }
+}

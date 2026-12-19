@@ -1,0 +1,15 @@
+{
+  "namespace": "subterrous",
+  "asset_name": "citrine",
+  "description": {
+    "color": "#ffbc5e",
+    "translate": "cladding_material.subterrous.citrine"
+  },
+  "ingredient": "subterrous:citrine_shard",
+  "effects": {
+    "subterrous:particle_effect": {
+      "type": "subterrous:citrine_cladding_effect"
+    },
+    "subterrous:glow": true
+  }
+}

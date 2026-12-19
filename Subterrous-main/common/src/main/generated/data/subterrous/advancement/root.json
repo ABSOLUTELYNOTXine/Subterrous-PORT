@@ -1,0 +1,46 @@
+{
+  "criteria": {
+    "go_mining": {
+      "conditions": {
+        "items": [
+          {
+            "items": "#minecraft:pickaxes"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "go_pih": {
+      "conditions": {
+        "items": [
+          {
+            "items": "subterrous:throwing_pick"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "background": "minecraft:textures/block/deepslate.png",
+    "description": {
+      "translate": "advancement.subterrous.root.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "subterrous:throwing_pick"
+    },
+    "show_toast": false,
+    "title": {
+      "translate": "advancement.subterrous.root"
+    }
+  },
+  "requirements": [
+    [
+      "go_mining",
+      "go_pih"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

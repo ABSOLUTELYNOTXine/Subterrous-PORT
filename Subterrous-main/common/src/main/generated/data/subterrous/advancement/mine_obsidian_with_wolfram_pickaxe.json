@@ -1,0 +1,29 @@
+{
+  "parent": "subterrous:obtain_raw_wolfram",
+  "criteria": {
+    "mine_obsidian_with_wolfram_pickaxe": {
+      "conditions": {
+        "block": "minecraft:obsidian"
+      },
+      "trigger": "subterrous:negates_hardness"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.subterrous.mine_obsidian_with_wolfram_pickaxe.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "subterrous:wolfram_pickaxe"
+    },
+    "title": {
+      "translate": "advancement.subterrous.mine_obsidian_with_wolfram_pickaxe"
+    }
+  },
+  "requirements": [
+    [
+      "mine_obsidian_with_wolfram_pickaxe"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

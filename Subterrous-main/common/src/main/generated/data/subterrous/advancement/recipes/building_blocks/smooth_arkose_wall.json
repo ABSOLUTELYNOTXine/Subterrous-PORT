@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_smooth_arkose_wall": {
+      "conditions": {
+        "items": [
+          {
+            "items": "subterrous:smooth_arkose_wall"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "subterrous:smooth_arkose_wall"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_smooth_arkose_wall"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "subterrous:smooth_arkose_wall"
+    ]
+  }
+}

@@ -1,0 +1,244 @@
+{
+  "variants": {
+    "facing=down,frame=0": {
+      "model": "subterrous:block/note_channel_base_off",
+      "x": 180,
+      "y": 0
+    },
+    "facing=down,frame=1": {
+      "model": "subterrous:block/note_channel_base_on_1",
+      "x": 180,
+      "y": 0
+    },
+    "facing=down,frame=2": {
+      "model": "subterrous:block/note_channel_base_on_2",
+      "x": 180,
+      "y": 0
+    },
+    "facing=down,frame=3": {
+      "model": "subterrous:block/note_channel_base_on_3",
+      "x": 180,
+      "y": 0
+    },
+    "facing=down,frame=4": {
+      "model": "subterrous:block/note_channel_base_on_4",
+      "x": 180,
+      "y": 0
+    },
+    "facing=down,frame=5": {
+      "model": "subterrous:block/note_channel_base_on_5",
+      "x": 180,
+      "y": 0
+    },
+    "facing=down,frame=6": {
+      "model": "subterrous:block/note_channel_base_on_6",
+      "x": 180,
+      "y": 0
+    },
+    "facing=down,frame=7": {
+      "model": "subterrous:block/note_channel_base_on_7",
+      "x": 180,
+      "y": 0
+    },
+    "facing=east,frame=0": {
+      "model": "subterrous:block/note_channel_base_off",
+      "x": 90,
+      "y": 90
+    },
+    "facing=east,frame=1": {
+      "model": "subterrous:block/note_channel_base_on_1",
+      "x": 90,
+      "y": 90
+    },
+    "facing=east,frame=2": {
+      "model": "subterrous:block/note_channel_base_on_2",
+      "x": 90,
+      "y": 90
+    },
+    "facing=east,frame=3": {
+      "model": "subterrous:block/note_channel_base_on_3",
+      "x": 90,
+      "y": 90
+    },
+    "facing=east,frame=4": {
+      "model": "subterrous:block/note_channel_base_on_4",
+      "x": 90,
+      "y": 90
+    },
+    "facing=east,frame=5": {
+      "model": "subterrous:block/note_channel_base_on_5",
+      "x": 90,
+      "y": 90
+    },
+    "facing=east,frame=6": {
+      "model": "subterrous:block/note_channel_base_on_6",
+      "x": 90,
+      "y": 90
+    },
+    "facing=east,frame=7": {
+      "model": "subterrous:block/note_channel_base_on_7",
+      "x": 90,
+      "y": 90
+    },
+    "facing=north,frame=0": {
+      "model": "subterrous:block/note_channel_base_off",
+      "x": 90,
+      "y": 0
+    },
+    "facing=north,frame=1": {
+      "model": "subterrous:block/note_channel_base_on_1",
+      "x": 90,
+      "y": 0
+    },
+    "facing=north,frame=2": {
+      "model": "subterrous:block/note_channel_base_on_2",
+      "x": 90,
+      "y": 0
+    },
+    "facing=north,frame=3": {
+      "model": "subterrous:block/note_channel_base_on_3",
+      "x": 90,
+      "y": 0
+    },
+    "facing=north,frame=4": {
+      "model": "subterrous:block/note_channel_base_on_4",
+      "x": 90,
+      "y": 0
+    },
+    "facing=north,frame=5": {
+      "model": "subterrous:block/note_channel_base_on_5",
+      "x": 90,
+      "y": 0
+    },
+    "facing=north,frame=6": {
+      "model": "subterrous:block/note_channel_base_on_6",
+      "x": 90,
+      "y": 0
+    },
+    "facing=north,frame=7": {
+      "model": "subterrous:block/note_channel_base_on_7",
+      "x": 90,
+      "y": 0
+    },
+    "facing=south,frame=0": {
+      "model": "subterrous:block/note_channel_base_off",
+      "x": 90,
+      "y": 180
+    },
+    "facing=south,frame=1": {
+      "model": "subterrous:block/note_channel_base_on_1",
+      "x": 90,
+      "y": 180
+    },
+    "facing=south,frame=2": {
+      "model": "subterrous:block/note_channel_base_on_2",
+      "x": 90,
+      "y": 180
+    },
+    "facing=south,frame=3": {
+      "model": "subterrous:block/note_channel_base_on_3",
+      "x": 90,
+      "y": 180
+    },
+    "facing=south,frame=4": {
+      "model": "subterrous:block/note_channel_base_on_4",
+      "x": 90,
+      "y": 180
+    },
+    "facing=south,frame=5": {
+      "model": "subterrous:block/note_channel_base_on_5",
+      "x": 90,
+      "y": 180
+    },
+    "facing=south,frame=6": {
+      "model": "subterrous:block/note_channel_base_on_6",
+      "x": 90,
+      "y": 180
+    },
+    "facing=south,frame=7": {
+      "model": "subterrous:block/note_channel_base_on_7",
+      "x": 90,
+      "y": 180
+    },
+    "facing=up,frame=0": {
+      "model": "subterrous:block/note_channel_base_off",
+      "x": 0,
+      "y": 0
+    },
+    "facing=up,frame=1": {
+      "model": "subterrous:block/note_channel_base_on_1",
+      "x": 0,
+      "y": 0
+    },
+    "facing=up,frame=2": {
+      "model": "subterrous:block/note_channel_base_on_2",
+      "x": 0,
+      "y": 0
+    },
+    "facing=up,frame=3": {
+      "model": "subterrous:block/note_channel_base_on_3",
+      "x": 0,
+      "y": 0
+    },
+    "facing=up,frame=4": {
+      "model": "subterrous:block/note_channel_base_on_4",
+      "x": 0,
+      "y": 0
+    },
+    "facing=up,frame=5": {
+      "model": "subterrous:block/note_channel_base_on_5",
+      "x": 0,
+      "y": 0
+    },
+    "facing=up,frame=6": {
+      "model": "subterrous:block/note_channel_base_on_6",
+      "x": 0,
+      "y": 0
+    },
+    "facing=up,frame=7": {
+      "model": "subterrous:block/note_channel_base_on_7",
+      "x": 0,
+      "y": 0
+    },
+    "facing=west,frame=0": {
+      "model": "subterrous:block/note_channel_base_off",
+      "x": 90,
+      "y": 270
+    },
+    "facing=west,frame=1": {
+      "model": "subterrous:block/note_channel_base_on_1",
+      "x": 90,
+      "y": 270
+    },
+    "facing=west,frame=2": {
+      "model": "subterrous:block/note_channel_base_on_2",
+      "x": 90,
+      "y": 270
+    },
+    "facing=west,frame=3": {
+      "model": "subterrous:block/note_channel_base_on_3",
+      "x": 90,
+      "y": 270
+    },
+    "facing=west,frame=4": {
+      "model": "subterrous:block/note_channel_base_on_4",
+      "x": 90,
+      "y": 270
+    },
+    "facing=west,frame=5": {
+      "model": "subterrous:block/note_channel_base_on_5",
+      "x": 90,
+      "y": 270
+    },
+    "facing=west,frame=6": {
+      "model": "subterrous:block/note_channel_base_on_6",
+      "x": 90,
+      "y": 270
+    },
+    "facing=west,frame=7": {
+      "model": "subterrous:block/note_channel_base_on_7",
+      "x": 90,
+      "y": 270
+    }
+  }
+}

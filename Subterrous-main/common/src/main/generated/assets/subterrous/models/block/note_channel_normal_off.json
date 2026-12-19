@@ -1,0 +1,6 @@
+{
+  "parent": "subterrous:block/note_channel_off",
+  "textures": {
+    "texture": "subterrous:block/note_channel_normal_off"
+  }
+}

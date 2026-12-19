@@ -1,0 +1,16 @@
+{
+    "sources": [
+        {
+            "type": "directory",
+            "source": "tool_cladding/overrides",
+            "prefix": "tool_cladding/overrides/"
+        },
+        {
+            "type": "nexuslib:palette_template_matrix",
+            "id": "subterrous:tool_cladding",
+            "palette_key": "subterrous:tool_cladding/color_palettes/template",
+            "palette_definition_directory": "subterrous:tool_cladding/color_palettes",
+            "template_definition_directory": "subterrous:tool_cladding/overlay_templates"
+        }
+    ]
+}

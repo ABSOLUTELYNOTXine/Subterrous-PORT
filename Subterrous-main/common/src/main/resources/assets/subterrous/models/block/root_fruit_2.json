@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cross",
+  "textures": {
+    "cross": "subterrous:block/root_fruit_2"
+  }
+}

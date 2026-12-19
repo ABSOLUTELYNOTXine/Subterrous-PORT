@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "subterrous:block/dacite_pillar_top",
+    "side": "subterrous:block/dacite_pillar"
+  }
+}

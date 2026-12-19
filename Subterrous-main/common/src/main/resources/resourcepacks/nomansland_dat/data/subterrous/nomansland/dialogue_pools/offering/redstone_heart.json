@@ -1,0 +1,8 @@
+{
+  "condition": {
+    "type": "nomansland:item_conditional",
+    "items": "subterrous:redstone_heart"
+  },
+  "weight": 1,
+  "text": "A song of the world's vigor emanates from the depths;\n//the world's hearts, you may say, calling their chorus to all who may listen.\n//Its /reassuring."
+}

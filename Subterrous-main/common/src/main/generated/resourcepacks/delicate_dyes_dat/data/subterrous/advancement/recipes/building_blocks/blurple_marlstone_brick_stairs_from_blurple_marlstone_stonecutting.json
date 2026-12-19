@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_blurple_marlstone": {
+      "conditions": {
+        "items": [
+          {
+            "items": "delicate_dyes:blurple_marlstone"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "subterrous:blurple_marlstone_brick_stairs_from_blurple_marlstone_stonecutting"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_blurple_marlstone"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "subterrous:blurple_marlstone_brick_stairs_from_blurple_marlstone_stonecutting"
+    ]
+  }
+}

@@ -1,0 +1,1211 @@
+{
+  "wolfram_place": {
+    "subtitle": "subtitles.block.generic.place",
+    "sounds": [
+      "subterrous:wolfram/break1",
+      "subterrous:wolfram/break2",
+      "subterrous:wolfram/break3",
+      "subterrous:wolfram/break4"
+    ]
+  },
+  "wolfram_break": {
+    "subtitle": "subtitles.block.generic.break",
+    "sounds": [
+      "subterrous:wolfram/break1",
+      "subterrous:wolfram/break2",
+      "subterrous:wolfram/break3",
+      "subterrous:wolfram/break4"
+    ]
+  },
+  "wolfram_hit": {
+    "subtitle": "subtitles.block.generic.hit",
+    "sounds": [
+      "subterrous:wolfram/step1",
+      "subterrous:wolfram/step2",
+      "subterrous:wolfram/step3",
+      "subterrous:wolfram/step4"
+
+    ]
+  },
+  "wolfram_step": {
+    "subtitle": "subtitles.block.generic.footsteps",
+    "sounds": [
+      "subterrous:wolfram/step1",
+      "subterrous:wolfram/step2",
+      "subterrous:wolfram/step3",
+      "subterrous:wolfram/step4"
+
+    ]
+  },
+  "wolfram_fall": {
+    "subtitle": "subtitles.entity.generic.small_fall",
+    "sounds": [
+      "subterrous:wolfram/step1",
+      "subterrous:wolfram/step2",
+      "subterrous:wolfram/step3",
+      "subterrous:wolfram/step4"
+    ]
+  },
+  "wolfram_equip": {
+    "subtitle": "subtitles.subterrous.equip_wolfram",
+    "sounds": [
+      "subterrous:wolfram/equip1",
+      "subterrous:wolfram/equip2",
+      "subterrous:wolfram/equip3",
+      "subterrous:wolfram/equip4",
+      "subterrous:wolfram/equip5"
+    ]
+  },
+  "wolfram_pipe_hit": {
+    "subtitle": "subtitles.subterrous.wolfram_pipe.hit",
+    "sounds": [
+      "subterrous:wolfram/pipe_hit"
+    ]
+  },
+  "wolfram_pipe_fall": {
+    "subtitle": "subtitles.subterrous.wolfram_pipe.fall",
+    "sounds": [
+      "subterrous:wolfram/pipe_fall"
+    ]
+  },
+  "redstone_bore_place": {
+    "subtitle": "subtitles.block.generic.place",
+    "sounds": [
+      "subterrous:redstone_bore/break1",
+      "subterrous:redstone_bore/break2",
+      "subterrous:redstone_bore/break3",
+      "subterrous:redstone_bore/break4"
+    ]
+  },
+  "redstone_bore_break": {
+    "subtitle": "subtitles.block.generic.break",
+    "sounds": [
+      "subterrous:redstone_bore/break1",
+      "subterrous:redstone_bore/break2",
+      "subterrous:redstone_bore/break3",
+      "subterrous:redstone_bore/break4"
+    ]
+  },
+  "citrine_place": {
+    "subtitle": "subtitles.block.generic.place",
+    "sounds": [
+      "subterrous:citrine/place1",
+      "subterrous:citrine/place2",
+      "subterrous:citrine/place3",
+      "subterrous:citrine/place4"
+    ]
+  },
+  "citrine_break": {
+    "subtitle": "subtitles.block.generic.break",
+    "sounds": [
+      "subterrous:citrine/break1",
+      "subterrous:citrine/break2",
+      "subterrous:citrine/break3",
+      "subterrous:citrine/break4"
+    ]
+  },
+  "citrine_hit": {
+    "subtitle": "subtitles.block.generic.hit",
+    "sounds": [
+      "subterrous:citrine/hit1",
+      "subterrous:citrine/hit2",
+      "subterrous:citrine/hit3",
+      "subterrous:citrine/hit4"
+    ]
+  },
+  "citrine_step": {
+    "subtitle": "subtitles.block.generic.footsteps",
+    "sounds": [
+      "subterrous:citrine/hit1",
+      "subterrous:citrine/hit2",
+      "subterrous:citrine/hit3",
+      "subterrous:citrine/hit4"
+    ]
+  },
+  "citrine_fall": {
+    "subtitle": "subtitles.entity.generic.small_fall",
+    "sounds": [
+      "subterrous:citrine/hit1",
+      "subterrous:citrine/hit2",
+      "subterrous:citrine/hit3",
+      "subterrous:citrine/hit4"
+    ]
+  },
+  "lucent_glass_place": {
+    "subtitle": "subtitles.block.generic.place",
+    "sounds": [
+      "subterrous:lucent_glass/place1",
+      "subterrous:lucent_glass/place2",
+      "subterrous:lucent_glass/place3",
+      "subterrous:lucent_glass/place4"
+    ]
+  },
+  "lucent_glass_break": {
+    "subtitle": "subtitles.block.generic.break",
+    "sounds": [
+      "subterrous:lucent_glass/break1",
+      "subterrous:lucent_glass/break2",
+      "subterrous:lucent_glass/break3"
+    ]
+  },
+  "lucent_glass_hit": {
+    "subtitle": "subtitles.block.generic.hit",
+    "sounds": [
+      "step/stone1",
+      "step/stone2",
+      "step/stone3",
+      "step/stone4",
+      "step/stone5",
+      "step/stone6"
+    ]
+  },
+  "lucent_glass_step": {
+    "subtitle": "subtitles.block.generic.footsteps",
+    "sounds": [
+      "step/stone1",
+      "step/stone2",
+      "step/stone3",
+      "step/stone4",
+      "step/stone5",
+      "step/stone6"
+    ]
+  },
+  "lucent_glass_fall": {
+    "subtitle": "subtitles.entity.generic.small_fall",
+    "sounds": [
+      "step/stone1",
+      "step/stone2",
+      "step/stone3",
+      "step/stone4",
+      "step/stone5",
+      "step/stone6"
+    ]
+  },
+  "citrine_rose_place": {
+    "subtitle": "subtitles.block.generic.place",
+    "sounds": [
+      "subterrous:citrine_rose/break1",
+      "subterrous:citrine_rose/break2",
+      "subterrous:citrine_rose/break3"
+    ]
+  },
+  "citrine_rose_break": {
+    "subtitle": "subtitles.block.generic.break",
+    "sounds": [
+      "subterrous:citrine_rose/break1",
+      "subterrous:citrine_rose/break2",
+      "subterrous:citrine_rose/break3"
+    ]
+  },
+  "light_wood_place": {
+    "subtitle": "subtitles.block.generic.place",
+    "sounds": [
+      "subterrous:light_wood/place1",
+      "subterrous:light_wood/place2",
+      "subterrous:light_wood/place3"
+    ]
+  },
+  "light_wood_break": {
+    "subtitle": "subtitles.block.generic.break",
+    "sounds": [
+      "subterrous:light_wood/place1",
+      "subterrous:light_wood/place2",
+      "subterrous:light_wood/place3"
+    ]
+  },
+  "light_wood_hit": {
+    "subtitle": "subtitles.block.generic.hit",
+    "sounds": [
+      "subterrous:light_wood/place1",
+      "subterrous:light_wood/place2",
+      "subterrous:light_wood/place3"
+    ]
+  },
+  "light_wood_step": {
+    "subtitle": "subtitles.block.generic.footsteps",
+    "sounds": [
+      "subterrous:light_wood/place1",
+      "subterrous:light_wood/place2",
+      "subterrous:light_wood/place3"
+    ]
+  },
+  "light_wood_fall": {
+    "subtitle": "subtitles.entity.generic.small_fall",
+    "sounds": [
+      "subterrous:light_wood/place1",
+      "subterrous:light_wood/place2",
+      "subterrous:light_wood/place3"
+    ]
+  },
+  "rootwood_place": {
+    "subtitle": "subtitles.block.generic.place",
+    "sounds": [
+      "subterrous:rootwood/break1",
+      "subterrous:rootwood/break2",
+      "subterrous:rootwood/break3"
+    ]
+  },
+  "rootwood_break": {
+    "subtitle": "subtitles.block.generic.break",
+    "sounds": [
+      "subterrous:rootwood/break1",
+      "subterrous:rootwood/break2",
+      "subterrous:rootwood/break3"
+    ]
+  },
+  "rootwood_hit": {
+    "subtitle": "subtitles.block.generic.hit",
+    "sounds": [
+      "step/wood1",
+      "step/wood2",
+      "step/wood3",
+      "step/wood4",
+      "step/wood5",
+      "step/wood6"
+    ]
+  },
+  "rootwood_step": {
+    "subtitle": "subtitles.block.generic.footsteps",
+    "sounds": [
+      "step/wood1",
+      "step/wood2",
+      "step/wood3",
+      "step/wood4",
+      "step/wood5",
+      "step/wood6"
+    ]
+  },
+  "rootwood_fall": {
+    "subtitle": "subtitles.entity.generic.small_fall",
+    "sounds": [
+      "step/wood1",
+      "step/wood2",
+      "step/wood3",
+      "step/wood4",
+      "step/wood5",
+      "step/wood6"
+    ]
+  },
+
+  "marlstone_place": {
+    "subtitle": "subtitles.block.generic.place",
+    "sounds": [
+      "subterrous:marlstone/break1",
+      "subterrous:marlstone/break2",
+      "subterrous:marlstone/break3",
+      "subterrous:marlstone/break4"
+    ]
+  },
+  "marlstone_break": {
+    "subtitle": "subtitles.block.generic.break",
+    "sounds": [
+      "subterrous:marlstone/break1",
+      "subterrous:marlstone/break2",
+      "subterrous:marlstone/break3",
+      "subterrous:marlstone/break4"
+    ]
+  },
+  "marlstone_hit": {
+    "subtitle": "subtitles.block.generic.hit",
+    "sounds": [
+      "subterrous:marlstone/hit1",
+      "subterrous:marlstone/hit2",
+      "subterrous:marlstone/hit3",
+      "subterrous:marlstone/hit4",
+      "subterrous:marlstone/hit5",
+      "subterrous:marlstone/hit6"
+    ]
+  },
+  "marlstone_step": {
+    "subtitle": "subtitles.block.generic.footsteps",
+    "sounds": [
+      "subterrous:marlstone/hit1",
+      "subterrous:marlstone/hit2",
+      "subterrous:marlstone/hit3",
+      "subterrous:marlstone/hit4",
+      "subterrous:marlstone/hit5",
+      "subterrous:marlstone/hit6"
+    ]
+  },
+  "marlstone_fall": {
+    "subtitle": "subtitles.entity.generic.small_fall",
+    "sounds": [
+      "subterrous:marlstone/hit1",
+      "subterrous:marlstone/hit2",
+      "subterrous:marlstone/hit3",
+      "subterrous:marlstone/hit4",
+      "subterrous:marlstone/hit5",
+      "subterrous:marlstone/hit6"
+    ]
+  },
+
+  "redstone_crystal_place": {
+    "subtitle": "subtitles.block.generic.place",
+    "sounds": [
+      "subterrous:redstone_crystal/place1",
+      "subterrous:redstone_crystal/place2",
+      "subterrous:redstone_crystal/place3",
+      "subterrous:redstone_crystal/place4"
+    ]
+  },
+  "redstone_crystal_break": {
+    "subtitle": "subtitles.block.generic.break",
+    "sounds": [
+      "subterrous:redstone_crystal/break1",
+      "subterrous:redstone_crystal/break2",
+      "subterrous:redstone_crystal/break3",
+      "subterrous:redstone_crystal/break4"
+    ]
+  },
+  "redstone_crystal_hit": {
+    "subtitle": "subtitles.block.generic.hit",
+    "sounds": [
+      "subterrous:redstone_crystal/step1",
+      "subterrous:redstone_crystal/step2",
+      "subterrous:redstone_crystal/step3",
+      "subterrous:redstone_crystal/step4"
+    ]
+  },
+  "redstone_crystal_step": {
+    "subtitle": "subtitles.block.generic.footsteps",
+    "sounds": [
+      "subterrous:redstone_crystal/step1",
+      "subterrous:redstone_crystal/step2",
+      "subterrous:redstone_crystal/step3",
+      "subterrous:redstone_crystal/step4"
+    ]
+  },
+  "redstone_crystal_fall": {
+    "subtitle": "subtitles.entity.generic.small_fall",
+    "sounds": [
+      "subterrous:redstone_crystal/step1",
+      "subterrous:redstone_crystal/step2",
+      "subterrous:redstone_crystal/step3",
+      "subterrous:redstone_crystal/step4"
+    ]
+  },
+
+
+  "redstone_dust_place": {
+    "subtitle": "subtitles.block.generic.place",
+    "sounds": [
+      "subterrous:redstone_dust/place1",
+      "subterrous:redstone_dust/place2",
+      "subterrous:redstone_dust/place3",
+      "subterrous:redstone_dust/place4"
+    ]
+  },
+  "redstone_dust_break": {
+    "subtitle": "subtitles.block.generic.break",
+    "sounds": [
+      "subterrous:redstone_dust/place1",
+      "subterrous:redstone_dust/place2",
+      "subterrous:redstone_dust/place3",
+      "subterrous:redstone_dust/place4"
+    ]
+  },
+  "redstone_dust_hit": {
+    "subtitle": "subtitles.block.generic.hit",
+    "sounds": [
+      "subterrous:redstone_dust/place1",
+      "subterrous:redstone_dust/place2",
+      "subterrous:redstone_dust/place3",
+      "subterrous:redstone_dust/place4"
+    ]
+  },
+  "redstone_dust_step": {
+    "subtitle": "subtitles.block.generic.footsteps",
+    "sounds": [
+      "subterrous:redstone_dust/place1",
+      "subterrous:redstone_dust/place2",
+      "subterrous:redstone_dust/place3",
+      "subterrous:redstone_dust/place4"
+    ]
+  },
+  "redstone_dust_fall": {
+    "subtitle": "subtitles.entity.generic.small_fall",
+    "sounds": [
+      "subterrous:redstone_dust/place1",
+      "subterrous:redstone_dust/place2",
+      "subterrous:redstone_dust/place3",
+      "subterrous:redstone_dust/place4"
+
+    ]
+  },
+
+  "gem_torch_place": {
+    "subtitle": "subtitles.block.generic.place",
+    "sounds": [
+      "subterrous:gem_torch/place1",
+      "subterrous:gem_torch/place2",
+      "subterrous:gem_torch/place3",
+      "subterrous:gem_torch/place4"
+    ]
+  },
+  "gem_torch_break": {
+    "subtitle": "subtitles.block.generic.break",
+    "sounds": [
+      "subterrous:gem_torch/place1",
+      "subterrous:gem_torch/place2",
+      "subterrous:gem_torch/place3",
+      "subterrous:gem_torch/place4"
+    ]
+  },
+  "gem_torch_hit": {
+    "subtitle": "subtitles.block.generic.hit",
+    "sounds": [
+      "step/wood1",
+      "step/wood2",
+      "step/wood3",
+      "step/wood4",
+      "step/wood5",
+      "step/wood6"
+    ]
+  },
+  "gem_torch_step": {
+    "subtitle": "subtitles.block.generic.footsteps",
+    "sounds": [
+      "step/wood1",
+      "step/wood2",
+      "step/wood3",
+      "step/wood4",
+      "step/wood5",
+      "step/wood6"
+    ]
+  },
+  "gem_torch_fall": {
+    "subtitle": "subtitles.entity.generic.small_fall",
+    "sounds": [
+      "step/wood1",
+      "step/wood2",
+      "step/wood3",
+      "step/wood4",
+      "step/wood5",
+      "step/wood6"
+    ]
+  },
+  "sparkgel_place": {
+    "subtitle": "subtitles.block.generic.place",
+    "sounds": [
+      "subterrous:sparkslime/big1",
+      "subterrous:sparkslime/big2",
+      "subterrous:sparkslime/big3",
+      "subterrous:sparkslime/big4"
+    ]
+  },
+  "sparkgel_break": {
+    "subtitle": "subtitles.block.generic.break",
+    "sounds": [
+      "subterrous:sparkslime/big1",
+      "subterrous:sparkslime/big2",
+      "subterrous:sparkslime/big3",
+      "subterrous:sparkslime/big4"
+    ]
+  },
+  "sparkgel_hit": {
+    "subtitle": "subtitles.block.generic.hit",
+    "sounds": [
+      "subterrous:sparkslime/small1",
+      "subterrous:sparkslime/small2",
+      "subterrous:sparkslime/small3",
+      "subterrous:sparkslime/small4"
+
+    ]
+  },
+  "sparkgel_step": {
+    "subtitle": "subtitles.block.generic.footsteps",
+    "sounds": [
+      "subterrous:sparkslime/small1",
+      "subterrous:sparkslime/small2",
+      "subterrous:sparkslime/small3",
+      "subterrous:sparkslime/small4"
+
+    ]
+  },
+  "sparkgel_fall": {
+    "subtitle": "subtitles.entity.generic.small_fall",
+    "sounds": [
+      "subterrous:sparkslime/small1",
+      "subterrous:sparkslime/small2",
+      "subterrous:sparkslime/small3",
+      "subterrous:sparkslime/small4"
+    ]
+  },
+
+  "throwing_pick_throw": {
+    "subtitle": "subtitles.subterrous.entity.throwing_pick.throw",
+    "sounds": [
+      "subterrous:throwing_pick/throw1",
+      "subterrous:throwing_pick/throw2"
+    ]
+  },
+  "throwing_pick_hit": {
+    "subtitle": "subtitles.subterrous.entity.throwing_pick.hit",
+    "sounds": [
+      "subterrous:throwing_pick/hit1",
+      "subterrous:throwing_pick/hit2"
+    ]
+  },
+  "throwing_pick_break": {
+    "subtitle": "subtitles.subterrous.entity.throwing_pick.break",
+    "sounds": [
+      "subterrous:throwing_pick/break1",
+      "subterrous:throwing_pick/break2"
+    ]
+  },
+  "note_channel_harp": {
+    "subtitle": "subtitles.subterrous.block.note_channel.note",
+    "sounds": [
+      "subterrous:note_channel/harp/harp"
+    ]
+  },
+  "note_channel_harp_start": {
+    "subtitle": "subtitles.subterrous.block.note_channel.note",
+    "sounds": [
+      "subterrous:note_channel/harp/start"
+    ]
+  },
+  "note_channel_bit": {
+    "subtitle": "subtitles.subterrous.block.note_channel.note",
+    "sounds": [
+      "subterrous:note_channel/bit/bit"
+    ]
+  },
+  "note_channel_bit_start": {
+    "subtitle": "subtitles.subterrous.block.note_channel.note",
+    "sounds": [
+      "subterrous:note_channel/bit/start"
+    ]
+  },
+  "note_channel_bass": {
+    "subtitle": "subtitles.subterrous.block.note_channel.note",
+    "sounds": [
+      "subterrous:note_channel/bass/bass"
+    ]
+  },
+  "note_channel_bass_start": {
+    "subtitle": "subtitles.subterrous.block.note_channel.note",
+    "sounds": [
+      "subterrous:note_channel/bass/start"
+    ]
+  },
+  "note_channel_pling": {
+    "subtitle": "subtitles.subterrous.block.note_channel.note",
+    "sounds": [
+      "subterrous:note_channel/pling/pling"
+    ]
+  },
+  "note_channel_pling_start": {
+    "subtitle": "subtitles.subterrous.block.note_channel.note",
+    "sounds": [
+      "subterrous:note_channel/pling/start"
+    ]
+  },
+  "note_channel_bell": {
+    "subtitle": "subtitles.subterrous.block.note_channel.note",
+    "sounds": [
+      "subterrous:note_channel/bell/bell"
+    ]
+  },
+  "note_channel_bell_start": {
+    "subtitle": "subtitles.subterrous.block.note_channel.note",
+    "sounds": [
+      "subterrous:note_channel/bell/start"
+    ]
+  },
+  "note_channel_didgeridoo": {
+    "subtitle": "subtitles.subterrous.block.note_channel.note",
+    "sounds": [
+      "subterrous:note_channel/didgeridoo/didgeridoo"
+    ]
+  },
+  "note_channel_didgeridoo_start": {
+    "subtitle": "subtitles.subterrous.block.note_channel.note",
+    "sounds": [
+      "subterrous:note_channel/didgeridoo/start"
+    ]
+  },
+  "note_channel_flute": {
+    "subtitle": "subtitles.subterrous.block.note_channel.note",
+    "sounds": [
+      "subterrous:note_channel/flute/flute"
+    ]
+  },
+  "note_channel_flute_start": {
+    "subtitle": "subtitles.subterrous.block.note_channel.note",
+    "sounds": [
+      "subterrous:note_channel/flute/start"
+    ]
+  },
+  "note_channel_icechime": {
+    "subtitle": "subtitles.subterrous.block.note_channel.note",
+    "sounds": [
+      "subterrous:note_channel/icechime/icechime"
+    ]
+  },
+  "note_channel_icechime_start": {
+    "subtitle": "subtitles.subterrous.block.note_channel.note",
+    "sounds": [
+      "subterrous:note_channel/icechime/start"
+    ]
+  },
+  "note_channel_electric_guitar": {
+    "subtitle": "subtitles.subterrous.block.note_channel.note",
+    "sounds": [
+      "subterrous:note_channel/electric_guitar/electric_guitar"
+    ]
+  },
+  "note_channel_electric_guitar_start": {
+    "subtitle": "subtitles.subterrous.block.note_channel.note",
+    "sounds": [
+      "subterrous:note_channel/electric_guitar/start"
+    ]
+  },
+  "redstone_bore_charge": {
+    "subtitle": "subtitles.subterrous.block.redstone_bore.charge",
+    "sounds": [
+      "subterrous:sparkslime/big1",
+      "subterrous:sparkslime/big2",
+      "subterrous:sparkslime/big3",
+      "subterrous:sparkslime/big4"
+    ]
+  },
+  "redstone_bore_succeed": {
+    "subtitle": "subtitles.subterrous.block.redstone_bore.succeed",
+    "sounds": [
+      "subterrous:redstone_bore/succeed"
+    ]
+  },
+  "redstone_bore_fail": {
+    "subtitle": "subtitles.subterrous.block.redstone_bore.fail",
+    "sounds": [
+      "subterrous:redstone_bore/fail"
+    ]
+  },
+  "erythmite_ambient": {
+    "subtitle": "subtitles.subterrous.erythmite.ambient",
+    "sounds": [
+      "subterrous:erythmite/ambient1",
+      "subterrous:erythmite/ambient2",
+      "subterrous:erythmite/ambient3",
+      "subterrous:erythmite/ambient4"
+    ]
+  },
+  "erythmite_hurt": {
+    "subtitle": "subtitles.subterrous.erythmite.hurt",
+    "sounds": [
+      "subterrous:erythmite/hurt1",
+      "subterrous:erythmite/hurt2",
+      "subterrous:erythmite/hurt3"
+    ]
+  },
+  "erythmite_step": {
+    "subtitle": "subtitles.subterrous.erythmite.step",
+    "sounds": [
+      "subterrous:erythmite/step1",
+      "subterrous:erythmite/step2",
+      "subterrous:erythmite/step3"
+    ]
+  },
+  "erythmite_shear": {
+    "subtitle": "entity.sheep.shear",
+    "sounds": [
+      "mob/sheep/shear"
+    ]
+  },
+  "erythmite_lay_eggs": {
+    "subtitle": "subtitles.subterrous.erythmite.lay_eggs",
+    "sounds": [
+      "mob/frog/lay_spawn1",
+      "mob/frog/lay_spawn2"
+    ]
+  },
+  "erythmite_eggs_grow": {
+    "subtitle": "subtitles.subterrous.erythmite_eggs.grow",
+    "sounds": [
+      "block/frogspawn/step1",
+      "block/frogspawn/step2",
+      "block/frogspawn/step3",
+      "block/frogspawn/step4",
+      "block/frogspawn/step5",
+      "block/frogspawn/step6"
+    ]
+  },
+  "erythmite_eggs_hatch": {
+    "subtitle": "subtitles.subterrous.erythmite_eggs.hatch",
+    "sounds": [
+      "block/frogspawn/hatch1",
+      "block/frogspawn/hatch2",
+      "block/frogspawn/hatch3",
+      "block/frogspawn/hatch4",
+      "block/frogspawn/hatch5"
+    ]
+  },
+  "sparkslime_death": {
+    "subtitle": "subtitles.subterrous.sparkslime.death",
+    "sounds": [
+      "subterrous:sparkslime/big1",
+      "subterrous:sparkslime/big2",
+      "subterrous:sparkslime/big3",
+      "subterrous:sparkslime/big4"
+    ]
+  },
+  "sparkslime_death_small": {
+    "subtitle": "subtitles.subterrous.sparkslime.death",
+    "sounds": [
+      "subterrous:sparkslime/small1",
+      "subterrous:sparkslime/small2",
+      "subterrous:sparkslime/small3",
+      "subterrous:sparkslime/small4",
+      "subterrous:sparkslime/small5"
+    ]
+  },
+  "sparkslime_hurt": {
+    "subtitle": "subtitles.subterrous.sparkslime.hurt",
+    "sounds": [
+      "subterrous:sparkslime/big1",
+      "subterrous:sparkslime/big2",
+      "subterrous:sparkslime/big3",
+      "subterrous:sparkslime/big4"
+    ]
+  },
+  "sparkslime_hurt_small": {
+    "subtitle": "subtitles.subterrous.sparkslime.hurt",
+    "sounds": [
+      "subterrous:sparkslime/small1",
+      "subterrous:sparkslime/small2",
+      "subterrous:sparkslime/small3",
+      "subterrous:sparkslime/small4",
+      "subterrous:sparkslime/small5"
+    ]
+  },
+  "sparkslime_jump": {
+    "subtitle": "subtitles.subterrous.sparkslime.squish",
+    "sounds": [
+      "subterrous:sparkslime/big1",
+      "subterrous:sparkslime/big2",
+      "subterrous:sparkslime/big3",
+      "subterrous:sparkslime/big4"
+    ]
+  },
+  "sparkslime_jump_small": {
+    "subtitle": "subtitles.subterrous.sparkslime.squish",
+    "sounds": [
+      "subterrous:sparkslime/small1",
+      "subterrous:sparkslime/small2",
+      "subterrous:sparkslime/small3",
+      "subterrous:sparkslime/small4",
+      "subterrous:sparkslime/small5"
+    ]
+  },
+  "sparkslime_squish": {
+    "subtitle": "subtitles.subterrous.sparkslime.squish",
+    "sounds": [
+      "subterrous:sparkslime/big1",
+      "subterrous:sparkslime/big2",
+      "subterrous:sparkslime/big3",
+      "subterrous:sparkslime/big4"
+    ]
+  },
+  "sparkslime_squish_small": {
+    "subtitle": "subtitles.subterrous.sparkslime.squish",
+    "sounds": [
+      "subterrous:sparkslime/small1",
+      "subterrous:sparkslime/small2",
+      "subterrous:sparkslime/small3",
+      "subterrous:sparkslime/small4",
+      "subterrous:sparkslime/small5"
+    ]
+  },
+  "sparkslime_leap": {
+    "subtitle": "subtitles.subterrous.sparkslime.leap",
+    "sounds": [
+      "subterrous:sparkslime/leap1"
+    ]
+  },
+  "sparkslime_attack": {
+    "subtitle": "subtitles.subterrous.sparkslime.attack",
+    "sounds": [
+      "subterrous:sparkslime/attack1",
+      "subterrous:sparkslime/attack2"
+    ]
+  },
+  "sparkgel_explosion": {
+    "subtitle": "subtitles.subterrous.sparkgel_explosion",
+    "sounds": [
+      "random/explode1",
+      "random/explode2",
+      "random/explode3",
+      "random/explode4"
+    ]
+  },
+  "miasmer_ambient": {
+    "subtitle": "subtitles.subterrous.miasmer.ambient",
+    "sounds": [
+      "subterrous:miasmer/ambient1",
+      "subterrous:miasmer/ambient2",
+      "subterrous:miasmer/ambient3",
+      "subterrous:miasmer/ambient4"
+    ]
+  },
+  "miasmer_release_redrift": {
+    "subtitle": "subtitles.subterrous.miasmer.release_redrift",
+    "sounds": [
+      "subterrous:miasmer/release1",
+      "subterrous:miasmer/release2"
+    ]
+  },
+  "miasmer_hurt": {
+    "subtitle": "subtitles.subterrous.miasmer.hurt",
+    "sounds": [
+      "subterrous:miasmer/hurt1",
+      "subterrous:miasmer/hurt2",
+      "subterrous:miasmer/hurt3",
+      "subterrous:miasmer/hurt4"
+    ]
+  },
+  "miasmer_death": {
+    "subtitle": "subtitles.subterrous.miasmer.death",
+    "sounds": [
+      "subterrous:miasmer/death1",
+      "subterrous:miasmer/death2",
+      "subterrous:miasmer/death3",
+      "subterrous:miasmer/death4"
+    ]
+  },
+  "miasmer_head_release_redrift": {
+    "subtitle": "subtitles.subterrous.miasmer_head.release_redrift",
+    "sounds": [
+      "subterrous:miasmer/release1",
+      "subterrous:miasmer/release2"
+    ]
+  },
+  "redrifted": {
+    "sounds": [
+      "subterrous:miasmer/redrifted"
+    ]
+  },
+  "dnt_release_redrift": {
+    "subtitle": "subtitles.subterrous.dnt.release_redrift",
+    "sounds": [
+      "subterrous:miasmer/release1",
+      "subterrous:miasmer/release2"
+    ]
+  },
+  "redrift_bottle_throw": {
+    "subtitle": "subtitles.entity.potion.throw",
+    "sounds": [
+      "random/bow"
+    ]
+  },
+  "bottle_fill_redrift": {
+    "subtitle": "subtitles.item.bottle.fill",
+    "sounds": [
+      "item/bottle/fill_dragonbreath1",
+      "item/bottle/fill_dragonbreath2"
+    ]
+  },
+  "dnt_primed": {
+    "subtitle": "subtitles.subterrous.dnt.primed",
+    "sounds": [
+      "random/fuse"
+    ]
+  },
+  "stochastor_click": {
+    "subtitle": "subtitles.subterrous.stochastor.click",
+    "sounds": [
+      "random/click"
+    ]
+  },
+  "stopwatch_start": {
+    "subtitle": "subtitles.subterrous.stopwatch.click",
+    "sounds": [
+      "subterrous:stopwatch/start_1",
+      "subterrous:stopwatch/start_2",
+      "subterrous:stopwatch/start_3"
+    ]
+  },
+  "stopwatch_stop": {
+    "subtitle": "subtitles.subterrous.stopwatch.click",
+    "sounds": [
+      "subterrous:stopwatch/stop_1",
+      "subterrous:stopwatch/stop_2",
+      "subterrous:stopwatch/stop_3"
+    ]
+  },
+  "stopwatch_reset": {
+    "subtitle": "subtitles.subterrous.stopwatch.click",
+    "sounds": [
+      "subterrous:stopwatch/reset_1",
+      "subterrous:stopwatch/reset_2",
+      "subterrous:stopwatch/reset_3"
+    ]
+  },
+  "stopwatch_tick": {
+    "subtitle": "subtitles.subterrous.stopwatch.tick",
+    "sounds": [
+      "subterrous:stopwatch/tick_1",
+      "subterrous:stopwatch/tick_2",
+      "subterrous:stopwatch/tick_3"
+    ]
+  },
+  "redstone_heart_ambient": {
+    "subtitle": "subtitles.subterrous.redstone_heart.ambient",
+    "sounds": [
+      "subterrous:redstone_heart/ambient_1",
+      "subterrous:redstone_heart/ambient_2",
+      "subterrous:redstone_heart/ambient_3"
+    ]
+  },
+  "redstone_heart_pulse": {
+    "subtitle": "subtitles.subterrous.redstone_heart.pulse",
+    "sounds": [
+      "subterrous:redstone_heart/pulse_1",
+      "subterrous:redstone_heart/pulse_2",
+      "subterrous:redstone_heart/pulse_3",
+      "subterrous:redstone_heart/pulse_4"
+    ]
+  },
+  "redstone_heart_pulse_small": {
+    "subtitle": "subtitles.subterrous.redstone_heart.pulse",
+    "sounds": [
+      "subterrous:redstone_heart/pulse_small_1",
+      "subterrous:redstone_heart/pulse_small_2",
+      "subterrous:redstone_heart/pulse_small_3",
+      "subterrous:redstone_heart/pulse_small_4"
+    ]
+  },
+  "redstone_arc": {
+    "subtitle": "subtitles.subterrous.redstone_arc",
+    "sounds": [
+      "subterrous:redstone_cluster/arc_1",
+      "subterrous:redstone_cluster/arc_2",
+      "subterrous:redstone_cluster/arc_3"
+    ]
+  },
+  "ledger_page_turn": {
+    "subtitle": "subtitles.item.book.page_turn",
+    "sounds": [
+      "subterrous:ledger/pageturn1",
+      "subterrous:ledger/pageturn2",
+      "subterrous:ledger/pageturn3",
+      "subterrous:ledger/pageturn4"
+    ]
+  },
+  "ledger_button": {
+    "subtitle": "subtitles.item.book.page_turn",
+    "sounds": [
+      "subterrous:ledger/button1",
+      "subterrous:ledger/button2"
+    ]
+  },
+  "ledger_use": {
+    "subtitle": "subtitles.subterrous.ledger.use",
+    "sounds": [
+      "subterrous:ledger/use1",
+      "subterrous:ledger/use2",
+      "subterrous:ledger/use3"
+    ]
+  },
+  "inventory_node_ping": {
+    "subtitle": "subtitles.subterrous.inventory_node.ping",
+    "sounds": [
+      "subterrous:inventory_node/ping1"
+    ]
+  },
+  "transponder_compass_link": {
+    "subtitle": "subtitles.subterrous.transponder_compass.link",
+    "sounds": [
+      "block/lodestone/lock1",
+      "block/lodestone/lock2"
+    ]
+  },
+  "transponder_compass_unlink": {
+    "subtitle": "subtitles.subterrous.transponder_compass.unlink",
+    "sounds": [
+      "block/lodestone/lock1",
+      "block/lodestone/lock2"
+    ]
+  },
+  "transponder_compass_equip": {
+    "subtitle": "subtitles.subterrous.transponder_compass.equip",
+    "sounds": [
+      "block/lodestone/lock1",
+      "block/lodestone/lock2"
+    ]
+  },
+  "transponder_compass_unequip": {
+    "subtitle": "subtitles.subterrous.transponder_compass.unequip",
+    "sounds": [
+      "item/armor/equip_generic1",
+      "item/armor/equip_generic2",
+      "item/armor/equip_generic3",
+      "item/armor/equip_generic4",
+      "item/armor/equip_generic5",
+      "item/armor/equip_generic6"
+    ]
+  },
+  "bulwark_bash_readies": {
+    "subtitle": "subtitles.subterrous.bulwark.bash_readies",
+    "sounds": [
+      "item/armor/equip_generic1",
+      "item/armor/equip_generic2",
+      "item/armor/equip_generic3",
+      "item/armor/equip_generic4",
+      "item/armor/equip_generic5",
+      "item/armor/equip_generic6"
+    ]
+  },
+  "bulwark_pull_up": {
+    "subtitle": "subtitles.subterrous.bulwark.pull_up",
+    "sounds": [
+      "item/armor/equip_generic1",
+      "item/armor/equip_generic2",
+      "item/armor/equip_generic3",
+      "item/armor/equip_generic4",
+      "item/armor/equip_generic5",
+      "item/armor/equip_generic6"
+    ]
+  },
+  "bulwark_hoist": {
+    "subtitle": "subtitles.subterrous.bulwark.hoist",
+    "sounds": [
+      "item/armor/equip_generic1",
+      "item/armor/equip_generic2",
+      "item/armor/equip_generic3",
+      "item/armor/equip_generic4",
+      "item/armor/equip_generic5",
+      "item/armor/equip_generic6"
+    ]
+  },
+  "bulwark_equip": {
+    "subtitle": "subtitles.subterrous.bulwark.equip",
+    "sounds": [
+      "item/armor/equip_generic1",
+      "item/armor/equip_generic2",
+      "item/armor/equip_generic3",
+      "item/armor/equip_generic4",
+      "item/armor/equip_generic5",
+      "item/armor/equip_generic6"
+    ]
+  },
+  "citrine_rose_ignite": {
+    "subtitle": "subtitles.subterrous.citrine_rose.ignite",
+    "sounds": [
+      "subterrous:citrine_rose/ignite1"
+    ]
+  },
+  "amethyst_twinkle": {
+    "subtitle": "subtitles.block.amethyst_block.resonate",
+    "sounds": [
+      "subterrous:amethyst/twinkle1",
+      "subterrous:amethyst/twinkle2",
+      "subterrous:amethyst/twinkle3"
+    ]
+  },
+  "glass_bulb_activate": {
+    "subtitle": "subtitles.subterrous.glass_bulb.activate",
+    "sounds": [
+      "subterrous:glass_bulb/on_1",
+      "subterrous:glass_bulb/on_2",
+      "subterrous:glass_bulb/on_3"
+    ]
+  },
+  "glass_bulb_ambient": {
+    "subtitle": "subtitles.subterrous.glass_bulb.ambient",
+    "sounds": [
+      "subterrous:glass_bulb/ambient_1",
+      "subterrous:glass_bulb/ambient_2",
+      "subterrous:glass_bulb/ambient_3"
+    ]
+  },
+  "bulwark_bash": {
+    "subtitle": "subtitles.subterrous.bulwark.bash",
+    "sounds": [
+      "subterrous:bulwark/bash1",
+      "subterrous:bulwark/bash2",
+      "subterrous:bulwark/bash3",
+      "subterrous:bulwark/bash4"
+    ]
+  },
+  "disc_jeljamstra": {
+    "sounds": [
+      {
+        "name": "subterrous:disc/jeljamstra",
+        "stream": true
+      }
+    ]
+  },
+  "disc_chalcogen": {
+    "sounds": [
+      {
+        "name": "subterrous:disc/chalcogen",
+        "stream": true
+      }
+    ]
+  },
+  "disc_krystelle": {
+    "sounds": [
+      {
+        "name": "subterrous:disc/krystelle",
+        "stream": true
+      }
+    ]
+  },
+  "ambience_disc_endless_citrine": {
+    "sounds": [
+      {
+        "name": "subterrous:disc/ambience/endless_citrine",
+        "stream": true
+      }
+    ]
+  },
+  "ambience_disc_redsun": {
+    "sounds": [
+      {
+        "name": "subterrous:disc/ambience/redsun",
+        "stream": true
+      }
+    ]
+  },
+  "ambience_disc_scarlet_asphyxiation": {
+    "sounds": [
+      {
+        "name": "subterrous:disc/ambience/scarlet_asphyxiation",
+        "stream": true
+      }
+    ]
+  },
+  "music_redstone_caves": {
+    "sounds": [
+      {
+        "name": "subterrous:music/scarlet_asphyxiation",
+        "stream": true
+      },
+      {
+        "name": "subterrous:music/scarlet_asphyxiation",
+        "stream": true
+      },
+      {
+        "name": "subterrous:music/redsun",
+        "stream": true
+      },
+      {
+        "name": "subterrous:music/redsun",
+        "stream": true
+      },
+      {
+        "name": "music/game/deeper",
+        "stream": true
+      },
+      {
+        "name": "music/game/ancestry",
+        "stream": true
+      },
+      {
+        "name": "music/game/oxygene",
+        "stream": true
+      }
+    ]
+  }
+}

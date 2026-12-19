@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_wolfram_ore": {
+      "conditions": {
+        "items": [
+          {
+            "items": "subterrous:wolfram_ore"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "bountifulfares:raw_wolfram_from_wolfram_ore_milling"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_wolfram_ore"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "bountifulfares:raw_wolfram_from_wolfram_ore_milling"
+    ]
+  }
+}

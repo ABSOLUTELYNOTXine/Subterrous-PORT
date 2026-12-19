@@ -1,0 +1,6 @@
+{
+  "parent": "subterrous:block/template_inventory_node_lower",
+  "textures": {
+    "texture": "delicate_dyes:block/sangria_inventory_node"
+  }
+}

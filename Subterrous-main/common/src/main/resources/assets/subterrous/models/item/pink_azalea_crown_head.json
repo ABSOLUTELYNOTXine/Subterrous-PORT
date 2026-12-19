@@ -1,0 +1,50 @@
+{
+	"credit": "Made with Blockbench by Hecco",
+	"textures": {
+		"0": "subterrous:item/pink_azalea_crown_head"
+	},
+	"elements": [
+		{
+			"from": [3, 3, 3.5],
+			"to": [13, 7, 3.5],
+			"rotation": {"angle": 22.5, "axis": "x", "origin": [4, 7, 3.5]},
+			"faces": {
+				"north": {"uv": [0, 0, 10, 4], "texture": "#0"},
+				"south": {"uv": [0, 0, 10, 4], "texture": "#0"}
+			}
+		},
+		{
+			"from": [12.5, 3, 3.25],
+			"to": [12.5, 7, 12.75],
+			"rotation": {"angle": 22.5, "axis": "z", "origin": [12.5, 7, 12.5]},
+			"faces": {
+				"east": {"uv": [0, 4, 9, 8], "texture": "#0"},
+				"west": {"uv": [9, 4, 0, 8], "texture": "#0"}
+			}
+		},
+		{
+			"from": [3.5, 3, 3.25],
+			"to": [3.5, 7, 12.75],
+			"rotation": {"angle": -22.5, "axis": "z", "origin": [3.5, 7, 12.5]},
+			"faces": {
+				"east": {"uv": [0, 4, 9, 8], "texture": "#0"},
+				"west": {"uv": [9, 4, 0, 8], "texture": "#0"}
+			}
+		},
+		{
+			"from": [2.75, 2, 12.5],
+			"to": [13.25, 6, 12.5],
+			"rotation": {"angle": -22.5, "axis": "x", "origin": [4, 6, 12.5]},
+			"faces": {
+				"north": {"uv": [10, 8, 0, 12], "texture": "#0"},
+				"south": {"uv": [10, 8, 0, 12], "texture": "#0"}
+			}
+		}
+	],
+	"display": {
+		"head": {
+			"translation": [0, 6.4, 0],
+			"scale": [1.6, 1.6, 1.6]
+		}
+	}
+}

@@ -1,0 +1,12 @@
+{
+  "emitters": [
+    "subterrous:amethyst_torch",
+    "subterrous:amethyst_wall_torch"
+  ],
+  "light_properties": {
+    "encoding": "hex",
+    "hex": "#9a39dc",
+    "radius": 8,
+    "intensity": 0.9
+  }
+}

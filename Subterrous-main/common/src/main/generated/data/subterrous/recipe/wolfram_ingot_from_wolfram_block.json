@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "wolfram_ingot",
+  "ingredients": [
+    {
+      "item": "subterrous:wolfram_block"
+    }
+  ],
+  "result": {
+    "count": 9,
+    "id": "subterrous:wolfram_ingot"
+  }
+}

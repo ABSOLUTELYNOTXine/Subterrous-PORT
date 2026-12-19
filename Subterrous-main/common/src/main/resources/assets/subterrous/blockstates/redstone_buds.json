@@ -1,0 +1,18 @@
+{
+  "variants": {
+    "face=up,pulsing=false": {
+      "model": "subterrous:block/redstone_buds"
+    },
+    "face=down,pulsing=false": {
+      "model": "subterrous:block/redstone_buds",
+      "x": 180
+    },
+    "face=up,pulsing=true": {
+      "model": "subterrous:block/redstone_buds_pulsing"
+    },
+    "face=down,pulsing=true": {
+      "model": "subterrous:block/redstone_buds_pulsing",
+      "x": 180
+    }
+  }
+}

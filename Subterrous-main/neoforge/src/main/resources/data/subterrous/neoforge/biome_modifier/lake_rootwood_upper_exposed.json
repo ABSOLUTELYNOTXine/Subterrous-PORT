@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "subterrous:rootwood_thicket",
+  "features": "subterrous:lake_rootwood_upper_exposed",
+  "step": "lakes"
+}

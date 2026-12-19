@@ -1,0 +1,11 @@
+{
+  "emitters": [
+    "subterrous:redstone_heart[pulsing=true]"
+  ],
+  "light_properties": {
+    "encoding": "hex",
+    "hex": "#D32222",
+    "radius": 10,
+    "intensity": 3
+  }
+}

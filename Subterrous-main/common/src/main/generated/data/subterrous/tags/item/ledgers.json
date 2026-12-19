@@ -1,0 +1,60 @@
+{
+  "values": [
+    "subterrous:black_ledger",
+    "subterrous:blue_ledger",
+    "subterrous:brown_ledger",
+    "subterrous:cyan_ledger",
+    "subterrous:gray_ledger",
+    "subterrous:green_ledger",
+    "subterrous:light_blue_ledger",
+    "subterrous:light_gray_ledger",
+    "subterrous:lime_ledger",
+    "subterrous:magenta_ledger",
+    "subterrous:orange_ledger",
+    "subterrous:pink_ledger",
+    "subterrous:purple_ledger",
+    "subterrous:red_ledger",
+    "subterrous:white_ledger",
+    "subterrous:yellow_ledger",
+    {
+      "id": "delicate_dyes:blurple_ledger",
+      "required": false
+    },
+    {
+      "id": "delicate_dyes:canary_ledger",
+      "required": false
+    },
+    {
+      "id": "delicate_dyes:coral_ledger",
+      "required": false
+    },
+    {
+      "id": "delicate_dyes:lavender_ledger",
+      "required": false
+    },
+    {
+      "id": "delicate_dyes:rose_ledger",
+      "required": false
+    },
+    {
+      "id": "delicate_dyes:sacramento_ledger",
+      "required": false
+    },
+    {
+      "id": "delicate_dyes:sangria_ledger",
+      "required": false
+    },
+    {
+      "id": "delicate_dyes:sky_ledger",
+      "required": false
+    },
+    {
+      "id": "delicate_dyes:umber_ledger",
+      "required": false
+    },
+    {
+      "id": "delicate_dyes:wasabi_ledger",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,310 @@
+{
+  "variants": {
+    "axis=x": [
+      {
+        "model": "subterrous:block/virid_log",
+        "x": 90,
+        "y": 90
+      },
+      {
+        "model": "subterrous:block/virid_log",
+        "x": 90,
+        "y": 90
+      },
+      {
+        "model": "subterrous:block/virid_log",
+        "x": 90,
+        "y": 90
+      },
+      {
+        "model": "subterrous:block/virid_log",
+        "x": 90,
+        "y": 90
+      },
+      {
+        "model": "subterrous:block/virid_log",
+        "x": 90,
+        "y": 90
+      },
+      {
+        "model": "subterrous:block/virid_log",
+        "x": 90,
+        "y": 90
+      },
+      {
+        "model": "subterrous:block/virid_log",
+        "x": 90,
+        "y": 90
+      },
+      {
+        "model": "subterrous:block/virid_log",
+        "x": 90,
+        "y": 90
+      },
+      {
+        "model": "subterrous:block/virid_log",
+        "x": 90,
+        "y": 90
+      },
+      {
+        "model": "subterrous:block/virid_log",
+        "x": 90,
+        "y": 90
+      },
+      {
+        "model": "subterrous:block/virid_log_1",
+        "x": 90,
+        "y": 90
+      },
+      {
+        "model": "subterrous:block/virid_log_2",
+        "x": 90,
+        "y": 90
+      },
+      {
+        "model": "subterrous:block/virid_log_3",
+        "x": 90,
+        "y": 90
+      },
+      {
+        "model": "subterrous:block/virid_log_4",
+        "x": 90,
+        "y": 90
+      },
+      {
+        "model": "subterrous:block/virid_log_5",
+        "x": 90,
+        "y": 90
+      },
+      {
+        "model": "subterrous:block/virid_log_6",
+        "x": 90,
+        "y": 90
+      },
+      {
+        "model": "subterrous:block/virid_log_7",
+        "x": 90,
+        "y": 90
+      },
+      {
+        "model": "subterrous:block/virid_log_8",
+        "x": 90,
+        "y": 90
+      },
+      {
+        "model": "subterrous:block/virid_log_9",
+        "x": 90,
+        "y": 90
+      },
+      {
+        "model": "subterrous:block/virid_log_10",
+        "x": 90,
+        "y": 90
+      },
+      {
+        "model": "subterrous:block/virid_log_11",
+        "x": 90,
+        "y": 90
+      },
+      {
+        "model": "subterrous:block/virid_log_12",
+        "x": 90,
+        "y": 90
+      },
+      {
+        "model": "subterrous:block/virid_log_13",
+        "x": 90,
+        "y": 90
+      },
+      {
+        "model": "subterrous:block/virid_log_14",
+        "x": 90,
+        "y": 90
+      },
+      {
+        "model": "subterrous:block/virid_log_15",
+        "x": 90,
+        "y": 90
+      }
+    ],
+    "axis=y": [
+      {
+        "model": "subterrous:block/virid_log"
+      },
+      {
+        "model": "subterrous:block/virid_log"
+      },
+      {
+        "model": "subterrous:block/virid_log"
+      },
+      {
+        "model": "subterrous:block/virid_log"
+      },
+      {
+        "model": "subterrous:block/virid_log"
+      },
+      {
+        "model": "subterrous:block/virid_log"
+      },
+      {
+        "model": "subterrous:block/virid_log"
+      },
+      {
+        "model": "subterrous:block/virid_log"
+      },
+      {
+        "model": "subterrous:block/virid_log"
+      },
+      {
+        "model": "subterrous:block/virid_log"
+      },
+      {
+        "model": "subterrous:block/virid_log_1"
+      },
+      {
+        "model": "subterrous:block/virid_log_2"
+      },
+      {
+        "model": "subterrous:block/virid_log_3"
+      },
+      {
+        "model": "subterrous:block/virid_log_4"
+      },
+      {
+        "model": "subterrous:block/virid_log_5"
+      },
+      {
+        "model": "subterrous:block/virid_log_6"
+      },
+      {
+        "model": "subterrous:block/virid_log_7"
+      },
+      {
+        "model": "subterrous:block/virid_log_8"
+      },
+      {
+        "model": "subterrous:block/virid_log_9"
+      },
+      {
+        "model": "subterrous:block/virid_log_10"
+      },
+      {
+        "model": "subterrous:block/virid_log_11"
+      },
+      {
+        "model": "subterrous:block/virid_log_12"
+      },
+      {
+        "model": "subterrous:block/virid_log_13"
+      },
+      {
+        "model": "subterrous:block/virid_log_14"
+      },
+      {
+        "model": "subterrous:block/virid_log_15"
+      }
+    ],
+    "axis=z": [
+      {
+        "model": "subterrous:block/virid_log",
+        "x": 90
+      },
+      {
+        "model": "subterrous:block/virid_log",
+        "x": 90
+      },
+      {
+        "model": "subterrous:block/virid_log",
+        "x": 90
+      },
+      {
+        "model": "subterrous:block/virid_log",
+        "x": 90
+      },
+      {
+        "model": "subterrous:block/virid_log",
+        "x": 90
+      },
+      {
+        "model": "subterrous:block/virid_log",
+        "x": 90
+      },
+      {
+        "model": "subterrous:block/virid_log",
+        "x": 90
+      },
+      {
+        "model": "subterrous:block/virid_log",
+        "x": 90
+      },
+      {
+        "model": "subterrous:block/virid_log",
+        "x": 90
+      },
+      {
+        "model": "subterrous:block/virid_log",
+        "x": 90
+      },
+      {
+        "model": "subterrous:block/virid_log_1",
+        "x": 90
+      },
+      {
+        "model": "subterrous:block/virid_log_2",
+        "x": 90
+      },
+      {
+        "model": "subterrous:block/virid_log_3",
+        "x": 90
+      },
+      {
+        "model": "subterrous:block/virid_log_4",
+        "x": 90
+      },
+      {
+        "model": "subterrous:block/virid_log_5",
+        "x": 90
+      },
+      {
+        "model": "subterrous:block/virid_log_6",
+        "x": 90
+      },
+      {
+        "model": "subterrous:block/virid_log_7",
+        "x": 90
+      },
+      {
+        "model": "subterrous:block/virid_log_8",
+        "x": 90
+      },
+      {
+        "model": "subterrous:block/virid_log_9",
+        "x": 90
+      },
+      {
+        "model": "subterrous:block/virid_log_10",
+        "x": 90
+      },
+      {
+        "model": "subterrous:block/virid_log_11",
+        "x": 90
+      },
+      {
+        "model": "subterrous:block/virid_log_12",
+        "x": 90
+      },
+      {
+        "model": "subterrous:block/virid_log_13",
+        "x": 90
+      },
+      {
+        "model": "subterrous:block/virid_log_14",
+        "x": 90
+      },
+      {
+        "model": "subterrous:block/virid_log_15",
+        "x": 90
+      }
+    ]
+  }
+}

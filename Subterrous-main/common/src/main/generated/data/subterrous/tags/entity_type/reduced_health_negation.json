@@ -1,0 +1,13 @@
+{
+  "values": [
+    "minecraft:ender_dragon",
+    {
+      "id": "dungeonsdelight:monster_yam",
+      "required": false
+    },
+    {
+      "id": "#c:bosses",
+      "required": false
+    }
+  ]
+}

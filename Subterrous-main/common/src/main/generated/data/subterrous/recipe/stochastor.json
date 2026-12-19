@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "D": {
+      "item": "subterrous:redrift_bottle"
+    },
+    "R": {
+      "item": "minecraft:redstone_torch"
+    },
+    "S": {
+      "item": "minecraft:stone"
+    }
+  },
+  "pattern": [
+    " R ",
+    "RDR",
+    "SSS"
+  ],
+  "result": {
+    "count": 1,
+    "id": "subterrous:stochastor"
+  }
+}

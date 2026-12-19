@@ -1,0 +1,29 @@
+{
+  "variants": {
+    "facing=down": {
+      "model": "subterrous:block/bice_isidia",
+      "x": 180
+    },
+    "facing=east": {
+      "model": "subterrous:block/bice_isidia",
+      "x": 90,
+      "y": 90
+    },
+    "facing=north": {
+      "model": "subterrous:block/bice_isidia",
+      "x": 90
+    },
+    "facing=south": {
+      "model": "subterrous:block/bice_isidia",
+      "x": 270
+    },
+    "facing=up": {
+      "model": "subterrous:block/bice_isidia"
+    },
+    "facing=west": {
+      "model": "subterrous:block/bice_isidia",
+      "x": 90,
+      "y": 270
+    }
+  }
+}

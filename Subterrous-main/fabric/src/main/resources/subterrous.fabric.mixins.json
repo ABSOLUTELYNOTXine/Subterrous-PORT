@@ -1,0 +1,22 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "net.hecco.subterrous.mixin",
+  "refmap": "${mod_id}.refmap.json",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "ItemStackMixinFabric",
+    "LivingEntityMixin",
+    "PistonStructureResolverMixin",
+    "PlayerMixin"
+  ],
+  "client": [
+    "LightTextureMixin",
+    "MultiPlayerGameModeMixin"
+  ],
+  "server": [],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
+  

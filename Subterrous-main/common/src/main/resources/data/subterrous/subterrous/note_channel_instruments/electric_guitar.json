@@ -1,0 +1,16 @@
+{
+  "name": "electric_guitar",
+  "block_tag": "subterrous:wolfram_blocks",
+  "note_block_sound": {
+    "sound_id": "subterrous:note_channel_electric_guitar_start"
+  },
+  "start_sound": {
+    "sound_id": "subterrous:note_channel_electric_guitar_start"
+  },
+  "sustain_sound": {
+    "sound_id": "subterrous:note_channel_electric_guitar"
+  },
+  "fade_in": true,
+  "fade_during_sustain": true,
+  "release_fade_amount": 0.1
+}

@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_gabbro_tiles": {
+      "conditions": {
+        "items": [
+          {
+            "items": "subterrous:gabbro_tiles"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "subterrous:gabbro_tile_stairs_from_gabbro_tiles_stonecutting"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_gabbro_tiles"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "subterrous:gabbro_tile_stairs_from_gabbro_tiles_stonecutting"
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "namespace": "subterrous",
+  "asset_name": "quartz",
+  "description": {
+    "color": "#E3D4C4",
+    "translate": "cladding_material.minecraft.quartz"
+  },
+  "ingredient": "minecraft:quartz",
+  "effects": {
+    "subterrous:particle_effect": {
+      "type": "subterrous:quartz_cladding_effect"
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "emitters": [
+    "subterrous:light_blue_glass_bulb[lit=true]"
+  ],
+  "light_properties": {
+    "encoding": "hex",
+    "hex": "#3DBFE2",
+    "radius": 10,
+    "intensity": 1
+  }
+}

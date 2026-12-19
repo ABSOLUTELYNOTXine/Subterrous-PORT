@@ -1,0 +1,8 @@
+{
+  "comparator_output": 15,
+  "description": {
+    "translate": "item.subterrous.music_disc_jeljamstra.desc"
+  },
+  "length_in_seconds": 213.0,
+  "sound_event": "subterrous:disc_jeljamstra"
+}

@@ -1,0 +1,66 @@
+{
+	"format_version": "1.9.0",
+	"credit": "Made with Blockbench by Hecco",
+	"textures": {
+		"0": "subterrous:item/dealmaker_head"
+	},
+	"elements": [
+		{
+			"from": [3.5, 5, 3.5],
+			"to": [12.5, 6, 4.5],
+			"rotation": {"angle": 0, "axis": "y", "origin": [4.5, -2, 3.5]},
+			"faces": {
+				"north": {"uv": [0, 0, 9, 1], "texture": "#0"},
+				"east": {"uv": [9, 5, 8, 6], "texture": "#0"},
+				"south": {"uv": [9, 0, 0, 1], "texture": "#0"},
+				"west": {"uv": [0, 10, 1, 11], "texture": "#0"},
+				"up": {"uv": [0, 0, 9, 1], "rotation": 180, "texture": "#0"}
+			}
+		},
+		{
+			"from": [7.5, 2, 3.5],
+			"to": [8.5, 5, 4.5],
+			"rotation": {"angle": 0, "axis": "y", "origin": [4.5, -3, 3.5]},
+			"faces": {
+				"north": {"uv": [4, 1, 5, 4], "texture": "#0"},
+				"south": {"uv": [4, 1, 5, 4], "texture": "#0"}
+			}
+		},
+		{
+			"from": [3.5, 1, 3.5],
+			"to": [12.5, 2, 4.5],
+			"rotation": {"angle": 0, "axis": "y", "origin": [4.5, -6, 3.5]},
+			"faces": {
+				"north": {"uv": [0, 4, 9, 5], "texture": "#0"},
+				"east": {"uv": [9, 9, 8, 10], "texture": "#0"},
+				"south": {"uv": [9, 4, 0, 5], "texture": "#0"},
+				"west": {"uv": [0, 14, 1, 15], "texture": "#0"},
+				"down": {"uv": [0, 4, 9, 5], "rotation": 180, "texture": "#0"}
+			}
+		},
+		{
+			"from": [3.5, 1, 4.5],
+			"to": [12.5, 6, 12.5],
+			"rotation": {"angle": 0, "axis": "y", "origin": [4.5, -2, 4.5]},
+			"faces": {
+				"east": {"uv": [0, 5, 8, 10], "texture": "#0"},
+				"west": {"uv": [1, 10, 9, 15], "texture": "#0"}
+			}
+		},
+		{
+			"from": [12.5, 1, 4.5],
+			"to": [3.5, 6, 12.5],
+			"rotation": {"angle": 0, "axis": "y", "origin": [13.5, -2, 4.5]},
+			"faces": {
+				"east": {"uv": [9, 10, 1, 15], "texture": "#0"},
+				"west": {"uv": [8, 5, 0, 10], "texture": "#0"}
+			}
+		}
+	],
+	"display": {
+		"head": {
+			"translation": [0, 6.4, 0],
+			"scale": [1.6, 1.6, 1.6]
+		}
+	}
+}

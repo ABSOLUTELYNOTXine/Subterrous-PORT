@@ -1,0 +1,836 @@
+{
+  "variants": {
+    "facing=down,power=0,pulsing=false": {
+      "model": "subterrous:block/calibrated_redstone_heart",
+      "x": 180
+    },
+    "facing=down,power=0,pulsing=true": {
+      "model": "subterrous:block/calibrated_redstone_heart_pulsing",
+      "x": 180
+    },
+    "facing=down,power=1,pulsing=false": {
+      "model": "subterrous:block/calibrated_redstone_heart_powered",
+      "x": 180
+    },
+    "facing=down,power=1,pulsing=true": {
+      "model": "subterrous:block/calibrated_redstone_heart_pulsing",
+      "x": 180
+    },
+    "facing=down,power=10,pulsing=false": {
+      "model": "subterrous:block/calibrated_redstone_heart_powered",
+      "x": 180
+    },
+    "facing=down,power=10,pulsing=true": {
+      "model": "subterrous:block/calibrated_redstone_heart_pulsing",
+      "x": 180
+    },
+    "facing=down,power=11,pulsing=false": {
+      "model": "subterrous:block/calibrated_redstone_heart_powered",
+      "x": 180
+    },
+    "facing=down,power=11,pulsing=true": {
+      "model": "subterrous:block/calibrated_redstone_heart_pulsing",
+      "x": 180
+    },
+    "facing=down,power=12,pulsing=false": {
+      "model": "subterrous:block/calibrated_redstone_heart_powered",
+      "x": 180
+    },
+    "facing=down,power=12,pulsing=true": {
+      "model": "subterrous:block/calibrated_redstone_heart_pulsing",
+      "x": 180
+    },
+    "facing=down,power=13,pulsing=false": {
+      "model": "subterrous:block/calibrated_redstone_heart_powered",
+      "x": 180
+    },
+    "facing=down,power=13,pulsing=true": {
+      "model": "subterrous:block/calibrated_redstone_heart_pulsing",
+      "x": 180
+    },
+    "facing=down,power=14,pulsing=false": {
+      "model": "subterrous:block/calibrated_redstone_heart_powered",
+      "x": 180
+    },
+    "facing=down,power=14,pulsing=true": {
+      "model": "subterrous:block/calibrated_redstone_heart_pulsing",
+      "x": 180
+    },
+    "facing=down,power=15,pulsing=false": {
+      "model": "subterrous:block/calibrated_redstone_heart_powered",
+      "x": 180
+    },
+    "facing=down,power=15,pulsing=true": {
+      "model": "subterrous:block/calibrated_redstone_heart_pulsing",
+      "x": 180
+    },
+    "facing=down,power=2,pulsing=false": {
+      "model": "subterrous:block/calibrated_redstone_heart_powered",
+      "x": 180
+    },
+    "facing=down,power=2,pulsing=true": {
+      "model": "subterrous:block/calibrated_redstone_heart_pulsing",
+      "x": 180
+    },
+    "facing=down,power=3,pulsing=false": {
+      "model": "subterrous:block/calibrated_redstone_heart_powered",
+      "x": 180
+    },
+    "facing=down,power=3,pulsing=true": {
+      "model": "subterrous:block/calibrated_redstone_heart_pulsing",
+      "x": 180
+    },
+    "facing=down,power=4,pulsing=false": {
+      "model": "subterrous:block/calibrated_redstone_heart_powered",
+      "x": 180
+    },
+    "facing=down,power=4,pulsing=true": {
+      "model": "subterrous:block/calibrated_redstone_heart_pulsing",
+      "x": 180
+    },
+    "facing=down,power=5,pulsing=false": {
+      "model": "subterrous:block/calibrated_redstone_heart_powered",
+      "x": 180
+    },
+    "facing=down,power=5,pulsing=true": {
+      "model": "subterrous:block/calibrated_redstone_heart_pulsing",
+      "x": 180
+    },
+    "facing=down,power=6,pulsing=false": {
+      "model": "subterrous:block/calibrated_redstone_heart_powered",
+      "x": 180
+    },
+    "facing=down,power=6,pulsing=true": {
+      "model": "subterrous:block/calibrated_redstone_heart_pulsing",
+      "x": 180
+    },
+    "facing=down,power=7,pulsing=false": {
+      "model": "subterrous:block/calibrated_redstone_heart_powered",
+      "x": 180
+    },
+    "facing=down,power=7,pulsing=true": {
+      "model": "subterrous:block/calibrated_redstone_heart_pulsing",
+      "x": 180
+    },
+    "facing=down,power=8,pulsing=false": {
+      "model": "subterrous:block/calibrated_redstone_heart_powered",
+      "x": 180
+    },
+    "facing=down,power=8,pulsing=true": {
+      "model": "subterrous:block/calibrated_redstone_heart_pulsing",
+      "x": 180
+    },
+    "facing=down,power=9,pulsing=false": {
+      "model": "subterrous:block/calibrated_redstone_heart_powered",
+      "x": 180
+    },
+    "facing=down,power=9,pulsing=true": {
+      "model": "subterrous:block/calibrated_redstone_heart_pulsing",
+      "x": 180
+    },
+    "facing=east,power=0,pulsing=false": {
+      "model": "subterrous:block/calibrated_redstone_heart",
+      "x": 90,
+      "y": 90
+    },
+    "facing=east,power=0,pulsing=true": {
+      "model": "subterrous:block/calibrated_redstone_heart_pulsing",
+      "x": 90,
+      "y": 90
+    },
+    "facing=east,power=1,pulsing=false": {
+      "model": "subterrous:block/calibrated_redstone_heart_powered",
+      "x": 90,
+      "y": 90
+    },
+    "facing=east,power=1,pulsing=true": {
+      "model": "subterrous:block/calibrated_redstone_heart_pulsing",
+      "x": 90,
+      "y": 90
+    },
+    "facing=east,power=10,pulsing=false": {
+      "model": "subterrous:block/calibrated_redstone_heart_powered",
+      "x": 90,
+      "y": 90
+    },
+    "facing=east,power=10,pulsing=true": {
+      "model": "subterrous:block/calibrated_redstone_heart_pulsing",
+      "x": 90,
+      "y": 90
+    },
+    "facing=east,power=11,pulsing=false": {
+      "model": "subterrous:block/calibrated_redstone_heart_powered",
+      "x": 90,
+      "y": 90
+    },
+    "facing=east,power=11,pulsing=true": {
+      "model": "subterrous:block/calibrated_redstone_heart_pulsing",
+      "x": 90,
+      "y": 90
+    },
+    "facing=east,power=12,pulsing=false": {
+      "model": "subterrous:block/calibrated_redstone_heart_powered",
+      "x": 90,
+      "y": 90
+    },
+    "facing=east,power=12,pulsing=true": {
+      "model": "subterrous:block/calibrated_redstone_heart_pulsing",
+      "x": 90,
+      "y": 90
+    },
+    "facing=east,power=13,pulsing=false": {
+      "model": "subterrous:block/calibrated_redstone_heart_powered",
+      "x": 90,
+      "y": 90
+    },
+    "facing=east,power=13,pulsing=true": {
+      "model": "subterrous:block/calibrated_redstone_heart_pulsing",
+      "x": 90,
+      "y": 90
+    },
+    "facing=east,power=14,pulsing=false": {
+      "model": "subterrous:block/calibrated_redstone_heart_powered",
+      "x": 90,
+      "y": 90
+    },
+    "facing=east,power=14,pulsing=true": {
+      "model": "subterrous:block/calibrated_redstone_heart_pulsing",
+      "x": 90,
+      "y": 90
+    },
+    "facing=east,power=15,pulsing=false": {
+      "model": "subterrous:block/calibrated_redstone_heart_powered",
+      "x": 90,
+      "y": 90
+    },
+    "facing=east,power=15,pulsing=true": {
+      "model": "subterrous:block/calibrated_redstone_heart_pulsing",
+      "x": 90,
+      "y": 90
+    },
+    "facing=east,power=2,pulsing=false": {
+      "model": "subterrous:block/calibrated_redstone_heart_powered",
+      "x": 90,
+      "y": 90
+    },
+    "facing=east,power=2,pulsing=true": {
+      "model": "subterrous:block/calibrated_redstone_heart_pulsing",
+      "x": 90,
+      "y": 90
+    },
+    "facing=east,power=3,pulsing=false": {
+      "model": "subterrous:block/calibrated_redstone_heart_powered",
+      "x": 90,
+      "y": 90
+    },
+    "facing=east,power=3,pulsing=true": {
+      "model": "subterrous:block/calibrated_redstone_heart_pulsing",
+      "x": 90,
+      "y": 90
+    },
+    "facing=east,power=4,pulsing=false": {
+      "model": "subterrous:block/calibrated_redstone_heart_powered",
+      "x": 90,
+      "y": 90
+    },
+    "facing=east,power=4,pulsing=true": {
+      "model": "subterrous:block/calibrated_redstone_heart_pulsing",
+      "x": 90,
+      "y": 90
+    },
+    "facing=east,power=5,pulsing=false": {
+      "model": "subterrous:block/calibrated_redstone_heart_powered",
+      "x": 90,
+      "y": 90
+    },
+    "facing=east,power=5,pulsing=true": {
+      "model": "subterrous:block/calibrated_redstone_heart_pulsing",
+      "x": 90,
+      "y": 90
+    },
+    "facing=east,power=6,pulsing=false": {
+      "model": "subterrous:block/calibrated_redstone_heart_powered",
+      "x": 90,
+      "y": 90
+    },
+    "facing=east,power=6,pulsing=true": {
+      "model": "subterrous:block/calibrated_redstone_heart_pulsing",
+      "x": 90,
+      "y": 90
+    },
+    "facing=east,power=7,pulsing=false": {
+      "model": "subterrous:block/calibrated_redstone_heart_powered",
+      "x": 90,
+      "y": 90
+    },
+    "facing=east,power=7,pulsing=true": {
+      "model": "subterrous:block/calibrated_redstone_heart_pulsing",
+      "x": 90,
+      "y": 90
+    },
+    "facing=east,power=8,pulsing=false": {
+      "model": "subterrous:block/calibrated_redstone_heart_powered",
+      "x": 90,
+      "y": 90
+    },
+    "facing=east,power=8,pulsing=true": {
+      "model": "subterrous:block/calibrated_redstone_heart_pulsing",
+      "x": 90,
+      "y": 90
+    },
+    "facing=east,power=9,pulsing=false": {
+      "model": "subterrous:block/calibrated_redstone_heart_powered",
+      "x": 90,
+      "y": 90
+    },
+    "facing=east,power=9,pulsing=true": {
+      "model": "subterrous:block/calibrated_redstone_heart_pulsing",
+      "x": 90,
+      "y": 90
+    },
+    "facing=north,power=0,pulsing=false": {
+      "model": "subterrous:block/calibrated_redstone_heart",
+      "x": 90
+    },
+    "facing=north,power=0,pulsing=true": {
+      "model": "subterrous:block/calibrated_redstone_heart_pulsing",
+      "x": 90
+    },
+    "facing=north,power=1,pulsing=false": {
+      "model": "subterrous:block/calibrated_redstone_heart_powered",
+      "x": 90
+    },
+    "facing=north,power=1,pulsing=true": {
+      "model": "subterrous:block/calibrated_redstone_heart_pulsing",
+      "x": 90
+    },
+    "facing=north,power=10,pulsing=false": {
+      "model": "subterrous:block/calibrated_redstone_heart_powered",
+      "x": 90
+    },
+    "facing=north,power=10,pulsing=true": {
+      "model": "subterrous:block/calibrated_redstone_heart_pulsing",
+      "x": 90
+    },
+    "facing=north,power=11,pulsing=false": {
+      "model": "subterrous:block/calibrated_redstone_heart_powered",
+      "x": 90
+    },
+    "facing=north,power=11,pulsing=true": {
+      "model": "subterrous:block/calibrated_redstone_heart_pulsing",
+      "x": 90
+    },
+    "facing=north,power=12,pulsing=false": {
+      "model": "subterrous:block/calibrated_redstone_heart_powered",
+      "x": 90
+    },
+    "facing=north,power=12,pulsing=true": {
+      "model": "subterrous:block/calibrated_redstone_heart_pulsing",
+      "x": 90
+    },
+    "facing=north,power=13,pulsing=false": {
+      "model": "subterrous:block/calibrated_redstone_heart_powered",
+      "x": 90
+    },
+    "facing=north,power=13,pulsing=true": {
+      "model": "subterrous:block/calibrated_redstone_heart_pulsing",
+      "x": 90
+    },
+    "facing=north,power=14,pulsing=false": {
+      "model": "subterrous:block/calibrated_redstone_heart_powered",
+      "x": 90
+    },
+    "facing=north,power=14,pulsing=true": {
+      "model": "subterrous:block/calibrated_redstone_heart_pulsing",
+      "x": 90
+    },
+    "facing=north,power=15,pulsing=false": {
+      "model": "subterrous:block/calibrated_redstone_heart_powered",
+      "x": 90
+    },
+    "facing=north,power=15,pulsing=true": {
+      "model": "subterrous:block/calibrated_redstone_heart_pulsing",
+      "x": 90
+    },
+    "facing=north,power=2,pulsing=false": {
+      "model": "subterrous:block/calibrated_redstone_heart_powered",
+      "x": 90
+    },
+    "facing=north,power=2,pulsing=true": {
+      "model": "subterrous:block/calibrated_redstone_heart_pulsing",
+      "x": 90
+    },
+    "facing=north,power=3,pulsing=false": {
+      "model": "subterrous:block/calibrated_redstone_heart_powered",
+      "x": 90
+    },
+    "facing=north,power=3,pulsing=true": {
+      "model": "subterrous:block/calibrated_redstone_heart_pulsing",
+      "x": 90
+    },
+    "facing=north,power=4,pulsing=false": {
+      "model": "subterrous:block/calibrated_redstone_heart_powered",
+      "x": 90
+    },
+    "facing=north,power=4,pulsing=true": {
+      "model": "subterrous:block/calibrated_redstone_heart_pulsing",
+      "x": 90
+    },
+    "facing=north,power=5,pulsing=false": {
+      "model": "subterrous:block/calibrated_redstone_heart_powered",
+      "x": 90
+    },
+    "facing=north,power=5,pulsing=true": {
+      "model": "subterrous:block/calibrated_redstone_heart_pulsing",
+      "x": 90
+    },
+    "facing=north,power=6,pulsing=false": {
+      "model": "subterrous:block/calibrated_redstone_heart_powered",
+      "x": 90
+    },
+    "facing=north,power=6,pulsing=true": {
+      "model": "subterrous:block/calibrated_redstone_heart_pulsing",
+      "x": 90
+    },
+    "facing=north,power=7,pulsing=false": {
+      "model": "subterrous:block/calibrated_redstone_heart_powered",
+      "x": 90
+    },
+    "facing=north,power=7,pulsing=true": {
+      "model": "subterrous:block/calibrated_redstone_heart_pulsing",
+      "x": 90
+    },
+    "facing=north,power=8,pulsing=false": {
+      "model": "subterrous:block/calibrated_redstone_heart_powered",
+      "x": 90
+    },
+    "facing=north,power=8,pulsing=true": {
+      "model": "subterrous:block/calibrated_redstone_heart_pulsing",
+      "x": 90
+    },
+    "facing=north,power=9,pulsing=false": {
+      "model": "subterrous:block/calibrated_redstone_heart_powered",
+      "x": 90
+    },
+    "facing=north,power=9,pulsing=true": {
+      "model": "subterrous:block/calibrated_redstone_heart_pulsing",
+      "x": 90
+    },
+    "facing=south,power=0,pulsing=false": {
+      "model": "subterrous:block/calibrated_redstone_heart",
+      "x": 90,
+      "y": 180
+    },
+    "facing=south,power=0,pulsing=true": {
+      "model": "subterrous:block/calibrated_redstone_heart_pulsing",
+      "x": 90,
+      "y": 180
+    },
+    "facing=south,power=1,pulsing=false": {
+      "model": "subterrous:block/calibrated_redstone_heart_powered",
+      "x": 90,
+      "y": 180
+    },
+    "facing=south,power=1,pulsing=true": {
+      "model": "subterrous:block/calibrated_redstone_heart_pulsing",
+      "x": 90,
+      "y": 180
+    },
+    "facing=south,power=10,pulsing=false": {
+      "model": "subterrous:block/calibrated_redstone_heart_powered",
+      "x": 90,
+      "y": 180
+    },
+    "facing=south,power=10,pulsing=true": {
+      "model": "subterrous:block/calibrated_redstone_heart_pulsing",
+      "x": 90,
+      "y": 180
+    },
+    "facing=south,power=11,pulsing=false": {
+      "model": "subterrous:block/calibrated_redstone_heart_powered",
+      "x": 90,
+      "y": 180
+    },
+    "facing=south,power=11,pulsing=true": {
+      "model": "subterrous:block/calibrated_redstone_heart_pulsing",
+      "x": 90,
+      "y": 180
+    },
+    "facing=south,power=12,pulsing=false": {
+      "model": "subterrous:block/calibrated_redstone_heart_powered",
+      "x": 90,
+      "y": 180
+    },
+    "facing=south,power=12,pulsing=true": {
+      "model": "subterrous:block/calibrated_redstone_heart_pulsing",
+      "x": 90,
+      "y": 180
+    },
+    "facing=south,power=13,pulsing=false": {
+      "model": "subterrous:block/calibrated_redstone_heart_powered",
+      "x": 90,
+      "y": 180
+    },
+    "facing=south,power=13,pulsing=true": {
+      "model": "subterrous:block/calibrated_redstone_heart_pulsing",
+      "x": 90,
+      "y": 180
+    },
+    "facing=south,power=14,pulsing=false": {
+      "model": "subterrous:block/calibrated_redstone_heart_powered",
+      "x": 90,
+      "y": 180
+    },
+    "facing=south,power=14,pulsing=true": {
+      "model": "subterrous:block/calibrated_redstone_heart_pulsing",
+      "x": 90,
+      "y": 180
+    },
+    "facing=south,power=15,pulsing=false": {
+      "model": "subterrous:block/calibrated_redstone_heart_powered",
+      "x": 90,
+      "y": 180
+    },
+    "facing=south,power=15,pulsing=true": {
+      "model": "subterrous:block/calibrated_redstone_heart_pulsing",
+      "x": 90,
+      "y": 180
+    },
+    "facing=south,power=2,pulsing=false": {
+      "model": "subterrous:block/calibrated_redstone_heart_powered",
+      "x": 90,
+      "y": 180
+    },
+    "facing=south,power=2,pulsing=true": {
+      "model": "subterrous:block/calibrated_redstone_heart_pulsing",
+      "x": 90,
+      "y": 180
+    },
+    "facing=south,power=3,pulsing=false": {
+      "model": "subterrous:block/calibrated_redstone_heart_powered",
+      "x": 90,
+      "y": 180
+    },
+    "facing=south,power=3,pulsing=true": {
+      "model": "subterrous:block/calibrated_redstone_heart_pulsing",
+      "x": 90,
+      "y": 180
+    },
+    "facing=south,power=4,pulsing=false": {
+      "model": "subterrous:block/calibrated_redstone_heart_powered",
+      "x": 90,
+      "y": 180
+    },
+    "facing=south,power=4,pulsing=true": {
+      "model": "subterrous:block/calibrated_redstone_heart_pulsing",
+      "x": 90,
+      "y": 180
+    },
+    "facing=south,power=5,pulsing=false": {
+      "model": "subterrous:block/calibrated_redstone_heart_powered",
+      "x": 90,
+      "y": 180
+    },
+    "facing=south,power=5,pulsing=true": {
+      "model": "subterrous:block/calibrated_redstone_heart_pulsing",
+      "x": 90,
+      "y": 180
+    },
+    "facing=south,power=6,pulsing=false": {
+      "model": "subterrous:block/calibrated_redstone_heart_powered",
+      "x": 90,
+      "y": 180
+    },
+    "facing=south,power=6,pulsing=true": {
+      "model": "subterrous:block/calibrated_redstone_heart_pulsing",
+      "x": 90,
+      "y": 180
+    },
+    "facing=south,power=7,pulsing=false": {
+      "model": "subterrous:block/calibrated_redstone_heart_powered",
+      "x": 90,
+      "y": 180
+    },
+    "facing=south,power=7,pulsing=true": {
+      "model": "subterrous:block/calibrated_redstone_heart_pulsing",
+      "x": 90,
+      "y": 180
+    },
+    "facing=south,power=8,pulsing=false": {
+      "model": "subterrous:block/calibrated_redstone_heart_powered",
+      "x": 90,
+      "y": 180
+    },
+    "facing=south,power=8,pulsing=true": {
+      "model": "subterrous:block/calibrated_redstone_heart_pulsing",
+      "x": 90,
+      "y": 180
+    },
+    "facing=south,power=9,pulsing=false": {
+      "model": "subterrous:block/calibrated_redstone_heart_powered",
+      "x": 90,
+      "y": 180
+    },
+    "facing=south,power=9,pulsing=true": {
+      "model": "subterrous:block/calibrated_redstone_heart_pulsing",
+      "x": 90,
+      "y": 180
+    },
+    "facing=up,power=0,pulsing=false": {
+      "model": "subterrous:block/calibrated_redstone_heart"
+    },
+    "facing=up,power=0,pulsing=true": {
+      "model": "subterrous:block/calibrated_redstone_heart_pulsing"
+    },
+    "facing=up,power=1,pulsing=false": {
+      "model": "subterrous:block/calibrated_redstone_heart_powered"
+    },
+    "facing=up,power=1,pulsing=true": {
+      "model": "subterrous:block/calibrated_redstone_heart_pulsing"
+    },
+    "facing=up,power=10,pulsing=false": {
+      "model": "subterrous:block/calibrated_redstone_heart_powered"
+    },
+    "facing=up,power=10,pulsing=true": {
+      "model": "subterrous:block/calibrated_redstone_heart_pulsing"
+    },
+    "facing=up,power=11,pulsing=false": {
+      "model": "subterrous:block/calibrated_redstone_heart_powered"
+    },
+    "facing=up,power=11,pulsing=true": {
+      "model": "subterrous:block/calibrated_redstone_heart_pulsing"
+    },
+    "facing=up,power=12,pulsing=false": {
+      "model": "subterrous:block/calibrated_redstone_heart_powered"
+    },
+    "facing=up,power=12,pulsing=true": {
+      "model": "subterrous:block/calibrated_redstone_heart_pulsing"
+    },
+    "facing=up,power=13,pulsing=false": {
+      "model": "subterrous:block/calibrated_redstone_heart_powered"
+    },
+    "facing=up,power=13,pulsing=true": {
+      "model": "subterrous:block/calibrated_redstone_heart_pulsing"
+    },
+    "facing=up,power=14,pulsing=false": {
+      "model": "subterrous:block/calibrated_redstone_heart_powered"
+    },
+    "facing=up,power=14,pulsing=true": {
+      "model": "subterrous:block/calibrated_redstone_heart_pulsing"
+    },
+    "facing=up,power=15,pulsing=false": {
+      "model": "subterrous:block/calibrated_redstone_heart_powered"
+    },
+    "facing=up,power=15,pulsing=true": {
+      "model": "subterrous:block/calibrated_redstone_heart_pulsing"
+    },
+    "facing=up,power=2,pulsing=false": {
+      "model": "subterrous:block/calibrated_redstone_heart_powered"
+    },
+    "facing=up,power=2,pulsing=true": {
+      "model": "subterrous:block/calibrated_redstone_heart_pulsing"
+    },
+    "facing=up,power=3,pulsing=false": {
+      "model": "subterrous:block/calibrated_redstone_heart_powered"
+    },
+    "facing=up,power=3,pulsing=true": {
+      "model": "subterrous:block/calibrated_redstone_heart_pulsing"
+    },
+    "facing=up,power=4,pulsing=false": {
+      "model": "subterrous:block/calibrated_redstone_heart_powered"
+    },
+    "facing=up,power=4,pulsing=true": {
+      "model": "subterrous:block/calibrated_redstone_heart_pulsing"
+    },
+    "facing=up,power=5,pulsing=false": {
+      "model": "subterrous:block/calibrated_redstone_heart_powered"
+    },
+    "facing=up,power=5,pulsing=true": {
+      "model": "subterrous:block/calibrated_redstone_heart_pulsing"
+    },
+    "facing=up,power=6,pulsing=false": {
+      "model": "subterrous:block/calibrated_redstone_heart_powered"
+    },
+    "facing=up,power=6,pulsing=true": {
+      "model": "subterrous:block/calibrated_redstone_heart_pulsing"
+    },
+    "facing=up,power=7,pulsing=false": {
+      "model": "subterrous:block/calibrated_redstone_heart_powered"
+    },
+    "facing=up,power=7,pulsing=true": {
+      "model": "subterrous:block/calibrated_redstone_heart_pulsing"
+    },
+    "facing=up,power=8,pulsing=false": {
+      "model": "subterrous:block/calibrated_redstone_heart_powered"
+    },
+    "facing=up,power=8,pulsing=true": {
+      "model": "subterrous:block/calibrated_redstone_heart_pulsing"
+    },
+    "facing=up,power=9,pulsing=false": {
+      "model": "subterrous:block/calibrated_redstone_heart_powered"
+    },
+    "facing=up,power=9,pulsing=true": {
+      "model": "subterrous:block/calibrated_redstone_heart_pulsing"
+    },
+    "facing=west,power=0,pulsing=false": {
+      "model": "subterrous:block/calibrated_redstone_heart",
+      "x": 90,
+      "y": 270
+    },
+    "facing=west,power=0,pulsing=true": {
+      "model": "subterrous:block/calibrated_redstone_heart_pulsing",
+      "x": 90,
+      "y": 270
+    },
+    "facing=west,power=1,pulsing=false": {
+      "model": "subterrous:block/calibrated_redstone_heart_powered",
+      "x": 90,
+      "y": 270
+    },
+    "facing=west,power=1,pulsing=true": {
+      "model": "subterrous:block/calibrated_redstone_heart_pulsing",
+      "x": 90,
+      "y": 270
+    },
+    "facing=west,power=10,pulsing=false": {
+      "model": "subterrous:block/calibrated_redstone_heart_powered",
+      "x": 90,
+      "y": 270
+    },
+    "facing=west,power=10,pulsing=true": {
+      "model": "subterrous:block/calibrated_redstone_heart_pulsing",
+      "x": 90,
+      "y": 270
+    },
+    "facing=west,power=11,pulsing=false": {
+      "model": "subterrous:block/calibrated_redstone_heart_powered",
+      "x": 90,
+      "y": 270
+    },
+    "facing=west,power=11,pulsing=true": {
+      "model": "subterrous:block/calibrated_redstone_heart_pulsing",
+      "x": 90,
+      "y": 270
+    },
+    "facing=west,power=12,pulsing=false": {
+      "model": "subterrous:block/calibrated_redstone_heart_powered",
+      "x": 90,
+      "y": 270
+    },
+    "facing=west,power=12,pulsing=true": {
+      "model": "subterrous:block/calibrated_redstone_heart_pulsing",
+      "x": 90,
+      "y": 270
+    },
+    "facing=west,power=13,pulsing=false": {
+      "model": "subterrous:block/calibrated_redstone_heart_powered",
+      "x": 90,
+      "y": 270
+    },
+    "facing=west,power=13,pulsing=true": {
+      "model": "subterrous:block/calibrated_redstone_heart_pulsing",
+      "x": 90,
+      "y": 270
+    },
+    "facing=west,power=14,pulsing=false": {
+      "model": "subterrous:block/calibrated_redstone_heart_powered",
+      "x": 90,
+      "y": 270
+    },
+    "facing=west,power=14,pulsing=true": {
+      "model": "subterrous:block/calibrated_redstone_heart_pulsing",
+      "x": 90,
+      "y": 270
+    },
+    "facing=west,power=15,pulsing=false": {
+      "model": "subterrous:block/calibrated_redstone_heart_powered",
+      "x": 90,
+      "y": 270
+    },
+    "facing=west,power=15,pulsing=true": {
+      "model": "subterrous:block/calibrated_redstone_heart_pulsing",
+      "x": 90,
+      "y": 270
+    },
+    "facing=west,power=2,pulsing=false": {
+      "model": "subterrous:block/calibrated_redstone_heart_powered",
+      "x": 90,
+      "y": 270
+    },
+    "facing=west,power=2,pulsing=true": {
+      "model": "subterrous:block/calibrated_redstone_heart_pulsing",
+      "x": 90,
+      "y": 270
+    },
+    "facing=west,power=3,pulsing=false": {
+      "model": "subterrous:block/calibrated_redstone_heart_powered",
+      "x": 90,
+      "y": 270
+    },
+    "facing=west,power=3,pulsing=true": {
+      "model": "subterrous:block/calibrated_redstone_heart_pulsing",
+      "x": 90,
+      "y": 270
+    },
+    "facing=west,power=4,pulsing=false": {
+      "model": "subterrous:block/calibrated_redstone_heart_powered",
+      "x": 90,
+      "y": 270
+    },
+    "facing=west,power=4,pulsing=true": {
+      "model": "subterrous:block/calibrated_redstone_heart_pulsing",
+      "x": 90,
+      "y": 270
+    },
+    "facing=west,power=5,pulsing=false": {
+      "model": "subterrous:block/calibrated_redstone_heart_powered",
+      "x": 90,
+      "y": 270
+    },
+    "facing=west,power=5,pulsing=true": {
+      "model": "subterrous:block/calibrated_redstone_heart_pulsing",
+      "x": 90,
+      "y": 270
+    },
+    "facing=west,power=6,pulsing=false": {
+      "model": "subterrous:block/calibrated_redstone_heart_powered",
+      "x": 90,
+      "y": 270
+    },
+    "facing=west,power=6,pulsing=true": {
+      "model": "subterrous:block/calibrated_redstone_heart_pulsing",
+      "x": 90,
+      "y": 270
+    },
+    "facing=west,power=7,pulsing=false": {
+      "model": "subterrous:block/calibrated_redstone_heart_powered",
+      "x": 90,
+      "y": 270
+    },
+    "facing=west,power=7,pulsing=true": {
+      "model": "subterrous:block/calibrated_redstone_heart_pulsing",
+      "x": 90,
+      "y": 270
+    },
+    "facing=west,power=8,pulsing=false": {
+      "model": "subterrous:block/calibrated_redstone_heart_powered",
+      "x": 90,
+      "y": 270
+    },
+    "facing=west,power=8,pulsing=true": {
+      "model": "subterrous:block/calibrated_redstone_heart_pulsing",
+      "x": 90,
+      "y": 270
+    },
+    "facing=west,power=9,pulsing=false": {
+      "model": "subterrous:block/calibrated_redstone_heart_powered",
+      "x": 90,
+      "y": 270
+    },
+    "facing=west,power=9,pulsing=true": {
+      "model": "subterrous:block/calibrated_redstone_heart_pulsing",
+      "x": 90,
+      "y": 270
+    }
+  }
+}

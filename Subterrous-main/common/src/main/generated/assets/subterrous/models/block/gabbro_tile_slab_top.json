@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab_top",
+  "textures": {
+    "bottom": "subterrous:block/gabbro_tiles",
+    "side": "subterrous:block/gabbro_tiles",
+    "top": "subterrous:block/gabbro_tiles"
+  }
+}

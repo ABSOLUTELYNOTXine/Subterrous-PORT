@@ -1,0 +1,40 @@
+{
+	"format_version": "1.9.0",
+	"credit": "Made with Blockbench by Hecco",
+	"ambientocclusion": false,
+	"textures": {
+		"particle": "subterrous:block/stochastor",
+		"lit": "block/redstone_torch"
+	},
+	"elements": [
+		{
+			"from": [12, 2, 6],
+			"to": [14, 6, 10],
+			"shade": false,
+			"rotation": {"angle": 0, "axis": "y", "origin": [5, 0, 0]},
+			"faces": {
+				"east": {"uv": [6, 5, 10, 9], "texture": "#lit"},
+				"west": {"uv": [6, 5, 10, 9], "texture": "#lit"}
+			}
+		},
+		{
+			"from": [11, 2, 7],
+			"to": [15, 6, 9],
+			"shade": false,
+			"rotation": {"angle": 0, "axis": "y", "origin": [5, 0, 0]},
+			"faces": {
+				"north": {"uv": [6, 5, 10, 9], "texture": "#lit"},
+				"south": {"uv": [6, 5, 10, 9], "texture": "#lit"}
+			}
+		},
+		{
+			"from": [12, 2, 7],
+			"to": [14, 5, 9],
+			"shade": false,
+			"rotation": {"angle": 0, "axis": "y", "origin": [5, 0, 0]},
+			"faces": {
+				"up": {"uv": [7, 6, 9, 8], "texture": "#lit"}
+			}
+		}
+	]
+}

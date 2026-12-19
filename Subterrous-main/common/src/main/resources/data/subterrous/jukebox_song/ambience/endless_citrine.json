@@ -1,0 +1,8 @@
+{
+  "comparator_output": 0,
+  "description": {
+    "translate": "item.subterrous.ambience_disc_endless_citrine.desc"
+  },
+  "length_in_seconds": 231.0,
+  "sound_event": "subterrous:ambience_disc_endless_citrine"
+}

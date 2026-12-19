@@ -1,0 +1,14 @@
+{
+  "namespace": "subterrous",
+  "asset_name": "redstone",
+  "description": {
+    "color": "#971607",
+    "translate": "cladding_material.minecraft.redstone"
+  },
+  "ingredient": "minecraft:redstone",
+  "effects": {
+    "subterrous:particle_effect": {
+      "type": "subterrous:tinted_redstone_gleam"
+    }
+  }
+}

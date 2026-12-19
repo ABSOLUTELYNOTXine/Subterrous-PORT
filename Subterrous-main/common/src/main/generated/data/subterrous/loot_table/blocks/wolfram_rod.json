@@ -1,0 +1,71 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "conditions": [
+            {
+              "block": "subterrous:wolfram_rod",
+              "condition": "minecraft:block_state_property",
+              "properties": {
+                "x": "true"
+              }
+            },
+            {
+              "condition": "minecraft:survives_explosion"
+            }
+          ],
+          "name": "subterrous:wolfram_rod"
+        }
+      ],
+      "rolls": 1.0
+    },
+    {
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "conditions": [
+            {
+              "block": "subterrous:wolfram_rod",
+              "condition": "minecraft:block_state_property",
+              "properties": {
+                "y": "true"
+              }
+            },
+            {
+              "condition": "minecraft:survives_explosion"
+            }
+          ],
+          "name": "subterrous:wolfram_rod"
+        }
+      ],
+      "rolls": 1.0
+    },
+    {
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "conditions": [
+            {
+              "block": "subterrous:wolfram_rod",
+              "condition": "minecraft:block_state_property",
+              "properties": {
+                "z": "true"
+              }
+            },
+            {
+              "condition": "minecraft:survives_explosion"
+            }
+          ],
+          "name": "subterrous:wolfram_rod"
+        }
+      ],
+      "rolls": 1.0
+    }
+  ]
+}

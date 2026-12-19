@@ -1,0 +1,46 @@
+{
+  "parent": "subterrous:enter_redstone_caves",
+  "criteria": {
+    "breed_erythmites": {
+      "conditions": {
+        "parent": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "subterrous:erythmite"
+            }
+          }
+        ],
+        "partner": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "subterrous:erythmite"
+            }
+          }
+        ]
+      },
+      "trigger": "minecraft:bred_animals"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.subterrous.breed_erythmites.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "subterrous:antenna"
+    },
+    "title": {
+      "translate": "advancement.subterrous.breed_erythmites"
+    }
+  },
+  "requirements": [
+    [
+      "breed_erythmites"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

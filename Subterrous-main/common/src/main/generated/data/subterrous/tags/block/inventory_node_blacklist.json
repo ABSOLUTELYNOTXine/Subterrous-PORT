@@ -1,0 +1,16 @@
+{
+  "values": [
+    {
+      "id": "caverns_and_chasms:storage_duct",
+      "required": false
+    },
+    {
+      "id": "#supplementaries:presents",
+      "required": false
+    },
+    {
+      "id": "#supplementaries:trapped_presents",
+      "required": false
+    }
+  ]
+}

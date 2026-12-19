@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "marlstone_bricks",
+  "key": {
+    "S": {
+      "item": "subterrous:gray_marlstone"
+    }
+  },
+  "pattern": [
+    "SS",
+    "SS"
+  ],
+  "result": {
+    "count": 4,
+    "id": "subterrous:gray_marlstone_bricks"
+  }
+}

@@ -1,0 +1,11 @@
+{
+	"parent": "subterrous:block/redstone_bore",
+	"textures": {
+		"front": "subterrous:block/redstone_bore_front",
+		"side": "subterrous:block/redstone_bore_side_powered",
+		"top": "subterrous:block/redstone_bore_top",
+		"inside": "subterrous:block/redstone_bore_inside",
+		"back": "subterrous:block/redstone_bore_back_powered",
+		"particle": "subterrous:block/redstone_bore_front"
+	}
+}

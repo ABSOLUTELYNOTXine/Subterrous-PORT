@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "marlstone_brick_wall",
+  "key": {
+    "#": {
+      "item": "subterrous:magenta_marlstone_bricks"
+    }
+  },
+  "pattern": [
+    "###",
+    "###"
+  ],
+  "result": {
+    "count": 6,
+    "id": "subterrous:magenta_marlstone_brick_wall"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "subterrous:block/stripped_virid_log",
+    "side": "subterrous:block/stripped_virid_log"
+  }
+}

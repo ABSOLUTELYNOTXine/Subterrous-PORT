@@ -1,0 +1,33 @@
+{
+  "parent": "subterrous:obtain_raw_wolfram",
+  "criteria": {
+    "obtain_bulwark": {
+      "conditions": {
+        "items": [
+          {
+            "items": "subterrous:bulwark"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.subterrous.obtain_bulwark.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "subterrous:bulwark"
+    },
+    "title": {
+      "translate": "advancement.subterrous.obtain_bulwark"
+    }
+  },
+  "requirements": [
+    [
+      "obtain_bulwark"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

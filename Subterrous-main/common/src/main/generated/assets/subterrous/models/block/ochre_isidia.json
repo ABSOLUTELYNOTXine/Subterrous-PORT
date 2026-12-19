@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cross",
+  "textures": {
+    "cross": "subterrous:block/ochre_isidia"
+  }
+}

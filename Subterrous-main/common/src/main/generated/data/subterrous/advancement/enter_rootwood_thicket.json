@@ -1,0 +1,40 @@
+{
+  "parent": "subterrous:root",
+  "criteria": {
+    "rootwood_thicket": {
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "biomes": "subterrous:rootwood_thicket"
+              }
+            }
+          }
+        ]
+      },
+      "trigger": "minecraft:location"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.subterrous.enter_rootwood_thicket.description"
+    },
+    "frame": "goal",
+    "icon": {
+      "count": 1,
+      "id": "subterrous:root_fruit"
+    },
+    "title": {
+      "translate": "advancement.subterrous.enter_rootwood_thicket"
+    }
+  },
+  "requirements": [
+    [
+      "rootwood_thicket"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

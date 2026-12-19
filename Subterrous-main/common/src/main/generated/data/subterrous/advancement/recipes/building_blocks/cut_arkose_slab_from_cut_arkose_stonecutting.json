@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_cut_arkose": {
+      "conditions": {
+        "items": [
+          {
+            "items": "subterrous:cut_arkose"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "subterrous:cut_arkose_slab_from_cut_arkose_stonecutting"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_cut_arkose"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "subterrous:cut_arkose_slab_from_cut_arkose_stonecutting"
+    ]
+  }
+}

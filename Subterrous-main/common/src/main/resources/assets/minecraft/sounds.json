@@ -1,0 +1,30 @@
+{
+  "music.overworld.lush_caves": {
+    "replace": false,
+    "sounds": [
+      {
+        "name": "subterrous:music/endless_citrine",
+        "stream": true
+      },
+      {
+        "name": "subterrous:music/endless_citrine",
+        "stream": true
+      }
+    ]
+  },
+
+  "ambient.cave": {
+    "replace": false,
+    "sounds": [
+      "subterrous:cave/noise_ex1",
+      "subterrous:cave/noise_ex2",
+      "subterrous:cave/noise_ex3",
+      "subterrous:cave/noise_ex4",
+      "subterrous:cave/noise_ex5",
+      "subterrous:cave/noise_ex6",
+      "subterrous:cave/noise_ex7",
+      "subterrous:cave/noise_ex8",
+      "subterrous:cave/noise_ex9"
+    ]
+  }
+}

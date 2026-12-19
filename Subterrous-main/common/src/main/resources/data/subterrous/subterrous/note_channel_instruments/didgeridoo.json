@@ -1,0 +1,13 @@
+{
+  "name": "didgeridoo",
+  "note_block_instrument": "didgeridoo",
+  "start_sound": {
+    "sound_id": "subterrous:note_channel_didgeridoo_start"
+  },
+  "sustain_sound": {
+    "sound_id": "subterrous:note_channel_didgeridoo"
+  },
+  "fade_in": true,
+  "fade_during_sustain": false,
+  "release_fade_amount": 0.1
+}

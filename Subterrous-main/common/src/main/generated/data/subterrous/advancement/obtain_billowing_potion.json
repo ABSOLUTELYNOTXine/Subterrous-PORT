@@ -1,0 +1,38 @@
+{
+  "parent": "subterrous:obtain_redrift_bottle",
+  "criteria": {
+    "obtain_billowing_potion": {
+      "conditions": {
+        "items": [
+          {
+            "items": "subterrous:billowing_potion"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.subterrous.obtain_billowing_potion.description"
+    },
+    "icon": {
+      "components": {
+        "minecraft:potion_contents": {
+          "potion": "minecraft:water"
+        }
+      },
+      "count": 1,
+      "id": "subterrous:billowing_potion"
+    },
+    "title": {
+      "translate": "advancement.subterrous.obtain_billowing_potion"
+    }
+  },
+  "requirements": [
+    [
+      "obtain_billowing_potion"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_orange_marlstone": {
+      "conditions": {
+        "items": [
+          {
+            "items": "subterrous:orange_marlstone"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "subterrous:orange_marlstone_brick_wall_from_orange_marlstone_stonecutting"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_orange_marlstone"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "subterrous:orange_marlstone_brick_wall_from_orange_marlstone_stonecutting"
+    ]
+  }
+}

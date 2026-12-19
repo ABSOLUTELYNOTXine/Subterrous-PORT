@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "subterrous:block/marlstone_slab"
+    },
+    "type=double": {
+      "model": "subterrous:block/marlstone"
+    },
+    "type=top": {
+      "model": "subterrous:block/marlstone_slab_top"
+    }
+  }
+}

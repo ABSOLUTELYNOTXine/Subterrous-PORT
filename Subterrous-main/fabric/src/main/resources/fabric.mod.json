@@ -1,0 +1,73 @@
+{
+    "schemaVersion": 1,
+    "id": "${mod_id}",
+    "version": "${version}",
+    "name": "${mod_name}",
+    "description": "${description}",
+    "authors": [
+        {
+            "name": "${mod_author}",
+            "contact": {
+                "homepage": "https://github.com/Hecco56"
+            }
+        }
+    ],
+    "contributors": [
+        {
+            "name": "Yirmiri - Additional Programming",
+            "contact": {
+                "homepage": "https://github.com/Yirmiri"
+            }
+        },
+        {
+            "name": "Artyrian - Additional Programming, Additional Sound Design, Composer",
+            "contact": {
+                "homepage": "https://github.com/TheArtyrian"
+            }
+        },
+        {
+            "name": "SirPancakess - Additional Sound Design",
+            "contact": {
+                "homepage": "https://github.com/SirPancakess"
+            }
+        }
+    ],
+    "contact": {
+        "homepage": "https://github.com/Heccology/Subterrous",
+        "issues": "https://github.com/Heccology/Subterrous/issues"
+    },
+    "license": "${license}",
+    "icon": "${mod_id}.png",
+    "environment": "*",
+    "entrypoints": {
+        "main": [
+          "net.hecco.subterrous.SubterrousFabric"
+        ],
+        "client": [
+            "net.hecco.subterrous.SubterrousFabricClient"
+        ],
+        "fabric-datagen": [
+            "net.hecco.subterrous.SubterrousDatagen"
+        ],
+        "jei_mod_plugin": [
+            "net.hecco.subterrous.definition.compat.jei.JEIPlugin"
+        ],
+        "modmenu": [
+            "net.hecco.subterrous.config.STModMenu"
+        ]
+    },
+    "mixins": [
+        "${mod_id}.mixins.json",
+        "${mod_id}.fabric.mixins.json"
+    ],
+    "depends": {
+        "fabricloader": ">=${fabric_loader_version}",
+        "fabric-api": "*",
+        "minecraft": "${minecraft_version}",
+        "java": ">=${java_version}"
+    },
+    "suggests": {
+        "another-mod": "*"
+    }
+}
+  

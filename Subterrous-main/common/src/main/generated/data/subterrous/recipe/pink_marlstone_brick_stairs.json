@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "marlstone_brick_stairs",
+  "key": {
+    "#": {
+      "item": "subterrous:pink_marlstone_bricks"
+    }
+  },
+  "pattern": [
+    "#  ",
+    "## ",
+    "###"
+  ],
+  "result": {
+    "count": 4,
+    "id": "subterrous:pink_marlstone_brick_stairs"
+  }
+}

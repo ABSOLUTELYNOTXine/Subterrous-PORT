@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "caverns_and_chasms:turquoise"
+    },
+    "T": {
+      "item": "minecraft:torch"
+    }
+  },
+  "pattern": [
+    " T ",
+    "TCT",
+    " T "
+  ],
+  "result": {
+    "count": 4,
+    "id": "caverns_and_chasms:turquoise_torch"
+  }
+}

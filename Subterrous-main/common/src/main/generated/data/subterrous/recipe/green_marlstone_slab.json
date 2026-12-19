@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "marlstone_slab",
+  "key": {
+    "#": {
+      "item": "subterrous:green_marlstone"
+    }
+  },
+  "pattern": [
+    "###"
+  ],
+  "result": {
+    "count": 6,
+    "id": "subterrous:green_marlstone_slab"
+  }
+}

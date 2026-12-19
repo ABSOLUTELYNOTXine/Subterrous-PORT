@@ -1,0 +1,7 @@
+{
+	"parent": "subterrous:block/note_channel_base_on",
+	"textures": {
+		"texture": "subterrous:block/note_channel_base_on_5",
+		"particle": "subterrous:block/note_channel_base_on"
+	}
+}

@@ -1,0 +1,67 @@
+{
+  "type": "subterrous:layered_ore",
+  "config": {
+    "surface_outer_layer_thickness": 2,
+    "outer_size": 64,
+    "outer_targets": [
+      {
+        "state": {
+          "Name": "minecraft:air"
+        },
+        "air_above_state": {
+          "Name": "subterrous:grus"
+        },
+        "target": {
+          "predicate_type": "minecraft:tag_match",
+          "tag": "minecraft:base_stone_overworld"
+        },
+        "fail_chance": 0.3
+      }
+    ],
+    "middle_size": 56,
+    "middle_targets": [
+      {
+        "state": {
+          "Name": "minecraft:coarse_dirt"
+        },
+        "air_above_state": {
+          "Name": "minecraft:coarse_dirt"
+        },
+        "target": {
+          "predicate_type": "minecraft:tag_match",
+          "tag": "minecraft:base_stone_overworld"
+        },
+        "fail_chance": 0.1
+      },
+      {
+        "state": {
+          "Name": "minecraft:coarse_dirt"
+        },
+        "air_above_state": {
+          "Name": "minecraft:coarse_dirt"
+        },
+        "target": {
+          "predicate_type": "minecraft:block_match",
+          "block": "subterrous:grus"
+        },
+        "fail_chance": 0.1
+      }
+    ],
+    "inner_size": 36,
+    "inner_targets": [
+      {
+        "state": {
+          "Name": "minecraft:dirt"
+        },
+        "air_above_state": {
+          "Name": "minecraft:podzol"
+        },
+        "target": {
+          "predicate_type": "minecraft:block_match",
+          "block": "minecraft:coarse_dirt"
+        },
+        "fail_chance": 0.1
+      }
+    ]
+  }
+}

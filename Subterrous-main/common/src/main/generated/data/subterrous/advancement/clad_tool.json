@@ -1,0 +1,71 @@
+{
+  "parent": "subterrous:root",
+  "criteria": {
+    "amethyst": {
+      "conditions": {
+        "recipe_id": "subterrous:amethyst_tool_cladding_smithing"
+      },
+      "trigger": "minecraft:recipe_crafted"
+    },
+    "citrine": {
+      "conditions": {
+        "recipe_id": "subterrous:citrine_tool_cladding_smithing"
+      },
+      "trigger": "minecraft:recipe_crafted"
+    },
+    "echo_shard": {
+      "conditions": {
+        "recipe_id": "subterrous:echo_shard_tool_cladding_smithing"
+      },
+      "trigger": "minecraft:recipe_crafted"
+    },
+    "emerald": {
+      "conditions": {
+        "recipe_id": "subterrous:emerald_tool_cladding_smithing"
+      },
+      "trigger": "minecraft:recipe_crafted"
+    },
+    "lapis": {
+      "conditions": {
+        "recipe_id": "subterrous:lapis_tool_cladding_smithing"
+      },
+      "trigger": "minecraft:recipe_crafted"
+    },
+    "quartz": {
+      "conditions": {
+        "recipe_id": "subterrous:quartz_tool_cladding_smithing"
+      },
+      "trigger": "minecraft:recipe_crafted"
+    },
+    "redstone": {
+      "conditions": {
+        "recipe_id": "subterrous:redstone_tool_cladding_smithing"
+      },
+      "trigger": "minecraft:recipe_crafted"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.subterrous.clad_tool.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "subterrous:tool_cladding_smithing_template"
+    },
+    "title": {
+      "translate": "advancement.subterrous.clad_tool"
+    }
+  },
+  "requirements": [
+    [
+      "amethyst",
+      "echo_shard",
+      "emerald",
+      "citrine",
+      "lapis",
+      "redstone",
+      "quartz"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/outer_stairs",
+  "textures": {
+    "bottom": "subterrous:block/red_marlstone",
+    "side": "subterrous:block/red_marlstone",
+    "top": "subterrous:block/red_marlstone"
+  }
+}

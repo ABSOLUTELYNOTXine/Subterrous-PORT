@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "nomansland:block/trimmed_virid_planks_top",
+    "side": "nomansland:block/trimmed_virid_planks_upper"
+  }
+}

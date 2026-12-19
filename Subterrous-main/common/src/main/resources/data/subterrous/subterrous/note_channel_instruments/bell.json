@@ -1,0 +1,13 @@
+{
+  "name": "bell",
+  "note_block_instrument": "bell",
+  "start_sound": {
+    "sound_id": "subterrous:note_channel_bell_start"
+  },
+  "sustain_sound": {
+    "sound_id": "subterrous:note_channel_bell"
+  },
+  "fade_in": true,
+  "fade_during_sustain": true,
+  "release_fade_amount": 0.06
+}

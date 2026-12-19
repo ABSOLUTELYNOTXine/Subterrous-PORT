@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "subterrous:block/cut_citrine_slab"
+    },
+    "type=double": {
+      "model": "subterrous:block/cut_citrine"
+    },
+    "type=top": {
+      "model": "subterrous:block/cut_citrine_slab_top"
+    }
+  }
+}

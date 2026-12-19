@@ -1,0 +1,25 @@
+{
+	"format_version": "1.9.0",
+	"credit": "Made with Blockbench by Hecco",
+	"parent": "block/thin_block",
+	"textures": {
+		"2": "subterrous:block/calibrated_daylight_detector_bottom",
+		"3": "#side",
+		"particle": "subterrous:block/calibrated_daylight_detector_bottom",
+		"4": "subterrous:block/calibrated_daylight_detector_side"
+	},
+	"elements": [
+		{
+			"from": [0, 0, 0],
+			"to": [16, 6, 16],
+			"faces": {
+				"north": {"uv": [0, 10, 16, 16], "texture": "#3", "cullface": "north"},
+				"east": {"uv": [0, 10, 16, 16], "texture": "#4", "cullface": "east"},
+				"south": {"uv": [0, 10, 16, 16], "texture": "#3", "cullface": "south"},
+				"west": {"uv": [0, 10, 16, 16], "texture": "#4", "cullface": "west"},
+				"up": {"uv": [0, 0, 16, 16], "texture": "#top"},
+				"down": {"uv": [0, 0, 16, 16], "texture": "#2", "cullface": "down"}
+			}
+		}
+	]
+}

@@ -1,0 +1,42 @@
+{
+  "parent": "subterrous:obtain_raw_wolfram",
+  "criteria": {
+    "wolfram_armor": {
+      "conditions": {
+        "items": [
+          {
+            "items": "subterrous:wolfram_helmet"
+          },
+          {
+            "items": "subterrous:wolfram_chestplate"
+          },
+          {
+            "items": "subterrous:wolfram_leggings"
+          },
+          {
+            "items": "subterrous:wolfram_boots"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.subterrous.wolfram_armor.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "subterrous:wolfram_chestplate"
+    },
+    "title": {
+      "translate": "advancement.subterrous.wolfram_armor"
+    }
+  },
+  "requirements": [
+    [
+      "wolfram_armor"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

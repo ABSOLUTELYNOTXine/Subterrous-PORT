@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab",
+  "textures": {
+    "bottom": "subterrous:block/shale_2",
+    "side": "subterrous:block/shale_2",
+    "top": "subterrous:block/shale_2"
+  }
+}

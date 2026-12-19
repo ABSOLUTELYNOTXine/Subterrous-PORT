@@ -1,0 +1,52 @@
+{
+  "feature": "subterrous:upside_down_rootwood",
+  "placement": [
+    {
+      "type": "minecraft:count",
+      "count": {
+        "type": "minecraft:weighted_list",
+        "distribution": [
+          {
+            "data": 56,
+            "weight": 1
+          },
+          {
+            "data": 32,
+            "weight": 2
+          }
+        ]
+      }
+    },
+    {
+      "type": "minecraft:in_square"
+    },
+    {
+      "type": "minecraft:height_range",
+      "height": {
+        "type": "minecraft:uniform",
+        "max_inclusive": {
+          "absolute": 128
+        },
+        "min_inclusive": {
+          "above_bottom": 0
+        }
+      }
+    },
+    {
+      "type": "minecraft:environment_scan",
+      "allowed_search_condition": {
+        "type": "minecraft:matching_blocks",
+        "blocks": "minecraft:air"
+      },
+      "direction_of_search": "up",
+      "max_steps": 6,
+      "target_condition": {
+        "type": "minecraft:matching_block_tag",
+        "tag": "subterrous:rootwood_spawns_on"
+      }
+    },
+    {
+      "type": "minecraft:biome"
+    }
+  ]
+}

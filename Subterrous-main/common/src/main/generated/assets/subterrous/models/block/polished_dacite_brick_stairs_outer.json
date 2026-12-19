@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/outer_stairs",
+  "textures": {
+    "bottom": "subterrous:block/polished_dacite_bricks",
+    "side": "subterrous:block/polished_dacite_bricks",
+    "top": "subterrous:block/polished_dacite_bricks"
+  }
+}

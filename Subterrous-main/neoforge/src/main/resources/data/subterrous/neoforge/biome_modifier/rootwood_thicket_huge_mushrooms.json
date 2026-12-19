@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "subterrous:rootwood_thicket",
+  "features": "subterrous:rootwood_thicket_huge_mushrooms",
+  "step": "underground_decoration"
+}

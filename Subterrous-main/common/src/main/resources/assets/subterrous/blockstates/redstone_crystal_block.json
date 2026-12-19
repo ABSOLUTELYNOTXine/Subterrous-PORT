@@ -1,0 +1,111 @@
+{
+  "variants": {
+    "facing=down,pulse_power=0": {
+      "model": "subterrous:block/redstone_crystal_block",
+      "x": 180
+    },
+    "facing=east,pulse_power=0": {
+      "model": "subterrous:block/redstone_crystal_block",
+      "x": 90,
+      "y": 90
+    },
+    "facing=north,pulse_power=0": {
+      "model": "subterrous:block/redstone_crystal_block",
+      "x": 90
+    },
+    "facing=south,pulse_power=0": {
+      "model": "subterrous:block/redstone_crystal_block",
+      "x": 90,
+      "y": 180
+    },
+    "facing=up,pulse_power=0": {
+      "model": "subterrous:block/redstone_crystal_block"
+    },
+    "facing=west,pulse_power=0": {
+      "model": "subterrous:block/redstone_crystal_block",
+      "x": 90,
+      "y": 270
+    },
+
+    "facing=down,pulse_power=1": {
+      "model": "subterrous:block/redstone_crystal_block_1",
+      "x": 180
+    },
+    "facing=east,pulse_power=1": {
+      "model": "subterrous:block/redstone_crystal_block_1",
+      "x": 90,
+      "y": 90
+    },
+    "facing=north,pulse_power=1": {
+      "model": "subterrous:block/redstone_crystal_block_1",
+      "x": 90
+    },
+    "facing=south,pulse_power=1": {
+      "model": "subterrous:block/redstone_crystal_block_1",
+      "x": 90,
+      "y": 180
+    },
+    "facing=up,pulse_power=1": {
+      "model": "subterrous:block/redstone_crystal_block_1"
+    },
+    "facing=west,pulse_power=1": {
+      "model": "subterrous:block/redstone_crystal_block_1",
+      "x": 90,
+      "y": 270
+    },
+
+    "facing=down,pulse_power=2": {
+      "model": "subterrous:block/redstone_crystal_block_2",
+      "x": 180
+    },
+    "facing=east,pulse_power=2": {
+      "model": "subterrous:block/redstone_crystal_block_2",
+      "x": 90,
+      "y": 90
+    },
+    "facing=north,pulse_power=2": {
+      "model": "subterrous:block/redstone_crystal_block_2",
+      "x": 90
+    },
+    "facing=south,pulse_power=2": {
+      "model": "subterrous:block/redstone_crystal_block_2",
+      "x": 90,
+      "y": 180
+    },
+    "facing=up,pulse_power=2": {
+      "model": "subterrous:block/redstone_crystal_block_2"
+    },
+    "facing=west,pulse_power=2": {
+      "model": "subterrous:block/redstone_crystal_block_2",
+      "x": 90,
+      "y": 270
+    },
+
+    "facing=down,pulse_power=3": {
+      "model": "subterrous:block/redstone_crystal_block_3",
+      "x": 180
+    },
+    "facing=east,pulse_power=3": {
+      "model": "subterrous:block/redstone_crystal_block_3",
+      "x": 90,
+      "y": 90
+    },
+    "facing=north,pulse_power=3": {
+      "model": "subterrous:block/redstone_crystal_block_3",
+      "x": 90
+    },
+    "facing=south,pulse_power=3": {
+      "model": "subterrous:block/redstone_crystal_block_3",
+      "x": 90,
+      "y": 180
+    },
+    "facing=up,pulse_power=3": {
+      "model": "subterrous:block/redstone_crystal_block_3"
+    },
+    "facing=west,pulse_power=3": {
+      "model": "subterrous:block/redstone_crystal_block_3",
+      "x": 90,
+      "y": 270
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "type": "subterrous:add_features_by_config",
+  "config_value": "ametrineGeodesCanGenerate",
+  "biomes": "#minecraft:is_overworld",
+  "features": "subterrous:ametrine_geode",
+  "step": "underground_structures"
+}

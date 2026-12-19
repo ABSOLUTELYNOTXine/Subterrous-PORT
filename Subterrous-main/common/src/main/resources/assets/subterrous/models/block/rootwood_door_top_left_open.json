@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/door_top_left_open",
+  "textures": {
+    "bottom": "subterrous:block/rootwood_door_bottom",
+    "top": "subterrous:block/rootwood_door_top"
+  }
+}

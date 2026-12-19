@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "subterrous:magenta_marlstone_bricks"
+  },
+  "result": {
+    "count": 1,
+    "id": "subterrous:magenta_marlstone_brick_wall"
+  }
+}

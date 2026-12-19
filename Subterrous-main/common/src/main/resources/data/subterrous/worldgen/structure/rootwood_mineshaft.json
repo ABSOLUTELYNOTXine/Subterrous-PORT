@@ -1,0 +1,7 @@
+{
+  "type": "subterrous:st_mineshaft",
+  "biomes": "subterrous:rootwood_thicket",
+  "mineshaft_type": "rootwood",
+  "spawn_overrides": {},
+  "step": "underground_structures"
+}

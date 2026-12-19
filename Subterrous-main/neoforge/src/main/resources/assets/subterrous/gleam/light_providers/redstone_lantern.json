@@ -1,0 +1,16 @@
+{
+  "emitters": [
+    "subterrous:redstone_lantern[power=15]",
+    "subterrous:redstone_lantern[power=14]",
+    "subterrous:redstone_lantern[power=13]",
+    "subterrous:redstone_lantern[power=12]",
+    "subterrous:redstone_lantern[power=11]",
+    "subterrous:redstone_lantern[power=10]"
+  ],
+  "light_properties": {
+    "encoding": "hex",
+    "hex": "#D30000",
+    "radius": 4.5,
+    "intensity": 0.8
+  }
+}

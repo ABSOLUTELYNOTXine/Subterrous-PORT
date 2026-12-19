@@ -1,0 +1,20 @@
+accessWidener   v2  named
+
+accessible class net/minecraft/world/level/block/state/properties/NoteBlockInstrument$Type
+accessible class net/minecraft/client/renderer/FogRenderer$MobEffectFogFunction
+accessible class net/minecraft/client/renderer/FogRenderer$FogData
+accessible class net/minecraft/client/gui/Gui$HeartType
+accessible method net/minecraft/world/level/block/state/properties/WoodType register (Lnet/minecraft/world/level/block/state/properties/WoodType;)Lnet/minecraft/world/level/block/state/properties/WoodType;
+accessible class net/minecraft/world/level/block/PointedDripstoneBlock$FluidInfo
+accessible field net/minecraft/world/level/block/PointedDripstoneBlock$FluidInfo sourceState Lnet/minecraft/world/level/block/state/BlockState;
+accessible field net/minecraft/world/level/block/PointedDripstoneBlock$FluidInfo pos Lnet/minecraft/core/BlockPos;
+accessible method net/minecraft/world/level/block/PointedDripstoneBlock$FluidInfo <init> (Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/level/material/Fluid;Lnet/minecraft/world/level/block/state/BlockState;)V
+extendable method net/minecraft/world/entity/vehicle/VehicleEntity getDropItem ()Lnet/minecraft/world/item/Item;
+accessible method net/minecraft/world/entity/LivingEntity getKnockback (Lnet/minecraft/world/entity/Entity;Lnet/minecraft/world/damagesource/DamageSource;)F
+
+transitive-accessible	class	net/minecraft/client/renderer/RenderType$CompositeState
+transitive-accessible	field	net/minecraft/client/renderer/RenderStateShard	RENDERTYPE_TRANSLUCENT_SHADER	Lnet/minecraft/client/renderer/RenderStateShard$ShaderStateShard;
+transitive-accessible	method	net/minecraft/client/renderer/RenderType	create	(Ljava/lang/String;Lcom/mojang/blaze3d/vertex/VertexFormat;Lcom/mojang/blaze3d/vertex/VertexFormat$Mode;IZZLnet/minecraft/client/renderer/RenderType$CompositeState;)Lnet/minecraft/client/renderer/RenderType$CompositeRenderType;
+transitive-accessible	method	net/minecraft/client/renderer/RenderType	create	(Ljava/lang/String;Lcom/mojang/blaze3d/vertex/VertexFormat;Lcom/mojang/blaze3d/vertex/VertexFormat$Mode;ILnet/minecraft/client/renderer/RenderType$CompositeState;)Lnet/minecraft/client/renderer/RenderType$CompositeRenderType;
+transitive-accessible	class	net/minecraft/client/renderer/RenderStateShard$TextureStateShard
+transitive-accessible	class	net/minecraft/client/renderer/RenderStateShard$TransparencyStateShard

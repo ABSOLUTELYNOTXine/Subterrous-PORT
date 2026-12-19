@@ -1,0 +1,25 @@
+package net.hecco.subterrous.mixin.transponder_compass;
+
+import net.hecco.subterrous.definition.entity.transponder_compass.TransponderCompassLayer;
+import net.minecraft.client.model.EntityModel;
+import net.minecraft.client.renderer.entity.EntityRendererProvider;
+import net.minecraft.client.renderer.entity.LivingEntityRenderer;
+import net.minecraft.client.renderer.entity.MobRenderer;
+import net.minecraft.world.entity.Mob;
+import org.spongepowered.asm.mixin.Mixin;
+import org.spongepowered.asm.mixin.injection.At;
+import org.spongepowered.asm.mixin.injection.Inject;
+import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
+
+@Mixin(MobRenderer.class)
+public abstract class MobRendererMixin<T extends Mob, M extends EntityModel<T>> extends LivingEntityRenderer<T, M> {
+
+    public MobRendererMixin(EntityRendererProvider.Context context, M model, float shadowRadius) {
+        super(context, model, shadowRadius);
+    }
+
+    @Inject(method = "<init>", at = @At("TAIL"))
+    private void subterrous$init(EntityRendererProvider.Context context, EntityModel model, float shadowRadius, CallbackInfo ci) {
+        this.addLayer(new TransponderCompassLayer<>(this));
+    }
+}

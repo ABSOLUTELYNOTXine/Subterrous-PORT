@@ -1,0 +1,18 @@
+{
+  "type": "lithostitched:add_points",
+  "dimension": "minecraft:overworld",
+  "points": [
+    {
+      "biome": "subterrous:rootwood_thicket",
+      "parameters": {
+        "temperature": [-1, 1],
+        "humidity": [-0.2, 0.8],
+        "continentalness": [-0.1, 0.3],
+        "erosion": [0.8, 1.0],
+        "weirdness": [0.2, 0.21],
+        "depth": [0.3, 0.9],
+        "offset": 0
+      }
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_shale_wall": {
+      "conditions": {
+        "items": [
+          {
+            "items": "subterrous:shale_wall"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "subterrous:shale_wall"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_shale_wall"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "subterrous:shale_wall"
+    ]
+  }
+}

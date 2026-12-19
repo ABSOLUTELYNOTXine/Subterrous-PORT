@@ -1,0 +1,26 @@
+{
+  "parent": "subterrous:enter_redstone_caves",
+  "criteria": {
+    "avoid_sparkslime_attack": {
+      "trigger": "subterrous:avoid_sparkslime_attack"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.subterrous.avoid_sparkslime_attack.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "subterrous:sparkgel"
+    },
+    "title": {
+      "translate": "advancement.subterrous.avoid_sparkslime_attack"
+    }
+  },
+  "requirements": [
+    [
+      "avoid_sparkslime_attack"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

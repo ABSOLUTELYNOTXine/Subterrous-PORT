@@ -1,0 +1,33 @@
+{
+  "parent": "subterrous:obtain_geode_crystals",
+  "criteria": {
+    "obtain_note_channel": {
+      "conditions": {
+        "items": [
+          {
+            "items": "subterrous:note_channel"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.subterrous.obtain_note_channel.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "subterrous:note_channel"
+    },
+    "title": {
+      "translate": "advancement.subterrous.obtain_note_channel"
+    }
+  },
+  "requirements": [
+    [
+      "obtain_note_channel"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

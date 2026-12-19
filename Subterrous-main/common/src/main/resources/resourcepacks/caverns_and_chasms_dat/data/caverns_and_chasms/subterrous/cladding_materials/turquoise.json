@@ -1,0 +1,19 @@
+{
+  "namespace": "caverns_and_chasms",
+  "asset_name": "turquoise",
+  "description": {
+    "color": "#5b8d9b",
+    "translate": "cladding_material.caverns_and_chasms.turquoise"
+  },
+  "ingredient": "caverns_and_chasms:turquoise",
+  "effects": {
+    "subterrous:particle_effect": {
+      "type": "caverns_and_chasms:turquoise_green"
+    },
+    "subterrous:interact_sound": {
+      "sound_id": "caverns_and_chasms:block.turquoise.hit"
+    }
+  }
+}
+
+

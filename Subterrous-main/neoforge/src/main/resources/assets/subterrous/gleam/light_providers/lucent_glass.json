@@ -1,0 +1,12 @@
+{
+  "emitters": [
+    "subterrous:lucent_glass",
+    "subterrous:lucent_glass_pane"
+  ],
+  "light_properties": {
+    "encoding": "hex",
+    "hex": "#ffdd73",
+    "radius": 3.0,
+    "intensity": 0.5
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "front": "farmersdelight:block/virid_cabinet_front_open",
+    "side": "farmersdelight:block/virid_cabinet_side",
+    "top": "farmersdelight:block/virid_cabinet_top"
+  }
+}

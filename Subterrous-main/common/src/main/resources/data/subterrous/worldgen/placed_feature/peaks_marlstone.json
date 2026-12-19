@@ -1,0 +1,21 @@
+{
+  "feature": "subterrous:ore_marlstone",
+  "placement": [
+    {
+      "type": "minecraft:noise_based_count",
+      "noise_factor": 16,
+      "noise_offset": -0.2,
+      "noise_to_count_ratio": 800
+    },
+    {
+      "type": "minecraft:in_square"
+    },
+    {
+      "type": "minecraft:heightmap",
+      "heightmap": "MOTION_BLOCKING"
+    },
+    {
+      "type": "minecraft:biome"
+    }
+  ]
+}

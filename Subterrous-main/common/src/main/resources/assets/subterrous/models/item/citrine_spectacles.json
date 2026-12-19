@@ -1,0 +1,14 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "subterrous:item/citrine_spectacles"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "depleted": 1
+      },
+      "model": "subterrous:item/citrine_spectacles_depleted"
+    }
+  ]
+}

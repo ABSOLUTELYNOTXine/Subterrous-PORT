@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "D": {
+      "item": "minecraft:deepslate"
+    },
+    "W": {
+      "item": "subterrous:wolfram_ingot"
+    }
+  },
+  "pattern": [
+    "DW",
+    "WD"
+  ],
+  "result": {
+    "count": 4,
+    "id": "caverns_and_chasms:wolfram_bricks"
+  }
+}

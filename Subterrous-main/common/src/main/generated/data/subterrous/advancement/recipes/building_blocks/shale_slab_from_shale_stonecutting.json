@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_shale": {
+      "conditions": {
+        "items": [
+          {
+            "items": "subterrous:shale"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "subterrous:shale_slab_from_shale_stonecutting"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_shale"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "subterrous:shale_slab_from_shale_stonecutting"
+    ]
+  }
+}

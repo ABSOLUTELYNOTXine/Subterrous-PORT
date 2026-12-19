@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "W": {
+      "item": "caverns_and_chasms:wolfram_brick_slab"
+    }
+  },
+  "pattern": [
+    "W",
+    "W"
+  ],
+  "result": {
+    "count": 1,
+    "id": "caverns_and_chasms:chiseled_wolfram_bricks"
+  }
+}

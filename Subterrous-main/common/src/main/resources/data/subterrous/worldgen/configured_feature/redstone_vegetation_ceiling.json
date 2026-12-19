@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:simple_block",
+  "config": {
+    "to_place": {
+      "type": "minecraft:weighted_state_provider",
+      "entries": [
+        {
+          "data": {
+            "Name": "subterrous:redstone_buds",
+            "Properties": {
+              "face": "down"
+            }
+          },
+          "weight": 3
+        },
+        {
+          "data": {
+            "Name": "subterrous:redstone_cluster",
+            "Properties": {
+              "face": "down"
+            }
+          },
+          "weight": 1
+        }
+      ]
+    }
+  }
+}

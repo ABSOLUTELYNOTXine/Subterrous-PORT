@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "subterrous:block/rootwood_planks",
+    "side": "nomansland:block/rootwood_bookshelf_alt"
+  }
+}

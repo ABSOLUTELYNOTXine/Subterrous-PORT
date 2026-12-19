@@ -1,0 +1,137 @@
+{
+  "targets": [
+    "largeBlur",
+    "smallBlur",
+    "temp",
+    "swap"
+  ],
+  "passes": [
+    {
+      "name": "box_blur",
+      "intarget": "minecraft:main",
+      "outtarget": "temp",
+      "use_linear_filter": true,
+      "uniforms": [
+        {
+          "name": "BlurDir",
+          "values": [ 1.0, 0.0 ]
+        },
+        {
+          "name": "Radius",
+          "values": [ 50.0 ]
+        }
+      ]
+    },
+    {
+      "name": "box_blur",
+      "intarget": "temp",
+      "outtarget": "largeBlur",
+      "use_linear_filter": true,
+      "uniforms": [
+        {
+          "name": "BlurDir",
+          "values": [ 0.0, 1.0 ]
+        },
+        {
+          "name": "Radius",
+          "values": [ 50.0 ]
+        }
+      ]
+    },
+    {
+      "name": "box_blur",
+      "intarget": "minecraft:main",
+      "outtarget": "temp",
+      "use_linear_filter": true,
+      "uniforms": [
+        {
+          "name": "BlurDir",
+          "values": [ 1.0, 0.0 ]
+        },
+        {
+          "name": "Radius",
+          "values": [ 50.0 ]
+        }
+      ]
+    },
+    {
+      "name": "box_blur",
+      "intarget": "temp",
+      "outtarget": "smallBlur",
+      "use_linear_filter": true,
+      "uniforms": [
+        {
+          "name": "BlurDir",
+          "values": [ 0.0, 1.0 ]
+        },
+        {
+          "name": "Radius",
+          "values": [ 50.0 ]
+        }
+      ]
+    },
+    {
+      "name": "spider",
+      "intarget": "minecraft:main",
+      "outtarget": "temp",
+      "auxtargets": [
+        {
+          "name": "BlurSampler",
+          "id": "largeBlur"
+        }
+      ],
+      "uniforms": [
+        {
+          "name": "InScale",
+          "values": [ 1, 1 ]
+        },
+        {
+          "name": "InOffset",
+          "values": [ 0, 0 ]
+        },
+        {
+          "name": "Scissor",
+          "values": [ 0.0, 0.0, 1.19, 1.0 ]
+        },
+        {
+          "name": "Vignette",
+          "values": [ 0.1, 0.1, 0.5, 0.5 ]
+        }
+      ]
+    },
+    {
+      "name": "color_convolve",
+      "intarget": "temp",
+      "outtarget": "swap",
+      "uniforms": [
+        {
+          "name": "RedMatrix",
+          "values": [ 1, 0.5, 0.2 ]
+        },
+        {
+          "name": "GreenMatrix",
+          "values": [ 0.200, 1, 0.500 ]
+        },
+        {
+          "name": "BlueMatrix",
+          "values": [ 0.50, 0.200, 1 ]
+        }
+      ]
+    },
+    {
+      "name": "bits",
+      "intarget": "swap",
+      "outtarget": "minecraft:main",
+      "uniforms": [
+        {
+          "name": "Resolution",
+          "values": [ 8.0 ]
+        },
+        {
+          "name": "MosaicSize",
+          "values": [ 3.0 ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "subterrous:smooth_arkose"
+  },
+  "result": {
+    "count": 1,
+    "id": "subterrous:smooth_arkose_stairs"
+  }
+}

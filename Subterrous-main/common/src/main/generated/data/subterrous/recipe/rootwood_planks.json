@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "group": "planks",
+  "ingredients": [
+    {
+      "tag": "subterrous:rootwood_logs"
+    }
+  ],
+  "result": {
+    "count": 4,
+    "id": "subterrous:rootwood_planks"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "bountifulfares:milling",
+  "ingredient": {
+    "item": "subterrous:wolfram_ore"
+  },
+  "primary": {
+    "count": 1,
+    "id": "subterrous:raw_wolfram"
+  },
+  "primary_category": "minerals",
+  "primary_group": "wolfram",
+  "secondary": {
+    "count": 1,
+    "id": "subterrous:raw_wolfram"
+  },
+  "secondary_category": "minerals",
+  "secondary_group": "wolfram"
+}

@@ -1,0 +1,33 @@
+{
+  "parent": "subterrous:enter_rootwood_thicket",
+  "criteria": {
+    "obtain_root_fruit": {
+      "conditions": {
+        "items": [
+          {
+            "items": "subterrous:root_fruit"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.subterrous.obtain_root_fruit.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "subterrous:root_fruit"
+    },
+    "title": {
+      "translate": "advancement.subterrous.obtain_root_fruit"
+    }
+  },
+  "requirements": [
+    [
+      "obtain_root_fruit"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

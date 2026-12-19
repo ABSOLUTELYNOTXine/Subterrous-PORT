@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_root_fruit": {
+      "conditions": {
+        "items": [
+          {
+            "items": "subterrous:root_fruit"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "subterrous:golden_root_fruit"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_root_fruit"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "subterrous:golden_root_fruit"
+    ]
+  }
+}

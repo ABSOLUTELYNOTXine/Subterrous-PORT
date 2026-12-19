@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "#": {
+      "item": "minecraft:daylight_detector"
+    },
+    "C": {
+      "item": "subterrous:citrine_shard"
+    },
+    "c": {
+      "item": "minecraft:clock"
+    }
+  },
+  "pattern": [
+    " C ",
+    "C#C",
+    " c "
+  ],
+  "result": {
+    "count": 1,
+    "id": "subterrous:calibrated_daylight_detector"
+  }
+}

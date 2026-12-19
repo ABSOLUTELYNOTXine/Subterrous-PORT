@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/template_azalea",
+  "textures": {
+    "side": "subterrous:block/yellow_azalea_side",
+    "top": "subterrous:block/yellow_azalea_top"
+  }
+}

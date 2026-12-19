@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "subterrous:yellow_marlstone_wall"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_yellow_marlstone_wall": {
+      "conditions": {
+        "items": [
+          {
+            "items": "subterrous:yellow_marlstone_wall"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_yellow_marlstone_wall"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "subterrous:yellow_marlstone_wall"
+    ]
+  }
+}

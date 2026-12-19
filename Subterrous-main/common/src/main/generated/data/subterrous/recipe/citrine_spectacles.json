@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "#": {
+      "item": "minecraft:iron_ingot"
+    },
+    "C": {
+      "item": "subterrous:citrine_shard"
+    }
+  },
+  "pattern": [
+    "# #",
+    "C#C"
+  ],
+  "result": {
+    "count": 1,
+    "id": "subterrous:citrine_spectacles"
+  }
+}

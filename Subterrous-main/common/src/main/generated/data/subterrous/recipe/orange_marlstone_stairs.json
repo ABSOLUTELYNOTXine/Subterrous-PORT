@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "marlstone_stairs",
+  "key": {
+    "#": {
+      "item": "subterrous:orange_marlstone"
+    }
+  },
+  "pattern": [
+    "#  ",
+    "## ",
+    "###"
+  ],
+  "result": {
+    "count": 4,
+    "id": "subterrous:orange_marlstone_stairs"
+  }
+}

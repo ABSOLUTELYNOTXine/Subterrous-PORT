@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "#": {
+      "item": "subterrous:redstone_heart"
+    },
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "Q": {
+      "item": "minecraft:quartz"
+    },
+    "R": {
+      "item": "minecraft:redstone"
+    }
+  },
+  "pattern": [
+    " Q ",
+    "Q#Q",
+    "IRI"
+  ],
+  "result": {
+    "count": 1,
+    "id": "subterrous:calibrated_redstone_heart"
+  }
+}

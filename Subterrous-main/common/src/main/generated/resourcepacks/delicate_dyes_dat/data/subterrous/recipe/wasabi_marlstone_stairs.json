@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "marlstone_stairs",
+  "key": {
+    "#": {
+      "item": "delicate_dyes:wasabi_marlstone"
+    }
+  },
+  "pattern": [
+    "#  ",
+    "## ",
+    "###"
+  ],
+  "result": {
+    "count": 4,
+    "id": "delicate_dyes:wasabi_marlstone_stairs"
+  }
+}

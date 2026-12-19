@@ -1,0 +1,8 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "minecraft:stony_peaks",
+  "features": [
+    "subterrous:peaks_marlstone"
+  ],
+  "step": "local_modifications"
+}

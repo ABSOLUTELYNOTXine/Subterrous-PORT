@@ -1,0 +1,12 @@
+{
+  "emitters": [
+    "subterrous:quartz_torch",
+    "subterrous:quartz_wall_torch"
+  ],
+  "light_properties": {
+    "encoding": "hex",
+    "hex": "#e8e0d2",
+    "radius": 7,
+    "intensity": 0.8
+  }
+}

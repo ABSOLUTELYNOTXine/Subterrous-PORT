@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_sparkgel_block": {
+      "conditions": {
+        "items": [
+          {
+            "items": "subterrous:sparkgel_block"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "subterrous:sparkgel_from_sparkgel_block"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_sparkgel_block"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "subterrous:sparkgel_from_sparkgel_block"
+    ]
+  }
+}

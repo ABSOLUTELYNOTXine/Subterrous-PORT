@@ -1,0 +1,33 @@
+{
+  "parent": "subterrous:throw_throwing_pick_above",
+  "criteria": {
+    "throw_throwing_pick_at_entity_which_then_mines_a_block": {
+      "conditions": {
+        "above": false,
+        "hitEntity": true,
+        "minDistance": 0.0,
+        "minedBlock": true
+      },
+      "trigger": "subterrous:throwing_pick"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.subterrous.throw_throwing_pick_at_entity_which_then_mines_a_block.description"
+    },
+    "frame": "challenge",
+    "icon": {
+      "count": 1,
+      "id": "subterrous:throwing_pick"
+    },
+    "title": {
+      "translate": "advancement.subterrous.throw_throwing_pick_at_entity_which_then_mines_a_block"
+    }
+  },
+  "requirements": [
+    [
+      "throw_throwing_pick_at_entity_which_then_mines_a_block"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

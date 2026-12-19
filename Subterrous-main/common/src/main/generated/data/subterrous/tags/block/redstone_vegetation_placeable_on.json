@@ -1,0 +1,14 @@
+{
+  "values": [
+    "subterrous:redstone_crust",
+    "subterrous:deepslate_redstone_crust",
+    "minecraft:stone",
+    "minecraft:deepslate",
+    "minecraft:tuff",
+    "minecraft:granite",
+    "minecraft:andesite",
+    "minecraft:diorite",
+    "minecraft:redstone_ore",
+    "minecraft:deepslate_redstone_ore"
+  ]
+}

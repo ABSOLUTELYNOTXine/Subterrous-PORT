@@ -1,0 +1,37 @@
+{
+  "variants": {
+    "type=bottom": [
+      {
+        "model": "subterrous:block/shale_brick_slab_1"
+      },
+      {
+        "model": "subterrous:block/shale_brick_slab_2"
+      },
+      {
+        "model": "subterrous:block/shale_brick_slab_3"
+      }
+    ],
+    "type=double": [
+      {
+        "model": "subterrous:block/shale_bricks_1"
+      },
+      {
+        "model": "subterrous:block/shale_bricks_2"
+      },
+      {
+        "model": "subterrous:block/shale_bricks_3"
+      }
+    ],
+    "type=top": [
+      {
+        "model": "subterrous:block/shale_brick_slab_1_top"
+      },
+      {
+        "model": "subterrous:block/shale_brick_slab_2_top"
+      },
+      {
+        "model": "subterrous:block/shale_brick_slab_3_top"
+      }
+    ]
+  }
+}

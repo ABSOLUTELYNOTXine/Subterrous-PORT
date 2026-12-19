@@ -1,0 +1,10 @@
+{
+    "parent": "item/generated",
+    "textures": {
+        "layer0": "subterrous:item/stopwatch"
+    },
+    "overrides": [
+        { "predicate": { "state": 0.5 }, "model": "subterrous:item/stopwatch_ticking" },
+        { "predicate": { "state": 1.0 }, "model": "subterrous:item/stopwatch_finished" }
+    ]
+}

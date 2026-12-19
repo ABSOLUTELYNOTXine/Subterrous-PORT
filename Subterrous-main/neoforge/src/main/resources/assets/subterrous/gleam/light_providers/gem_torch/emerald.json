@@ -1,0 +1,12 @@
+{
+  "emitters": [
+    "subterrous:emerald_torch",
+    "subterrous:emerald_wall_torch"
+  ],
+  "light_properties": {
+    "encoding": "hex",
+    "hex": "#09de44",
+    "radius": 8,
+    "intensity": 0.9
+  }
+}

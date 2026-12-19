@@ -1,0 +1,12 @@
+{
+  "emitters": [
+    "caverns_and_chasms:spinel_torch",
+    "caverns_and_chasms:spinel_wall_torch"
+  ],
+  "light_properties": {
+    "encoding": "hex",
+    "hex": "#a54a9c",
+    "radius": 8,
+    "intensity": 0.9
+  }
+}

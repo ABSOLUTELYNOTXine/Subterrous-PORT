@@ -1,0 +1,334 @@
+{
+  "multipart": [
+    {
+      "apply": {
+        "model": "subterrous:block/redstone_node"
+      },
+      "when": {
+        "facing": "up"
+      }
+    },
+    {
+      "apply": {
+        "model": "subterrous:block/redstone_node",
+        "x": 180
+      },
+      "when": {
+        "facing": "down"
+      }
+    },
+    {
+      "apply": {
+        "model": "subterrous:block/redstone_node",
+        "x": -90,
+        "y": -90
+      },
+      "when": {
+        "facing": "east"
+      }
+    },
+    {
+      "apply": {
+        "model": "subterrous:block/redstone_node",
+        "x": -90,
+        "y": 90
+      },
+      "when": {
+        "facing": "west"
+      }
+    },
+    {
+      "apply": {
+        "model": "subterrous:block/redstone_node",
+        "x": -90,
+        "y": 180
+      },
+      "when": {
+        "facing": "north"
+      }
+    },
+    {
+      "apply": {
+        "model": "subterrous:block/redstone_node",
+        "x": -90
+      },
+      "when": {
+        "facing": "south"
+      }
+    },
+
+
+
+    {
+      "apply": {
+        "model": "subterrous:block/redstone_node_antennae_off"
+      },
+      "when": {
+        "facing": "up",
+        "power": "0"
+      }
+    },
+    {
+      "apply": {
+        "model": "subterrous:block/redstone_node_antennae_off",
+        "x": 180
+      },
+      "when": {
+        "facing": "down",
+        "power": "0"
+      }
+    },
+    {
+      "apply": {
+        "model": "subterrous:block/redstone_node_antennae_off",
+        "x": -90,
+        "y": -90
+      },
+      "when": {
+        "facing": "east",
+        "power": "0"
+      }
+    },
+    {
+      "apply": {
+        "model": "subterrous:block/redstone_node_antennae_off",
+        "x": -90,
+        "y": 90
+      },
+      "when": {
+        "facing": "west",
+        "power": "0"
+      }
+    },
+    {
+      "apply": {
+        "model": "subterrous:block/redstone_node_antennae_off",
+        "x": -90,
+        "y": 180
+      },
+      "when": {
+        "facing": "north",
+        "power": "0"
+      }
+    },
+    {
+      "apply": {
+        "model": "subterrous:block/redstone_node_antennae_off",
+        "x": -90
+      },
+      "when": {
+        "facing": "south",
+        "power": "0"
+      }
+    },
+
+
+
+    {
+      "apply": {
+        "model": "subterrous:block/redstone_node_antennae_sending"
+      },
+      "when": {
+        "facing": "up",
+        "power": "1|2|3|4|5|6|7|8|9|10|11|12|13|14|15",
+        "node_state": "sending"
+      }
+    },
+    {
+      "apply": {
+        "model": "subterrous:block/redstone_node_antennae_sending",
+        "x": 180
+      },
+      "when": {
+        "facing": "down",
+        "power": "1|2|3|4|5|6|7|8|9|10|11|12|13|14|15",
+        "node_state": "sending"
+      }
+    },
+    {
+      "apply": {
+        "model": "subterrous:block/redstone_node_antennae_sending",
+        "x": -90,
+        "y": -90
+      },
+      "when": {
+        "facing": "east",
+        "power": "1|2|3|4|5|6|7|8|9|10|11|12|13|14|15",
+        "node_state": "sending"
+      }
+    },
+    {
+      "apply": {
+        "model": "subterrous:block/redstone_node_antennae_sending",
+        "x": -90,
+        "y": 90
+      },
+      "when": {
+        "facing": "west",
+        "power": "1|2|3|4|5|6|7|8|9|10|11|12|13|14|15",
+        "node_state": "sending"
+      }
+    },
+    {
+      "apply": {
+        "model": "subterrous:block/redstone_node_antennae_sending",
+        "x": -90,
+        "y": 180
+      },
+      "when": {
+        "facing": "north",
+        "power": "1|2|3|4|5|6|7|8|9|10|11|12|13|14|15",
+        "node_state": "sending"
+      }
+    },
+    {
+      "apply": {
+        "model": "subterrous:block/redstone_node_antennae_sending",
+        "x": -90
+      },
+      "when": {
+        "facing": "south",
+        "power": "1|2|3|4|5|6|7|8|9|10|11|12|13|14|15",
+        "node_state": "sending"
+      }
+    },
+
+    {
+      "apply": {
+        "model": "subterrous:block/redstone_node_antennae_receiving"
+      },
+      "when": {
+        "facing": "up",
+        "power": "1|2|3|4|5|6|7|8|9|10|11|12|13|14|15",
+        "node_state": "receiving"
+      }
+    },
+    {
+      "apply": {
+        "model": "subterrous:block/redstone_node_antennae_receiving",
+        "x": 180
+      },
+      "when": {
+        "facing": "down",
+        "power": "1|2|3|4|5|6|7|8|9|10|11|12|13|14|15",
+        "node_state": "receiving"
+      }
+    },
+    {
+      "apply": {
+        "model": "subterrous:block/redstone_node_antennae_receiving",
+        "x": -90,
+        "y": -90
+      },
+      "when": {
+        "facing": "east",
+        "power": "1|2|3|4|5|6|7|8|9|10|11|12|13|14|15",
+        "node_state": "receiving"
+      }
+    },
+    {
+      "apply": {
+        "model": "subterrous:block/redstone_node_antennae_receiving",
+        "x": -90,
+        "y": 90
+      },
+      "when": {
+        "facing": "west",
+        "power": "1|2|3|4|5|6|7|8|9|10|11|12|13|14|15",
+        "node_state": "receiving"
+      }
+    },
+    {
+      "apply": {
+        "model": "subterrous:block/redstone_node_antennae_receiving",
+        "x": -90,
+        "y": 180
+      },
+      "when": {
+        "facing": "north",
+        "power": "1|2|3|4|5|6|7|8|9|10|11|12|13|14|15",
+        "node_state": "receiving"
+      }
+    },
+    {
+      "apply": {
+        "model": "subterrous:block/redstone_node_antennae_receiving",
+        "x": -90
+      },
+      "when": {
+        "facing": "south",
+        "power": "1|2|3|4|5|6|7|8|9|10|11|12|13|14|15",
+        "node_state": "receiving"
+      }
+    },
+
+    {
+      "apply": {
+        "model": "subterrous:block/redstone_node_antennae_locked"
+      },
+      "when": {
+        "facing": "up",
+        "power": "1|2|3|4|5|6|7|8|9|10|11|12|13|14|15",
+        "node_state": "locked"
+      }
+    },
+    {
+      "apply": {
+        "model": "subterrous:block/redstone_node_antennae_locked",
+        "x": 180
+      },
+      "when": {
+        "facing": "down",
+        "power": "1|2|3|4|5|6|7|8|9|10|11|12|13|14|15",
+        "node_state": "locked"
+      }
+    },
+    {
+      "apply": {
+        "model": "subterrous:block/redstone_node_antennae_locked",
+        "x": -90,
+        "y": -90
+      },
+      "when": {
+        "facing": "east",
+        "power": "1|2|3|4|5|6|7|8|9|10|11|12|13|14|15",
+        "node_state": "locked"
+      }
+    },
+    {
+      "apply": {
+        "model": "subterrous:block/redstone_node_antennae_locked",
+        "x": -90,
+        "y": 90
+      },
+      "when": {
+        "facing": "west",
+        "power": "1|2|3|4|5|6|7|8|9|10|11|12|13|14|15",
+        "node_state": "locked"
+      }
+    },
+    {
+      "apply": {
+        "model": "subterrous:block/redstone_node_antennae_locked",
+        "x": -90,
+        "y": 180
+      },
+      "when": {
+        "facing": "north",
+        "power": "1|2|3|4|5|6|7|8|9|10|11|12|13|14|15",
+        "node_state": "locked"
+      }
+    },
+    {
+      "apply": {
+        "model": "subterrous:block/redstone_node_antennae_locked",
+        "x": -90
+      },
+      "when": {
+        "facing": "south",
+        "power": "1|2|3|4|5|6|7|8|9|10|11|12|13|14|15",
+        "node_state": "locked"
+      }
+    }
+  ]
+}

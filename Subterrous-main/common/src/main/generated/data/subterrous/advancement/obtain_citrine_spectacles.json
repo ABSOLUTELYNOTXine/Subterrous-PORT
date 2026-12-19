@@ -1,0 +1,33 @@
+{
+  "parent": "subterrous:obtain_geode_crystals",
+  "criteria": {
+    "obtain_citrine_spectacles": {
+      "conditions": {
+        "items": [
+          {
+            "items": "subterrous:citrine_spectacles"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.subterrous.obtain_citrine_spectacles.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "subterrous:citrine_spectacles"
+    },
+    "title": {
+      "translate": "advancement.subterrous.obtain_citrine_spectacles"
+    }
+  },
+  "requirements": [
+    [
+      "obtain_citrine_spectacles"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

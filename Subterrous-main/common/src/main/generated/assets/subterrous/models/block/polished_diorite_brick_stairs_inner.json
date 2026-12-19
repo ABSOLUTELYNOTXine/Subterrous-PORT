@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/inner_stairs",
+  "textures": {
+    "bottom": "subterrous:block/polished_diorite_bricks",
+    "side": "subterrous:block/polished_diorite_bricks",
+    "top": "subterrous:block/polished_diorite_bricks"
+  }
+}

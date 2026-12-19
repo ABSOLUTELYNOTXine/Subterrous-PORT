@@ -1,0 +1,12 @@
+{
+  "emitters": [
+    "subterrous:citrine_cluster",
+    "subterrous:citrine_rose[charges=8]"
+  ],
+  "light_properties": {
+    "encoding": "hex",
+    "hex": "#ff7a13",
+    "radius": 5.0,
+    "intensity": 0.8
+  }
+}

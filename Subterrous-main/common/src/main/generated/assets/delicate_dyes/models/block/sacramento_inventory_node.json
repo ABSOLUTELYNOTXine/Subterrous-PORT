@@ -1,0 +1,6 @@
+{
+  "parent": "subterrous:block/template_inventory_node",
+  "textures": {
+    "texture": "delicate_dyes:block/sacramento_inventory_node"
+  }
+}

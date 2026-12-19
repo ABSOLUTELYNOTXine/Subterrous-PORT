@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "marlstone_slab",
+  "key": {
+    "#": {
+      "item": "delicate_dyes:coral_marlstone"
+    }
+  },
+  "pattern": [
+    "###"
+  ],
+  "result": {
+    "count": 6,
+    "id": "delicate_dyes:coral_marlstone_slab"
+  }
+}

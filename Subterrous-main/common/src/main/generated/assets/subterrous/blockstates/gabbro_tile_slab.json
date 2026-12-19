@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "subterrous:block/gabbro_tile_slab"
+    },
+    "type=double": {
+      "model": "subterrous:block/gabbro_tiles"
+    },
+    "type=top": {
+      "model": "subterrous:block/gabbro_tile_slab_top"
+    }
+  }
+}

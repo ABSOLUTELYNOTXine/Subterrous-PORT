@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/template_glass_pane_post",
+  "textures": {
+    "edge": "subterrous:block/lucent_glass_pane_top",
+    "pane": "subterrous:block/lucent_glass"
+  }
+}

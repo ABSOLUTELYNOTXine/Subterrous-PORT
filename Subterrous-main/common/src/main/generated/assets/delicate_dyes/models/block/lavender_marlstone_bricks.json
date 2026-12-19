@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "delicate_dyes:block/lavender_marlstone_bricks"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "subterrous:block/virid_planks",
+    "side": "nomansland:block/virid_bookshelf"
+  }
+}

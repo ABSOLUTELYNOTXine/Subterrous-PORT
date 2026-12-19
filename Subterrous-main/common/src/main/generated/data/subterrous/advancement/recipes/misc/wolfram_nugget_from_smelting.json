@@ -1,0 +1,120 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "subterrous:wolfram_nugget_from_smelting"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_wolfram_axe": {
+      "conditions": {
+        "items": [
+          {
+            "items": "subterrous:wolfram_axe"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_wolfram_boots": {
+      "conditions": {
+        "items": [
+          {
+            "items": "subterrous:wolfram_boots"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_wolfram_chestplate": {
+      "conditions": {
+        "items": [
+          {
+            "items": "subterrous:wolfram_chestplate"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_wolfram_helmet": {
+      "conditions": {
+        "items": [
+          {
+            "items": "subterrous:wolfram_helmet"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_wolfram_hoe": {
+      "conditions": {
+        "items": [
+          {
+            "items": "subterrous:wolfram_hoe"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_wolfram_leggings": {
+      "conditions": {
+        "items": [
+          {
+            "items": "subterrous:wolfram_leggings"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_wolfram_pickaxe": {
+      "conditions": {
+        "items": [
+          {
+            "items": "subterrous:wolfram_pickaxe"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_wolfram_shovel": {
+      "conditions": {
+        "items": [
+          {
+            "items": "subterrous:wolfram_shovel"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_wolfram_sword": {
+      "conditions": {
+        "items": [
+          {
+            "items": "subterrous:wolfram_sword"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_wolfram_pickaxe",
+      "has_wolfram_shovel",
+      "has_wolfram_axe",
+      "has_wolfram_hoe",
+      "has_wolfram_sword",
+      "has_wolfram_helmet",
+      "has_wolfram_chestplate",
+      "has_wolfram_leggings",
+      "has_wolfram_boots"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "subterrous:wolfram_nugget_from_smelting"
+    ]
+  }
+}

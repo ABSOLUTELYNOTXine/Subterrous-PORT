@@ -1,0 +1,18 @@
+{
+  "type": "bountifulfares:milling",
+  "ingredient": {
+    "item": "subterrous:redstone_crystal_block"
+  },
+  "primary": {
+    "count": 2,
+    "id": "minecraft:redstone"
+  },
+  "primary_category": "minerals",
+  "primary_group": "redstone",
+  "secondary": {
+    "count": 2,
+    "id": "minecraft:redstone"
+  },
+  "secondary_category": "minerals",
+  "secondary_group": "redstone"
+}

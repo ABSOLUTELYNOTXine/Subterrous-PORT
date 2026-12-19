@@ -1,0 +1,8 @@
+{
+  "condition": {
+    "type": "nomansland:item_conditional",
+    "items": ["subterrous:stochastor","subterrous:redstone_node","subterrous:calibrated_daylight_detector","subterrous:redstone_bore"]
+  },
+  "weight": 1,
+  "text": "An ingenious creation… Perhaps, one day, you might teach me how to understand it."
+}

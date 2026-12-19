@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "delicate_dyes:umber_marlstone"
+  },
+  "result": {
+    "count": 1,
+    "id": "delicate_dyes:umber_marlstone_brick_stairs"
+  }
+}

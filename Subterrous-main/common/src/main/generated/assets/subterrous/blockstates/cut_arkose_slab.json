@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "subterrous:block/cut_arkose_slab"
+    },
+    "type=double": {
+      "model": "subterrous:block/cut_arkose_slab_double"
+    },
+    "type=top": {
+      "model": "subterrous:block/cut_arkose_slab_top"
+    }
+  }
+}

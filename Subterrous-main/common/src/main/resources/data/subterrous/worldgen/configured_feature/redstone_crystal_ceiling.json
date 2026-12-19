@@ -1,0 +1,9 @@
+{
+  "type": "subterrous:redstone_crystal",
+  "config": {
+    "first_crystal_height": 6,
+    "second_crystal_height": 2,
+    "second_crystal_chance": 0.8,
+    "surface": "ceiling"
+  }
+}

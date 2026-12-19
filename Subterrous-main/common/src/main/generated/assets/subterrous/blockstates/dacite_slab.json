@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "subterrous:block/dacite_slab"
+    },
+    "type=double": {
+      "model": "subterrous:block/dacite"
+    },
+    "type=top": {
+      "model": "subterrous:block/dacite_slab_top"
+    }
+  }
+}

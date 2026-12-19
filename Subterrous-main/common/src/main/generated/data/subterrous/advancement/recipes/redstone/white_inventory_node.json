@@ -1,0 +1,43 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_antenna": {
+      "conditions": {
+        "items": [
+          {
+            "items": "subterrous:antenna"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_ledger": {
+      "conditions": {
+        "items": [
+          {
+            "items": "#subterrous:ledgers"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "subterrous:white_inventory_node"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_antenna",
+      "has_ledger"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "subterrous:white_inventory_node"
+    ]
+  }
+}

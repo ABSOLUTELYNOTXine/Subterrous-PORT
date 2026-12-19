@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "#": {
+      "item": "subterrous:virid_slab"
+    },
+    "_": {
+      "item": "subterrous:virid_trapdoor"
+    }
+  },
+  "pattern": [
+    "###",
+    "_ _",
+    "###"
+  ],
+  "result": {
+    "count": 1,
+    "id": "farmersdelight:virid_cabinet"
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "variants": {
+    "facing=down,lit=false": {
+      "model": "delicate_dyes:block/blurple_glass_bulb_off",
+      "x": 180
+    },
+    "facing=down,lit=true": {
+      "model": "delicate_dyes:block/blurple_glass_bulb_on",
+      "x": 180
+    },
+    "facing=east,lit=false": {
+      "model": "delicate_dyes:block/blurple_glass_bulb_off",
+      "x": 270,
+      "y": 270
+    },
+    "facing=east,lit=true": {
+      "model": "delicate_dyes:block/blurple_glass_bulb_on",
+      "x": 270,
+      "y": 270
+    },
+    "facing=north,lit=false": {
+      "model": "delicate_dyes:block/blurple_glass_bulb_off",
+      "x": 270,
+      "y": 180
+    },
+    "facing=north,lit=true": {
+      "model": "delicate_dyes:block/blurple_glass_bulb_on",
+      "x": 270,
+      "y": 180
+    },
+    "facing=south,lit=false": {
+      "model": "delicate_dyes:block/blurple_glass_bulb_off",
+      "x": 270,
+      "y": 0
+    },
+    "facing=south,lit=true": {
+      "model": "delicate_dyes:block/blurple_glass_bulb_on",
+      "x": 270,
+      "y": 0
+    },
+    "facing=up,lit=false": {
+      "model": "delicate_dyes:block/blurple_glass_bulb_off"
+    },
+    "facing=up,lit=true": {
+      "model": "delicate_dyes:block/blurple_glass_bulb_on"
+    },
+    "facing=west,lit=false": {
+      "model": "delicate_dyes:block/blurple_glass_bulb_off",
+      "x": 270,
+      "y": 90
+    },
+    "facing=west,lit=true": {
+      "model": "delicate_dyes:block/blurple_glass_bulb_on",
+      "x": 270,
+      "y": 90
+    }
+  }
+}

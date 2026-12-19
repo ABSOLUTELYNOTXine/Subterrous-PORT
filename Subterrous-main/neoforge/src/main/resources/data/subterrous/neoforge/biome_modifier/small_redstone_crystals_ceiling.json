@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "subterrous:redstone_caves",
+  "features": "subterrous:small_redstone_crystals_ceiling",
+  "step": "underground_decoration"
+}

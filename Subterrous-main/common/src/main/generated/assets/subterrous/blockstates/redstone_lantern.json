@@ -1,0 +1,100 @@
+{
+  "variants": {
+    "hanging=false,power=0": {
+      "model": "subterrous:block/redstone_lantern_0"
+    },
+    "hanging=false,power=1": {
+      "model": "subterrous:block/redstone_lantern_1"
+    },
+    "hanging=false,power=10": {
+      "model": "subterrous:block/redstone_lantern_10"
+    },
+    "hanging=false,power=11": {
+      "model": "subterrous:block/redstone_lantern_11"
+    },
+    "hanging=false,power=12": {
+      "model": "subterrous:block/redstone_lantern_12"
+    },
+    "hanging=false,power=13": {
+      "model": "subterrous:block/redstone_lantern_13"
+    },
+    "hanging=false,power=14": {
+      "model": "subterrous:block/redstone_lantern_14"
+    },
+    "hanging=false,power=15": {
+      "model": "subterrous:block/redstone_lantern_15"
+    },
+    "hanging=false,power=2": {
+      "model": "subterrous:block/redstone_lantern_2"
+    },
+    "hanging=false,power=3": {
+      "model": "subterrous:block/redstone_lantern_3"
+    },
+    "hanging=false,power=4": {
+      "model": "subterrous:block/redstone_lantern_4"
+    },
+    "hanging=false,power=5": {
+      "model": "subterrous:block/redstone_lantern_5"
+    },
+    "hanging=false,power=6": {
+      "model": "subterrous:block/redstone_lantern_6"
+    },
+    "hanging=false,power=7": {
+      "model": "subterrous:block/redstone_lantern_7"
+    },
+    "hanging=false,power=8": {
+      "model": "subterrous:block/redstone_lantern_8"
+    },
+    "hanging=false,power=9": {
+      "model": "subterrous:block/redstone_lantern_9"
+    },
+    "hanging=true,power=0": {
+      "model": "subterrous:block/redstone_lantern_hanging_0"
+    },
+    "hanging=true,power=1": {
+      "model": "subterrous:block/redstone_lantern_hanging_1"
+    },
+    "hanging=true,power=10": {
+      "model": "subterrous:block/redstone_lantern_hanging_10"
+    },
+    "hanging=true,power=11": {
+      "model": "subterrous:block/redstone_lantern_hanging_11"
+    },
+    "hanging=true,power=12": {
+      "model": "subterrous:block/redstone_lantern_hanging_12"
+    },
+    "hanging=true,power=13": {
+      "model": "subterrous:block/redstone_lantern_hanging_13"
+    },
+    "hanging=true,power=14": {
+      "model": "subterrous:block/redstone_lantern_hanging_14"
+    },
+    "hanging=true,power=15": {
+      "model": "subterrous:block/redstone_lantern_hanging_15"
+    },
+    "hanging=true,power=2": {
+      "model": "subterrous:block/redstone_lantern_hanging_2"
+    },
+    "hanging=true,power=3": {
+      "model": "subterrous:block/redstone_lantern_hanging_3"
+    },
+    "hanging=true,power=4": {
+      "model": "subterrous:block/redstone_lantern_hanging_4"
+    },
+    "hanging=true,power=5": {
+      "model": "subterrous:block/redstone_lantern_hanging_5"
+    },
+    "hanging=true,power=6": {
+      "model": "subterrous:block/redstone_lantern_hanging_6"
+    },
+    "hanging=true,power=7": {
+      "model": "subterrous:block/redstone_lantern_hanging_7"
+    },
+    "hanging=true,power=8": {
+      "model": "subterrous:block/redstone_lantern_hanging_8"
+    },
+    "hanging=true,power=9": {
+      "model": "subterrous:block/redstone_lantern_hanging_9"
+    }
+  }
+}

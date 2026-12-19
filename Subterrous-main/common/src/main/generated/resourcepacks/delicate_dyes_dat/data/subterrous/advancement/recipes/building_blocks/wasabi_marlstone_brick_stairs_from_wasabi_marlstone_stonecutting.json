@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "subterrous:wasabi_marlstone_brick_stairs_from_wasabi_marlstone_stonecutting"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_wasabi_marlstone": {
+      "conditions": {
+        "items": [
+          {
+            "items": "delicate_dyes:wasabi_marlstone"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_wasabi_marlstone"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "subterrous:wasabi_marlstone_brick_stairs_from_wasabi_marlstone_stonecutting"
+    ]
+  }
+}

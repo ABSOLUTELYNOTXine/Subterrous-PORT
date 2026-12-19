@@ -1,0 +1,9 @@
+{
+  "values": [
+    "subterrous:shale",
+    "subterrous:marl",
+    "minecraft:clay",
+    "#minecraft:dirt",
+    "#minecraft:base_stone_overworld"
+  ]
+}

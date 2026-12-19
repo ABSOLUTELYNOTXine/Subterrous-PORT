@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/orientable_with_bottom",
+  "textures": {
+    "front": "subterrous:block/miasmer_head_front",
+    "side": "subterrous:block/miasmer_head_side",
+    "top": "subterrous:block/miasmer_head_top",
+    "bottom": "subterrous:block/miasmer_head_bottom"
+  }
+}

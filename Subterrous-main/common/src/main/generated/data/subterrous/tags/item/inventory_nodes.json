@@ -1,0 +1,60 @@
+{
+  "values": [
+    "subterrous:black_inventory_node",
+    "subterrous:blue_inventory_node",
+    "subterrous:brown_inventory_node",
+    "subterrous:cyan_inventory_node",
+    "subterrous:gray_inventory_node",
+    "subterrous:green_inventory_node",
+    "subterrous:light_blue_inventory_node",
+    "subterrous:light_gray_inventory_node",
+    "subterrous:lime_inventory_node",
+    "subterrous:magenta_inventory_node",
+    "subterrous:orange_inventory_node",
+    "subterrous:pink_inventory_node",
+    "subterrous:purple_inventory_node",
+    "subterrous:red_inventory_node",
+    "subterrous:white_inventory_node",
+    "subterrous:yellow_inventory_node",
+    {
+      "id": "delicate_dyes:blurple_inventory_node",
+      "required": false
+    },
+    {
+      "id": "delicate_dyes:canary_inventory_node",
+      "required": false
+    },
+    {
+      "id": "delicate_dyes:coral_inventory_node",
+      "required": false
+    },
+    {
+      "id": "delicate_dyes:lavender_inventory_node",
+      "required": false
+    },
+    {
+      "id": "delicate_dyes:rose_inventory_node",
+      "required": false
+    },
+    {
+      "id": "delicate_dyes:sacramento_inventory_node",
+      "required": false
+    },
+    {
+      "id": "delicate_dyes:sangria_inventory_node",
+      "required": false
+    },
+    {
+      "id": "delicate_dyes:sky_inventory_node",
+      "required": false
+    },
+    {
+      "id": "delicate_dyes:umber_inventory_node",
+      "required": false
+    },
+    {
+      "id": "delicate_dyes:wasabi_inventory_node",
+      "required": false
+    }
+  ]
+}

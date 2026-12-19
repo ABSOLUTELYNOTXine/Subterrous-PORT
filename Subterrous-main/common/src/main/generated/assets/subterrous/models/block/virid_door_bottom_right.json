@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/door_bottom_right",
+  "textures": {
+    "bottom": "subterrous:block/virid_door_bottom",
+    "top": "subterrous:block/virid_door_top"
+  }
+}

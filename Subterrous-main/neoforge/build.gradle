@@ -1,0 +1,67 @@
+plugins {
+    id 'multiloader-loader'
+    id 'net.neoforged.moddev'
+}
+
+repositories {
+    maven { url = "https://cursemaven.com" }
+}
+
+
+base {
+    archivesName = "${mod_id}-neoforge-${minecraft_version}-BETA"
+}
+
+dependencies {
+//    implementation files(rootProject.file("_dependencies/nexuslib-neoforge-1.21.1-${nexuslib_version}.jar"))
+//    implementation files(rootProject.file("_dependencies/biolith-neoforge-3.0.14.jar"))
+    implementation("curse.maven:nexuslib-1279113:10400058")
+    //JEI
+    compileOnlyApi ("curse.maven:jei-238222:7420587")
+
+    //Sodium compatibility
+    compileOnly("curse.maven:sodium-394468:6382651")
+}
+
+neoForge {
+    version = neoforge_version
+    // Automatically enable neoforge AccessTransformers if the file exists
+    def at = project(':common').file('src/main/resources/META-INF/accesstransformer.cfg')
+    if (at.exists()) {
+        accessTransformers.from(at.absolutePath)
+    }
+    parchment {
+        minecraftVersion = parchment_minecraft
+        mappingsVersion = parchment_version
+    }
+    runs {
+        configureEach {
+            systemProperty('neoforge.enabledGameTestNamespaces', mod_id)
+            ideName = "NeoForge ${it.name.capitalize()} (${project.path})" // Unify the run config names with fabric
+        }
+        client {
+            client()
+        }
+        data {
+            data()
+        }
+        server {
+            server()
+        }
+    }
+    mods {
+        "${mod_id}" {
+            sourceSet sourceSets.main
+        }
+    }
+}
+
+sourceSets.main.resources { srcDir 'src/generated/resources' }
+
+sourceSets.main.resources {
+    srcDir project(":common").file('src/main/generated/').getAbsolutePath()
+}
+
+jar {
+    destinationDirectory = rootProject.project(':common').layout.buildDirectory.dir('libs').get().asFile
+}

@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:smelting",
+  "category": "blocks",
+  "cookingtime": 200,
+  "experience": 0.1,
+  "ingredient": {
+    "item": "subterrous:brown_marlstone"
+  },
+  "result": {
+    "id": "subterrous:brown_glazed_marlstone"
+  }
+}

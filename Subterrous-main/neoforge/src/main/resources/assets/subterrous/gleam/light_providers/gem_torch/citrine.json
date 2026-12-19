@@ -1,0 +1,12 @@
+{
+  "emitters": [
+    "subterrous:citrine_torch",
+    "subterrous:citrine_wall_torch"
+  ],
+  "light_properties": {
+    "encoding": "hex",
+    "hex": "#ec6700",
+    "radius": 7,
+    "intensity": 1.6
+  }
+}

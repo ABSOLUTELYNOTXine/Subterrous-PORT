@@ -1,0 +1,12 @@
+{
+  "emitters": [
+    "subterrous:lapis_torch",
+    "subterrous:lapis_wall_torch"
+  ],
+  "light_properties": {
+    "encoding": "hex",
+    "hex": "#0f49ca",
+    "radius": 8,
+    "intensity": 1.2
+  }
+}

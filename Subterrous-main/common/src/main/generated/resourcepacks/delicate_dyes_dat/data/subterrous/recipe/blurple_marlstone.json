@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "colored_marlstone",
+  "key": {
+    "#": {
+      "item": "subterrous:marlstone"
+    },
+    "X": {
+      "item": "delicate_dyes:blurple_dye"
+    }
+  },
+  "pattern": [
+    "###",
+    "#X#",
+    "###"
+  ],
+  "result": {
+    "count": 8,
+    "id": "delicate_dyes:blurple_marlstone"
+  }
+}

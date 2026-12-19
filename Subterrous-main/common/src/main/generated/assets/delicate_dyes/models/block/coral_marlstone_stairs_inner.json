@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/inner_stairs",
+  "textures": {
+    "bottom": "delicate_dyes:block/coral_marlstone",
+    "side": "delicate_dyes:block/coral_marlstone",
+    "top": "delicate_dyes:block/coral_marlstone"
+  }
+}

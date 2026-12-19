@@ -1,0 +1,51 @@
+{
+  "variants": {
+    "face=ceiling,facing=east": {
+      "model": "subterrous:block/sparkgel_block",
+      "x": 180
+    },
+    "face=ceiling,facing=north": {
+      "model": "subterrous:block/sparkgel_block",
+      "x": 180
+    },
+    "face=ceiling,facing=south": {
+      "model": "subterrous:block/sparkgel_block",
+      "x": 180
+    },
+    "face=ceiling,facing=west": {
+      "model": "subterrous:block/sparkgel_block",
+      "x": 180
+    },
+    "face=floor,facing=east": {
+      "model": "subterrous:block/sparkgel_block"
+    },
+    "face=floor,facing=north": {
+      "model": "subterrous:block/sparkgel_block"
+    },
+    "face=floor,facing=south": {
+      "model": "subterrous:block/sparkgel_block"
+    },
+    "face=floor,facing=west": {
+      "model": "subterrous:block/sparkgel_block"
+    },
+    "face=wall,facing=east": {
+      "model": "subterrous:block/sparkgel_block",
+      "x": 90,
+      "y": 90
+    },
+    "face=wall,facing=north": {
+      "model": "subterrous:block/sparkgel_block",
+      "x": 90
+    },
+    "face=wall,facing=south": {
+      "model": "subterrous:block/sparkgel_block",
+      "x": 90,
+      "y": 180
+    },
+    "face=wall,facing=west": {
+      "model": "subterrous:block/sparkgel_block",
+      "x": 90,
+      "y": 270
+    }
+  }
+}

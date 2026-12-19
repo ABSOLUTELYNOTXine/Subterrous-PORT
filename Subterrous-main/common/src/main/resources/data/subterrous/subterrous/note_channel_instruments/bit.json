@@ -1,0 +1,13 @@
+{
+  "name": "bit",
+  "note_block_instrument": "bit",
+  "start_sound": {
+    "sound_id": "subterrous:note_channel_bit_start"
+  },
+  "sustain_sound": {
+    "sound_id": "subterrous:note_channel_bit"
+  },
+  "fade_in": false,
+  "fade_during_sustain": false,
+  "release_fade_amount": 0.1
+}

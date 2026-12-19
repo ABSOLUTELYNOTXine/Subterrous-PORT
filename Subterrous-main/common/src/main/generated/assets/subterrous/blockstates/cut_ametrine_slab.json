@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "subterrous:block/cut_ametrine_slab"
+    },
+    "type=double": {
+      "model": "subterrous:block/cut_ametrine"
+    },
+    "type=top": {
+      "model": "subterrous:block/cut_ametrine_slab_top"
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "parent": "subterrous:root",
+  "criteria": {
+    "obtain_raw_wolfram": {
+      "conditions": {
+        "items": [
+          {
+            "items": "subterrous:raw_wolfram"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.subterrous.obtain_raw_wolfram.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "subterrous:raw_wolfram"
+    },
+    "title": {
+      "translate": "advancement.subterrous.obtain_raw_wolfram"
+    }
+  },
+  "requirements": [
+    [
+      "obtain_raw_wolfram"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

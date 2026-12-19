@@ -1,0 +1,8 @@
+{
+  "condition": {
+    "type": "nomansland:item_conditional",
+    "items": ["subterrous:wolfram_ingot","subterrous:wolfram_nugget","subterrous:raw_wolfram"]
+  },
+  "weight": 1,
+  "text": "A metal locked away in the depths, and freed by your hand.\nIts solidity is not for the weak to wield/ - I am sure you will have no issue, however."
+}

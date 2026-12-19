@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cross",
+  "textures": {
+    "cross": "subterrous:block/tall_moss_setae_bottom"
+  }
+}

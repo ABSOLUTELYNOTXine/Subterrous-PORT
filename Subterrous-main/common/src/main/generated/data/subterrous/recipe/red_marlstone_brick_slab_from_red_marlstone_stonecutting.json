@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "subterrous:red_marlstone"
+  },
+  "result": {
+    "count": 2,
+    "id": "subterrous:red_marlstone_brick_slab"
+  }
+}

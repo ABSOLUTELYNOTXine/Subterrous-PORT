@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "G": {
+      "item": "minecraft:redstone"
+    },
+    "R": {
+      "item": "subterrous:redrift_bottle"
+    },
+    "S": {
+      "tag": "minecraft:smelts_to_glass"
+    }
+  },
+  "pattern": [
+    "GSG",
+    "SRS",
+    "GSG"
+  ],
+  "result": {
+    "count": 1,
+    "id": "subterrous:dnt"
+  }
+}

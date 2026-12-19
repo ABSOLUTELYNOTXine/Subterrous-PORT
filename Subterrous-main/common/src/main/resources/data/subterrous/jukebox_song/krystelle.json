@@ -1,0 +1,8 @@
+{
+  "comparator_output": 4,
+  "description": {
+    "translate": "item.subterrous.music_disc_krystelle.desc"
+  },
+  "length_in_seconds": 197.0,
+  "sound_event": "subterrous:disc_krystelle"
+}

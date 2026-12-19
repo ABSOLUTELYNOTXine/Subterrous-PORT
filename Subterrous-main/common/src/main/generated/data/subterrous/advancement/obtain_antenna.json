@@ -1,0 +1,33 @@
+{
+  "parent": "subterrous:breed_erythmites",
+  "criteria": {
+    "obtain_antenna": {
+      "conditions": {
+        "items": [
+          {
+            "items": "subterrous:antenna"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.subterrous.obtain_antenna.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "subterrous:antenna"
+    },
+    "title": {
+      "translate": "advancement.subterrous.obtain_antenna"
+    }
+  },
+  "requirements": [
+    [
+      "obtain_antenna"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

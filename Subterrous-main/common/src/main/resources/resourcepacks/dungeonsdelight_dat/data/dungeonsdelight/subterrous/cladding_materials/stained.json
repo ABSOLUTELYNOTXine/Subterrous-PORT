@@ -1,0 +1,14 @@
+{
+  "namespace": "dungeonsdelight",
+  "asset_name": "stained",
+  "description": {
+    "color": "#345266",
+    "translate": "cladding_material.dungeonsdelight.stained"
+  },
+  "ingredient": "dungeonsdelight:stained_scrap",
+  "effects": {
+    "subterrous:particle_effect": {
+      "type": "dungeonsdelight:living_flame_effect"
+    }
+  }
+}

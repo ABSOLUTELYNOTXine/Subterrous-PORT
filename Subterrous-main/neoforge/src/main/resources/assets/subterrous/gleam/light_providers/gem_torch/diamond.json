@@ -1,0 +1,12 @@
+{
+  "emitters": [
+    "subterrous:diamond_torch",
+    "subterrous:diamond_wall_torch"
+  ],
+  "light_properties": {
+    "encoding": "hex",
+    "hex": "#2ce0d8",
+    "radius": 8,
+    "intensity": 1.2
+  }
+}

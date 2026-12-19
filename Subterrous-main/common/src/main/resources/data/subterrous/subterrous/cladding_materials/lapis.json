@@ -1,0 +1,14 @@
+{
+  "namespace": "subterrous",
+  "asset_name": "lapis",
+  "description": {
+    "color": "#416E97",
+    "translate": "cladding_material.minecraft.lapis"
+  },
+  "ingredient": "minecraft:lapis_lazuli",
+  "effects": {
+    "subterrous:particle_effect": {
+      "type": "subterrous:lapis_cladding_effect"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "delicate_dyes:block/lavender_marlstone_slab"
+    },
+    "type=double": {
+      "model": "delicate_dyes:block/lavender_marlstone"
+    },
+    "type=top": {
+      "model": "delicate_dyes:block/lavender_marlstone_slab_top"
+    }
+  }
+}

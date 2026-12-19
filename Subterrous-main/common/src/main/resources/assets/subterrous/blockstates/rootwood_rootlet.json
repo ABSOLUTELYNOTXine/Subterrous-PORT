@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "ceiling=false": {
+      "model":  "subterrous:block/rootwood_rootlet"
+    },
+    "ceiling=true": {
+      "model":  "subterrous:block/rootwood_rootlet_ceiling"
+    }
+  }
+}

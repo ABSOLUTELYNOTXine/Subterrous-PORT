@@ -1,0 +1,11 @@
+{
+  "emitters": [
+    "subterrous:cyan_glass_bulb[lit=true]"
+  ],
+  "light_properties": {
+    "encoding": "hex",
+    "hex": "#0BC1A6",
+    "radius": 10,
+    "intensity": 1
+  }
+}

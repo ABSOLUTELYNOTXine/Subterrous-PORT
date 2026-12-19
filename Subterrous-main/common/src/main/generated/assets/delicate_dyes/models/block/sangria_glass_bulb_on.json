@@ -1,0 +1,6 @@
+{
+  "parent": "subterrous:block/template_glass_bulb_on",
+  "textures": {
+    "texture": "delicate_dyes:block/glass_bulb/sangria_on"
+  }
+}

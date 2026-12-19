@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_marlstone": {
+      "conditions": {
+        "items": [
+          {
+            "items": "subterrous:marlstone"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "subterrous:lime_marlstone"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_marlstone"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "subterrous:lime_marlstone"
+    ]
+  }
+}

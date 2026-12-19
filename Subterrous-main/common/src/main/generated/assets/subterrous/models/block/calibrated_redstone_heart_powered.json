@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "bottom": "subterrous:block/calibrated_redstone_heart_back_powered",
+    "side": "subterrous:block/calibrated_redstone_heart_side",
+    "top": "subterrous:block/calibrated_redstone_heart"
+  }
+}

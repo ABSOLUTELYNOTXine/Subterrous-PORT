@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/inner_stairs",
+  "textures": {
+    "bottom": "subterrous:block/yellow_marlstone",
+    "side": "subterrous:block/yellow_marlstone",
+    "top": "subterrous:block/yellow_marlstone"
+  }
+}

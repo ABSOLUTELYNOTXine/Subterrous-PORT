@@ -1,0 +1,18 @@
+{
+  "type": "bountifulfares:milling",
+  "ingredient": {
+    "item": "subterrous:citrine_block"
+  },
+  "primary": {
+    "count": 1,
+    "id": "subterrous:citrine_shard"
+  },
+  "primary_category": "minerals",
+  "primary_group": "citrine_shard",
+  "secondary": {
+    "count": 1,
+    "id": "subterrous:citrine_shard"
+  },
+  "secondary_category": "minerals",
+  "secondary_group": "citrine_shard"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "bass",
+  "note_block_instrument": "bass",
+  "start_sound": {
+    "sound_id": "subterrous:note_channel_bass_start"
+  },
+  "sustain_sound": {
+    "sound_id": "subterrous:note_channel_bass"
+  },
+  "fade_in": true,
+  "fade_during_sustain": true,
+  "release_fade_amount": 0.06
+}

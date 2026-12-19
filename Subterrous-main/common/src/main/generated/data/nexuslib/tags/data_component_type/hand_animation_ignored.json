@@ -1,0 +1,10 @@
+{
+  "values": [
+    "subterrous:transponder_tracker",
+    "subterrous:start_time",
+    "subterrous:finish_time",
+    "subterrous:query_selection",
+    "subterrous:pinging",
+    "minecraft:damage"
+  ]
+}

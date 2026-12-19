@@ -1,0 +1,13 @@
+{
+  "type": "subterrous:small_redstone_crystals",
+  "config": {
+    "height": 4,
+    "amount": 4,
+    "placement_radius": {
+      "type": "minecraft:uniform",
+      "max_inclusive": 6,
+      "min_inclusive": 3
+    },
+    "surface": "ceiling"
+  }
+}

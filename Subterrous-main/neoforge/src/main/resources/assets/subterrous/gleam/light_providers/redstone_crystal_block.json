@@ -1,0 +1,13 @@
+{
+  "emitters": [
+    "subterrous:redstone_crystal_block[pulse_power=1]",
+    "subterrous:redstone_crystal_block[pulse_power=2]",
+    "subterrous:redstone_crystal_block[pulse_power=3]"
+  ],
+  "light_properties": {
+    "encoding": "hex",
+    "hex": "#BB0000",
+    "radius": 5.5,
+    "intensity": 0.8
+  }
+}

@@ -1,0 +1,38 @@
+{
+	"format_version": "1.21.6",
+	"credit": "Made with Blockbench by Hecco",
+	"parent": "block/block",
+	"textures": {
+		"1": "subterrous:block/sparkgel_block_inner",
+		"2": "subterrous:block/sparkgel_block_side",
+		"particle": "subterrous:block/sparkgel_block",
+		"texture": "subterrous:block/sparkgel_block"
+	},
+	"elements": [
+		{
+			"from": [2, 1.5, 2],
+			"to": [14, 7.5, 14],
+			"rotation": {"angle": 0, "axis": "y", "origin": [0, -3.5, 0]},
+			"faces": {
+				"north": {"uv": [2, 5, 14, 11], "texture": "#1"},
+				"east": {"uv": [2, 5, 14, 11], "texture": "#1"},
+				"south": {"uv": [2, 5, 14, 11], "texture": "#1"},
+				"west": {"uv": [2, 5, 14, 11], "texture": "#1"},
+				"up": {"uv": [2, 2, 14, 14], "texture": "#1"},
+				"down": {"uv": [2, 2, 14, 14], "texture": "#1"}
+			}
+		},
+		{
+			"from": [0, 0, 0],
+			"to": [16, 9, 16],
+			"faces": {
+				"north": {"uv": [0, 7, 16, 16], "texture": "#2", "cullface": "north"},
+				"east": {"uv": [0, 7, 16, 16], "texture": "#2", "cullface": "east"},
+				"south": {"uv": [0, 7, 16, 16], "texture": "#2", "cullface": "south"},
+				"west": {"uv": [0, 7, 16, 16], "texture": "#2", "cullface": "west"},
+				"up": {"uv": [0, 0, 16, 16], "texture": "#texture", "cullface": "up"},
+				"down": {"uv": [0, 0, 16, 16], "texture": "#texture", "cullface": "down"}
+			}
+		}
+	]
+}

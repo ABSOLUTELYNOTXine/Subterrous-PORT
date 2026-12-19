@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "half=lower": {
+      "model": "subterrous:block/tall_moss_setae_bottom"
+    },
+    "half=upper": {
+      "model": "subterrous:block/tall_moss_setae_top"
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "parent": "subterrous:obtain_miasmer_head",
+  "criteria": {
+    "summon_miasmer": {
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "subterrous:miasmer"
+            }
+          }
+        ]
+      },
+      "trigger": "minecraft:summoned_entity"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.subterrous.summon_miasmer.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "subterrous:miasmer_head"
+    },
+    "title": {
+      "translate": "advancement.subterrous.summon_miasmer"
+    }
+  },
+  "requirements": [
+    [
+      "summon_miasmer"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

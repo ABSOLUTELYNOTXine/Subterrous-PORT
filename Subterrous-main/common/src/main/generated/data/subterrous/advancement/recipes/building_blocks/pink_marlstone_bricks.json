@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_pink_marlstone": {
+      "conditions": {
+        "items": [
+          {
+            "items": "subterrous:pink_marlstone"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "subterrous:pink_marlstone_bricks"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_pink_marlstone"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "subterrous:pink_marlstone_bricks"
+    ]
+  }
+}

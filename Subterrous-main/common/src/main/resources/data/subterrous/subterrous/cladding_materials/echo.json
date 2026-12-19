@@ -1,0 +1,12 @@
+{
+  "namespace": "subterrous",
+  "asset_name": "echo",
+  "description": {
+    "color": "#009295",
+    "translate": "cladding_material.minecraft.echo_shard"
+  },
+  "ingredient": "minecraft:echo_shard",
+  "effects": {
+    "subterrous:remove_interact_sound": true
+  }
+}

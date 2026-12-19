@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cross",
+  "textures": {
+    "cross": "subterrous:block/glimmering_rosebud_stage0"
+  }
+}

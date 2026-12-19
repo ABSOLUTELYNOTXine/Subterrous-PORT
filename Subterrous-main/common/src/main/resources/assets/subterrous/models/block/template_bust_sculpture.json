@@ -1,0 +1,36 @@
+{
+	"credit": "Made with Blockbench by Hecco",
+	"parent": "minecraft:block/block",
+	"ambientocclusion": false,
+	"textures": {
+		"particle": "#body",
+		"body": "#body",
+		"head": "#head"
+	},
+	"elements": [
+		{
+			"from": [2, 0, 6],
+			"to": [14, 4, 10],
+			"faces": {
+				"north": {"uv": [0, 12, 12, 16], "texture": "#body"},
+				"east": {"uv": [12, 12, 16, 16], "texture": "#body"},
+				"south": {"uv": [0, 12, 12, 16], "texture": "#body"},
+				"west": {"uv": [12, 12, 16, 16], "texture": "#body"},
+				"up": {"uv": [0, 8, 12, 12], "rotation": 180, "texture": "#body"},
+				"down": {"uv": [0, 4, 12, 8], "texture": "#body"}
+			}
+		},
+		{
+			"from": [4, 4, 4],
+			"to": [12, 12, 12],
+			"faces": {
+				"north": {"uv": [8, 8, 16, 16], "texture": "#head"},
+				"east": {"uv": [0, 0, 8, 8], "texture": "#head"},
+				"south": {"uv": [0, 0, 8, 8], "texture": "#head"},
+				"west": {"uv": [0, 0, 8, 8], "texture": "#head"},
+				"up": {"uv": [8, 0, 16, 8], "rotation": 180, "texture": "#head"},
+				"down": {"uv": [0, 8, 8, 16], "texture": "#head"}
+			}
+		}
+	]
+}

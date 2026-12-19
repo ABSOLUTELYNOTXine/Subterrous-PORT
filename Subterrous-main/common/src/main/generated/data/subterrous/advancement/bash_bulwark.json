@@ -1,0 +1,29 @@
+{
+  "parent": "subterrous:obtain_bulwark",
+  "criteria": {
+    "bash_bulwark": {
+      "conditions": {
+        "targets": 3
+      },
+      "trigger": "subterrous:bulwark_bash"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.subterrous.bash_bulwark.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "subterrous:bulwark"
+    },
+    "title": {
+      "translate": "advancement.subterrous.bash_bulwark"
+    }
+  },
+  "requirements": [
+    [
+      "bash_bulwark"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

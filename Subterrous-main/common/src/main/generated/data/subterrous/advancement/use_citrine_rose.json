@@ -1,0 +1,26 @@
+{
+  "parent": "subterrous:obtain_citrine_rose",
+  "criteria": {
+    "use_citrine_rose": {
+      "trigger": "subterrous:use_citrine_rose"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.subterrous.use_citrine_rose.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "subterrous:citrine_rose"
+    },
+    "title": {
+      "translate": "advancement.subterrous.use_citrine_rose"
+    }
+  },
+  "requirements": [
+    [
+      "use_citrine_rose"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

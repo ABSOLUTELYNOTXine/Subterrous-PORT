@@ -1,0 +1,11 @@
+{
+  "emitters": [
+    "subterrous:red_glass_bulb[lit=true]"
+  ],
+  "light_properties": {
+    "encoding": "hex",
+    "hex": "#FF1414",
+    "radius": 10,
+    "intensity": 1
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "subterrous:block/template_redstone_lantern",
+  "textures": {
+    "texture": "subterrous:block/redstone_lantern_13"
+  }
+}

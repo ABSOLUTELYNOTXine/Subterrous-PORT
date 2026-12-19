@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "subterrous:cut_amethyst"
+  },
+  "result": {
+    "count": 2,
+    "id": "subterrous:cut_amethyst_slab"
+  }
+}

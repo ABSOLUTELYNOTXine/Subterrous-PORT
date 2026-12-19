@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab_top",
+  "textures": {
+    "bottom": "subterrous:block/red_marlstone_bricks",
+    "side": "subterrous:block/red_marlstone_bricks",
+    "top": "subterrous:block/red_marlstone_bricks"
+  }
+}
