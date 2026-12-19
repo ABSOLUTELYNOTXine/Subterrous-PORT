@@ -80,7 +80,7 @@ public final class STBlocks {
             .pressurePlate(STBlockItemRegistries.BlockSetTypes.ROOTWOOD, true, false);
 
     public static final STBlockFamilyCreator VIRID = new STBlockFamilyCreator(SubterrousForge.MOD_ID, "virid",
-            () -> BlockBehaviour.Properties.copy(Blocks.OAK_PLANKS).mapColor(DyeColor.LIME).sound(SoundType.CHERRY_WOOD))
+            () -> BlockBehaviour.Properties.copy(Blocks.OAK_PLANKS).mapColor(DyeColor.LIME.getMapColor()).sound(SoundType.CHERRY_WOOD))
             .planks().stairs().slab().logs(true, false, true, false, true)
             .door(STBlockItemRegistries.BlockSetTypes.VIRID, true)
             .trapdoor(STBlockItemRegistries.BlockSetTypes.VIRID, true)
@@ -212,7 +212,7 @@ public final class STBlocks {
             DYED_MARLSTONE.put(color, new STBlockFamilyCreator(SubterrousForge.MOD_ID,
                     color.getName() + "_marlstone",
                     () -> BlockBehaviour.Properties.copy(Blocks.CALCITE)
-                            .sound(STSounds.MARLSTONE.get()).mapColor(color))
+                            .sound(STSounds.MARLSTONE.get()).mapColor(color.getMapColor()))
                     .block("", "", color.getName() + "_marlstone", Mineables.PICKAXE, true)
                     .stairs().slab().wall()
                     .block("", "bricks", color.getName() + "_marlstone", Mineables.PICKAXE, true)
