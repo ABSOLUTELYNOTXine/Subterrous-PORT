@@ -4,6 +4,7 @@ import net.hecco.subterrous.definition.block.entity.CalibratedDaylightDetectorBl
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.world.InteractionResult;
+import net.minecraft.world.InteractionHand;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.level.BlockGetter;
 import net.minecraft.world.level.Level;
@@ -60,7 +61,7 @@ public class CalibratedDaylightDetectorBlock extends BaseEntityBlock {
         return Block.box(0.0F, 0.0F, 0.0F, 16.0F, 6.0F, 16.0F);
     }
 
-    protected InteractionResult useWithoutItem(BlockState state, Level level, BlockPos pos, Player player, BlockHitResult hitResult) {
+    protected InteractionResult use(BlockState state, Level level, BlockPos pos, Player player, InteractionHand hand, BlockHitResult hitResult) {
         if (player.mayBuild()) {
             if (level.isClientSide) {
                 return InteractionResult.SUCCESS;
@@ -81,7 +82,7 @@ public class CalibratedDaylightDetectorBlock extends BaseEntityBlock {
                 }
             }
         } else {
-            return super.useWithoutItem(state, level, pos, player, hitResult);
+            return super.use(state, level, pos, player, hand, hitResult);
         }
     }
 
