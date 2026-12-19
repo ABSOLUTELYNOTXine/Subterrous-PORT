@@ -381,10 +381,12 @@ public class STBlockFamilyCreator {
             Supplier<Block> block,
             Mineables mineable,
             MinMiningToolTier minimumTier,
-            Function<STBlockFamilyCreator, List<? extends List<Supplier<Block>>>> groups
+            Function<STBlockFamilyCreator, List<List<Supplier<Block>>>> tags
     ) {
         BLOCKS.put(id, block);
+        BLOCK_TO_BLOCK_FAMILY.put(block, this);
         blockFamilyBlocks.put(id, block);
+
         switch (mineable) {
             case PICKAXE -> PICKAXE_MINEABLE.add(block);
             case AXE -> AXE_MINEABLE.add(block);
@@ -393,6 +395,7 @@ public class STBlockFamilyCreator {
             case NONE -> {
             }
         }
+
         switch (minimumTier) {
             case STONE -> NEEDS_STONE_TOOL.add(block);
             case IRON -> NEEDS_IRON_TOOL.add(block);
@@ -400,14 +403,15 @@ public class STBlockFamilyCreator {
             case NONE -> {
             }
         }
-        for (List<Supplier<Block>> group : groups.apply(this)) {
-            for (Supplier<Block> entry : group) {
-                if (entry == block) {
-                    continue;
-                }
-            }
+
+        for (List<Supplier<Block>> tag : tags.apply(this)) {
+            tag.add(block);
         }
-        if (currentBlock != null) VARIANT_TO_BASE_BLOCK.put(block, currentBlock);
+
+        if (currentBlock != null) {
+            VARIANT_TO_BASE_BLOCK.put(block, currentBlock);
+        }
+        BLOCK_TO_RECIPE_GROUP.put(block, currentRecipeGroup);
         return this;
     }
 
