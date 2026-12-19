@@ -2,7 +2,6 @@ package net.hecco.subterrous.definition.block;
 
 import com.google.common.collect.ImmutableMap;
 import com.google.common.collect.Maps;
-import com.mojang.serialization.MapCodec;
 import net.hecco.subterrous.Subterrous;
 import net.hecco.subterrous.definition.level.BoreExplosion;
 import net.hecco.subterrous.registry.content.STItems;
@@ -42,7 +41,6 @@ import java.util.Map;
 
 // You thought your favorite mods were programmed to run fast & efficiently? Think again :3 - Artyrian
 public class RedstoneBoreBlock extends DirectionalBlock {
-    public static final MapCodec<RedstoneBoreBlock> CODEC = simpleCodec(RedstoneBoreBlock::new);
     public static final int FIRST_LEVEL_USES = 16;
     public static final int SECOND_LEVEL_USES = 8;
     public static final int THIRD_LEVEL_USES = 4;
@@ -56,11 +54,6 @@ public class RedstoneBoreBlock extends DirectionalBlock {
     public RedstoneBoreBlock(Properties properties) {
         super(properties);
         this.registerDefaultState(this.getStateDefinition().any().setValue(FACING, Direction.NORTH).setValue(CHARGES, 0).setValue(POWERED, false));
-    }
-
-    @Override
-    protected MapCodec<RedstoneBoreBlock> codec() {
-        return CODEC;
     }
 
     @Override
