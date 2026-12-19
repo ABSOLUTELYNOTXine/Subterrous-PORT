@@ -1,7 +1,7 @@
 package net.hecco.subterrous.registry.content;
 
 import net.hecco.subterrous.SubterrousForge;
-import net.minecraft.resources.ResourceLocation;
+import net.hecco.subterrous.registry.STRegistries;
 import net.minecraft.sounds.SoundEvent;
 import net.minecraft.sounds.SoundEvents;
 import net.minecraft.world.level.block.SoundType;
