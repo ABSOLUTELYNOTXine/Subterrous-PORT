@@ -1,6 +1,5 @@
 package net.hecco.subterrous.definition.block;
 
-import com.mojang.serialization.MapCodec;
 import net.hecco.subterrous.definition.block.entity.MiasmerHeadBlockEntity;
 import net.hecco.subterrous.definition.entity.miasmer.Miasmer;
 import net.hecco.subterrous.registry.content.STBlockEntities;
@@ -49,11 +48,6 @@ public class MiasmerHeadBlock extends HorizontalDirectionalBlock implements Equi
     @Override
     public EquipmentSlot getEquipmentSlot() {
         return EquipmentSlot.HEAD;
-    }
-
-    @Override
-    protected MapCodec<? extends HorizontalDirectionalBlock> codec() {
-        return simpleCodec(GlazedTerracottaBlock::new);
     }
 
     @Override
