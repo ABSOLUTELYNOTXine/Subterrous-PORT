@@ -2,6 +2,7 @@ package net.hecco.subterrous;
 
 import net.hecco.subterrous.registry.STRegistries;
 import net.hecco.subterrous.registry.content.STSounds;
+import net.hecco.subterrous.registry.content.STParticles;
 import net.minecraftforge.fml.common.Mod;
 import net.minecraftforge.fml.javafmlmod.FMLJavaModLoadingContext;
 import org.slf4j.Logger;
@@ -14,6 +15,7 @@ public final class SubterrousForge {
 
     public SubterrousForge() {
         STSounds.register();
+        STParticles.register();
         STRegistries.registerAll(FMLJavaModLoadingContext.get().getModEventBus());
         LOGGER.info("Subterrous Forge 1.20.1 No-Lib bootstrap loaded");
     }
