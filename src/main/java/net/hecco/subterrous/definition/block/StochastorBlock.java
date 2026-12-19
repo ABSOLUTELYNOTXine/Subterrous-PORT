@@ -1,6 +1,5 @@
 package net.hecco.subterrous.definition.block;
 
-import com.mojang.serialization.MapCodec;
 import net.hecco.subterrous.Subterrous;
 import net.hecco.subterrous.definition.block.entity.StochastorBlockEntity;
 import net.hecco.subterrous.registry.content.STSounds;
@@ -170,11 +169,6 @@ public class StochastorBlock extends DiodeBlock implements EntityBlock {
             level.setBlock(pos, newState, 3);
             this.updateNeighborsInFront(level, pos, newState);
         }
-    }
-
-    @Override
-    protected MapCodec<? extends DiodeBlock> codec() {
-        return simpleCodec(StochastorBlock::new);
     }
 
     @Override
