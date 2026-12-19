@@ -1,6 +1,5 @@
 package net.hecco.subterrous.definition.block;
 
-import com.mojang.serialization.MapCodec;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.particles.SimpleParticleType;
 import net.minecraft.util.RandomSource;
@@ -28,8 +27,4 @@ public class CrystalTorchBlock extends BaseTorchBlock {
         }
     }
 
-    @Override
-    protected MapCodec<? extends CrystalTorchBlock> codec() {
-        return null;
-    }
 }
