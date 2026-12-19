@@ -1,6 +1,5 @@
 package net.hecco.subterrous.definition.block;
 
-import com.mojang.serialization.MapCodec;
 import net.hecco.subterrous.registry.content.STBlocks;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
@@ -90,11 +89,6 @@ public class RootwoodRootletBlock extends BushBlock implements BonemealableBlock
     @Override
     protected BlockState updateShape(BlockState state, Direction direction, BlockState neighborState, LevelAccessor world, BlockPos pos, BlockPos neighborPos) {
         return super.updateShape(state, direction, neighborState, world, pos, neighborPos);
-    }
-
-    @Override
-    protected MapCodec<? extends BushBlock> codec() {
-        return null;
     }
 
     protected boolean mayPlaceOn(BlockState face, BlockGetter world, BlockPos pos) {
