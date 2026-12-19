@@ -1,6 +1,5 @@
 package net.hecco.subterrous.definition.block;
 
-import com.mojang.serialization.MapCodec;
 import net.hecco.subterrous.definition.block.entity.CitrineRoseBlockEntity;
 import net.hecco.subterrous.registry.content.STParticles;
 import net.minecraft.core.BlockPos;
@@ -76,11 +75,6 @@ public class CitrineRoseBlock extends BushBlock implements EntityBlock {
     @Override
     protected boolean mayPlaceOn(BlockState state, BlockGetter level, BlockPos pos) {
         return state.isFaceSturdy(level, pos, Direction.UP);
-    }
-
-    @Override
-    protected MapCodec<? extends BushBlock> codec() {
-        return simpleCodec(CitrineRoseBlock::new);
     }
 
     @Override
