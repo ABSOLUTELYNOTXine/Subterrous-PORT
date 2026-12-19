@@ -73,9 +73,6 @@ public class STSounds {
     public static final Supplier<SoundEvent> GLASS_BULB_ACTIVATE = registerSoundEvent("glass_bulb_activate");
     public static final Supplier<SoundEvent> GLASS_BULB_AMBIENT = registerSoundEvent("glass_bulb_ambient");
 
-    public static final Supplier<SoundEvent> THROWING_PICK_THROW = registerSoundEvent("throwing_pick_throw");
-    public static final Supplier<SoundEvent> THROWING_PICK_HIT = registerSoundEvent("throwing_pick_hit");
-    public static final Supplier<SoundEvent> THROWING_PICK_BREAK = registerSoundEvent("throwing_pick_break");
 
     public static final Supplier<SoundEvent> NOTE_CHANNEL_HARP = registerSoundEvent("note_channel_harp");
     public static final Supplier<SoundEvent> NOTE_CHANNEL_HARP_START = registerSoundEvent("note_channel_harp_start");
