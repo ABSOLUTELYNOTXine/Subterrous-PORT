@@ -16,6 +16,23 @@ The original MultiLoader source is kept intact as a reference:
 
 The new Forge 1.20.1 implementation starts in `src/main/java` and `src/main/resources`. Do not edit the reference modules just to make them compile against Forge 1.20.1.
 
+## Current port status (verified by CI)
+
+Last verified baseline: GitHub Actions run #61, commit `42d83c7fc9ba42e4aad7911ac46120bc2a8abcf3`.
+
+- ForgeGradle 6.x build targets Minecraft 1.20.1, Forge 47.4.28 and Java 17.
+- Windows 2022 CI completed `clean build` successfully.
+- The root Forge target has no NexusLib dependency. `verifyNoLib` checks the target `src/main/java` source set for NexusLib imports.
+- Local No-Lib foundations are present: Forge DeferredRegisters, platform detection, SimpleChannel transport, ItemStack NBT helpers, math helper and block-family builder.
+- Initial block catalog is registered through Forge: rootwood/virid building families, several stone families, marlstone variants, amethyst/citrine/ametrine decorative families, wolfram ore/block, marl, grus and pillar blocks.
+- Basic sound and simple-particle registration is present.
+
+Not ported yet: original custom block classes and block entities, item catalog, entities, recipes, biome definitions, configured/placed features, worldgen JSON, redstone devices, fog/render hooks, GUI, and compatibility integrations. `STGenerationRegistries` currently contains resource keys only; it does not register or generate those features.
+
+The original 1.21.1 modules under `common/`, `fabric/` and `neoforge/` remain source references and are not part of the root Forge compilation. Complex classes were deliberately not copied into the Forge source set before their 1.20.1 dependencies and APIs are ported.
+
+The current implementation scope is non-combat content and infrastructure. Weapon/projectile systems and explosive gameplay are not part of this port pass.
+
 ## Port order
 
 1. **Bootstrap:** ForgeGradle, Java 17, `mods.toml`, mod entry point, client/server launch.
