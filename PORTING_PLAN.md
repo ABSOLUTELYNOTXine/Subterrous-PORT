@@ -44,6 +44,20 @@ Each group must compile before the next group is added. Do not mark a subsystem 
 - **Lithostitched:** it is declared as a required NeoForge-side dependency in the original metadata. Verify whether its required behavior is used by Subterrous and whether a Forge 1.20.1 equivalent exists before adding a dependency.
 - JEI and Sodium integrations are optional. They must not prevent the base mod from compiling or launching without those mods.
 
+
+## NexusLib call-site inventory
+
+The first pass through the main common registration classes confirms that the dependency is not a single helper import. The Forge-side compatibility layer will need equivalents for these used API families:
+
+- `NLServices.REGISTRY`: block/item registration, block-without-item registration, entity types, default entity attributes, particles, sounds, recipe serializers, features, structures, structure pieces, POIs, criterion triggers, command argument types, creative tabs and item-group additions.
+- `NLServices.PLATFORM`: loaded-mod checks and development-environment checks.
+- Block-family helpers: `BlockFamilyCreator`, mining tiers/mineables and public block base classes.
+- Interaction registries: tool actions, dripstone conversions and fluid interactions.
+- Client integrations: item-model overrides, model-loading hooks and post-process shader registration.
+- Other shared systems: command registration, mod compatibility/integration, feature replacement, palette-template-matrix events and selected-item name tags.
+
+This is an initial inventory from the core registration classes, not a claim that every NexusLib call site has already been enumerated. Implement the Forge 1.20.1 compatibility surface from actual call sites; do not copy the incompatible NeoForge 1.21.1 binary into the build.
+
 ## Resource handling
 
 - Common and generated **assets** are included for the bootstrap.
