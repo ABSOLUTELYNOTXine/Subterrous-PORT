@@ -1,6 +1,5 @@
 package net.hecco.subterrous.definition.block;
 
-import com.mojang.serialization.MapCodec;
 import net.hecco.subterrous.registry.content.STBlocks;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
@@ -24,13 +23,6 @@ public class ConfervaBlock extends BushBlock implements BonemealableBlock {
 
     public ConfervaBlock(Properties settings) {
         super(settings);
-    }
-
-    public static final MapCodec<ArchivyTendrilBlock> CODEC = ArchivyTendrilBlock.simpleCodec(ArchivyTendrilBlock::new);
-
-    @Override
-    protected MapCodec<? extends BushBlock> codec() {
-        return CODEC;
     }
 
     protected VoxelShape getShape(BlockState state, BlockGetter world, BlockPos pos, CollisionContext context) {
