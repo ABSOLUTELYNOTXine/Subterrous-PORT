@@ -42,9 +42,9 @@ public final class STRegistries {
     public static final DeferredRegister<RecipeSerializer<?>> RECIPE_SERIALIZERS =
             DeferredRegister.create(ForgeRegistries.RECIPE_SERIALIZERS, SubterrousForge.MOD_ID);
     public static final DeferredRegister<PoiType> POI_TYPES =
-            DeferredRegister.create(ForgeRegistries.POI_TYPES, SubterrousForge.MOD_ID);
+            DeferredRegister.create(Registries.POINT_OF_INTEREST_TYPE, SubterrousForge.MOD_ID);
     public static final DeferredRegister<CreativeModeTab> CREATIVE_TABS =
-            DeferredRegister.create(ForgeRegistries.CREATIVE_MODE_TABS, SubterrousForge.MOD_ID);
+            DeferredRegister.create(Registries.CREATIVE_MODE_TAB, SubterrousForge.MOD_ID);
 
     private STRegistries() {
     }
