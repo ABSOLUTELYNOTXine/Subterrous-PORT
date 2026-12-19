@@ -88,7 +88,7 @@ public final class STRegistries {
 
     public static RegistryObject<SoundEvent> registerSound(String id) {
         return SOUND_EVENTS.register(id, () -> SoundEvent.createVariableRangeEvent(
-                net.minecraft.resources.ResourceLocation.tryBuild(SubterrousForge.MOD_ID, id)
+                new net.minecraft.resources.ResourceLocation(SubterrousForge.MOD_ID, id)
         ));
     }
 
