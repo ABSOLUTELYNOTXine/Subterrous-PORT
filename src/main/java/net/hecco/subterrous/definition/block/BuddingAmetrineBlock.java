@@ -1,6 +1,5 @@
 package net.hecco.subterrous.definition.block;
 
-import com.mojang.serialization.MapCodec;
 import net.hecco.subterrous.platform.Services;
 import net.hecco.subterrous.registry.content.STBlocks;
 import net.hecco.subterrous.registry.content.STParticles;
@@ -19,13 +18,9 @@ import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.material.Fluids;
 
 public class BuddingAmetrineBlock extends AmethystBlock {
-    public static final MapCodec<BuddingAmetrineBlock> CODEC = simpleCodec(BuddingAmetrineBlock::new);
     public static final int GROW_CHANCE = 5;
     private static final Direction[] DIRECTIONS = Direction.values();
 
-    public MapCodec<BuddingAmetrineBlock> codec() {
-        return CODEC;
-    }
     public BuddingAmetrineBlock(Properties settings) {
         super(settings);
     }
