@@ -92,8 +92,12 @@ public final class STRegistries {
         ));
     }
 
+    @SuppressWarnings("unchecked")
     public static RegistryObject<SimpleParticleType> registerSimpleParticle(String id) {
-        return PARTICLE_TYPES.register(id, () -> new SimpleParticleType(false));
+        return (RegistryObject<SimpleParticleType>) (RegistryObject<?>) PARTICLE_TYPES.register(
+                id,
+                () -> new SimpleParticleType(false)
+        );
     }
 
     @SuppressWarnings("unchecked")
