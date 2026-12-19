@@ -1,6 +1,5 @@
 package net.hecco.subterrous.definition.block;
 
-import com.mojang.serialization.MapCodec;
 import net.hecco.subterrous.definition.block.entity.CalibratedRedstoneHeartBlockEntity;
 import net.hecco.subterrous.registry.content.STBlockEntities;
 import net.minecraft.core.BlockPos;
@@ -60,8 +59,6 @@ public class CalibratedRedstoneHeartBlock extends DirectionalBlock implements En
         }
     }
 
-
-
     @Override
     protected void neighborChanged(BlockState state, Level level, BlockPos pos, Block neighborBlock, BlockPos neighborPos, boolean movedByPiston) {
         int signal = getInputSignal(level, pos, state);
@@ -78,15 +75,9 @@ public class CalibratedRedstoneHeartBlock extends DirectionalBlock implements En
     }
 
     @Override
-    protected MapCodec<? extends DirectionalBlock> codec() {
-        return simpleCodec(CalibratedRedstoneHeartBlock::new);
-    }
-
-    @Override
     protected boolean isSignalSource(BlockState state) {
         return true;
     }
-
 
     @Override
     protected int getSignal(BlockState state, BlockGetter level, BlockPos pos, Direction direction) {
