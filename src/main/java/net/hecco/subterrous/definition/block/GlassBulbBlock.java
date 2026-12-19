@@ -1,6 +1,5 @@
 package net.hecco.subterrous.definition.block;
 
-import com.mojang.serialization.MapCodec;
 import net.hecco.subterrous.registry.content.STSounds;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
@@ -27,7 +26,6 @@ import net.minecraft.world.phys.shapes.Shapes;
 import net.minecraft.world.phys.shapes.VoxelShape;
 
 public class GlassBulbBlock extends Block implements SimpleWaterloggedBlock {
-    public static final MapCodec<GlassBulbBlock> CODEC = simpleCodec(GlassBulbBlock::new);
     public static final DirectionProperty FACING = BlockStateProperties.FACING;
     public static final BooleanProperty LIT = BlockStateProperties.LIT;
     public static final BooleanProperty POWERED = BlockStateProperties.POWERED;
@@ -41,10 +39,6 @@ public class GlassBulbBlock extends Block implements SimpleWaterloggedBlock {
                 .setValue(WATERLOGGED, false)
                 .setValue(POWERED, false)
         );
-    }
-
-    public MapCodec<GlassBulbBlock> codec() {
-        return CODEC;
     }
 
     @Override
