@@ -1,7 +1,6 @@
 package net.hecco.subterrous.definition.block;
 
 import com.mojang.serialization.Codec;
-import com.mojang.serialization.MapCodec;
 import com.mojang.serialization.codecs.RecordCodecBuilder;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
@@ -22,13 +21,6 @@ import net.minecraft.world.phys.shapes.VoxelShape;
 import org.jetbrains.annotations.Nullable;
 
 public class CitrineClusterBlock extends Block implements SimpleWaterloggedBlock {
-    public static final MapCodec<CitrineClusterBlock> CODEC = RecordCodecBuilder.mapCodec((instance) -> {
-        return instance.group(Codec.FLOAT.fieldOf("height").forGetter((block) -> {
-            return block.height;
-        }), Codec.FLOAT.fieldOf("aabb_offset").forGetter((block) -> {
-            return block.xzOffset;
-        }), propertiesCodec()).apply(instance, CitrineClusterBlock::new);
-    });
     public static final BooleanProperty WATERLOGGED = BlockStateProperties.WATERLOGGED;
     public static final DirectionProperty FACING = BlockStateProperties.FACING;
     private final float height;
@@ -39,10 +31,6 @@ public class CitrineClusterBlock extends Block implements SimpleWaterloggedBlock
     protected final VoxelShape westShape;
     protected final VoxelShape upShape;
     protected final VoxelShape downShape;
-
-    public MapCodec<CitrineClusterBlock> codec() {
-        return CODEC;
-    }
 
     public CitrineClusterBlock(float height, float xzOffset, Properties settings) {
         super(settings);
