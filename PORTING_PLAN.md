@@ -107,6 +107,15 @@ The draft branch `port/noncombat-worldgen-and-foundation` tracks additional Forg
 - A Forge common config value `generation.colored_lichens_generate` preserves the source `coloredLichensGenerate` switch and defaults to enabled; it requires a world restart.
 - Configured/placed features, waterlogged isidia and source-style face-count loot tables are included.
 
+### Geological strata and marl deposits
+
+- Registered Forge biome modifiers for dacite and gabbro in Overworld biomes, shale in Dripstone Caves, and config-gated arkose strata in Dripstone Caves.
+- Registered Forge biome modifiers for marl and green marlstone in Lush Caves, marlstone patches on Stony Peaks, and shale on Stony Shore.
+- Added the source configured/placed features for dacite, gabbro, shale, arkose strata, marl, green marlstone, and the two marl disk variants.
+- The arkose strata feature uses the existing 1.20.1 `StrataOreFeature` implementation and the source's `dripstoneCavesArkoseStrataCanGenerate` setting.
+- Marl disks retain separate underwater and deep-ocean placement rules. The ocean disk uses its own configured feature in the Forge target.
+- Source geological JSON and the new Forge biome modifiers were parsed and cross-checked for referenced placed-feature IDs. The remaining target biome/feature graph still needs runtime validation in a fresh world.
+
 ### Lush Caves azaleas and lilies
 
 - Added the white and yellow azalea block variants, matching leaves and potted blocks, plus pink/white/yellow azalea lilies.
@@ -125,7 +134,7 @@ The draft branch `port/noncombat-worldgen-and-foundation` tracks additional Forg
 
 ### Verification state
 
-- Windows GitHub Actions CI #106: `clean build` passed for the complete current draft branch at commit `3ddd63c67600e182dd364d5ad1786b69784fb869` using Java 17 and Forge 47.4.28.
+- Windows GitHub Actions CI #111: `clean build` passed for the complete current draft branch at commit `61d6f18f6f3a59fc584d1534b94bbcadf513fe3f` using Java 17 and Forge 47.4.28. This run includes the geological modifiers and configured/placed data.
 - The JSON resources for azalea selectors, configured/placed features, biome modifiers and tags were also parsed successfully as JSON.
 - This is **BUILT**, not runtime-verified: there has not yet been a client/server launch or a fresh-world inspection of feature placement, block interactions or saved-world behaviour. Those checks remain mandatory before calling these systems complete.
 - Separately, 1N0F CI #568 passes the engine's own tests, but its generated full-Subterrous source set still reports 1,891 compiler diagnostics across 216 Java files, so no generated Forge JAR is claimed. That broad benchmark is not the same source tree as this manually ported Forge branch.
