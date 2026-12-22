@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:blasting",
+  "category": "misc",
+  "cookingtime": 100,
+  "experience": 1,
+  "group": "wolfram_ingot",
+  "ingredient": {
+    "item": "subterrous:deepslate_wolfram_ore"
+  },
+  "result": "subterrous:wolfram_ingot"
+}
