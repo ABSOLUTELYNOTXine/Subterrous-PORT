@@ -29,6 +29,8 @@ public record AddFeaturesByConfigBiomeModifier(
         return switch (configValue) {
             case "coloredLichensGenerate" -> STConfig.COLORED_LICHENS_GENERATE.get();
             case "confervaCanGenerate" -> STConfig.CONFERVA_CAN_GENERATE.get();
+            case "overhauledLushCavesVegetation" -> STConfig.OVERHAULED_LUSH_CAVES_VEGETATION.get();
+            case "azaleaLiliesCanGenerate" -> STConfig.AZALEA_LILIES_CAN_GENERATE.get();
             default -> false;
         };
     }
