@@ -14,6 +14,9 @@ import net.hecco.subterrous.definition.block.AmetrineBlock;
 import net.hecco.subterrous.definition.block.BuddingCitrineBlock;
 import net.hecco.subterrous.definition.block.BuddingAmetrineBlock;
 import net.hecco.subterrous.definition.block.CitrineClusterBlock;
+import net.hecco.subterrous.definition.block.CitrineRoseCropBlock;
+import net.hecco.subterrous.definition.block.CitrineRoseBlock;
+import net.hecco.subterrous.definition.block.PottedCitrineRoseBlock;
 import net.hecco.subterrous.registry.Mineables;
 import net.hecco.subterrous.registry.MinMiningToolTier;
 import net.hecco.subterrous.registry.STBlockFamilyCreator;
@@ -165,6 +168,28 @@ public final class STBlocks {
             "chiseled_ametrine", Mineables.PICKAXE,
             () -> new AmetrineBlock(BlockBehaviour.Properties.copy(Blocks.AMETHYST_BLOCK)
                     .mapColor(MapColor.COLOR_PURPLE).strength(1.5F).sound(SoundType.AMETHYST))
+    );
+
+    public static final Supplier<Block> GLIMMERING_ROSEBUD = registerBlock(
+            "glimmering_rosebud", Mineables.NONE,
+            () -> new CitrineRoseCropBlock(BlockBehaviour.Properties.copy(STBlocks.CITRINE_CLUSTER.get())
+                    .sound(SoundType.AZALEA).randomTicks().noCollission().instabreak())
+    );
+    public static final Supplier<Block> POTTED_GLIMMERING_ROSEBUD = STRegistries.registerBlockNoItem(
+            "potted_glimmering_rosebud",
+            () -> new FlowerPotBlock(GLIMMERING_ROSEBUD.get(), BlockBehaviour.Properties.copy(Blocks.POTTED_POPPY))
+    );
+    public static final Supplier<Block> CITRINE_ROSE = registerBlock(
+            "citrine_rose", Mineables.NONE,
+            () -> new CitrineRoseBlock(BlockBehaviour.Properties.copy(STBlocks.CITRINE_CLUSTER.get())
+                    .sound(STSounds.CITRINE_ROSE.get()).noCollission().randomTicks()
+                    .lightLevel(state -> state.getValue(CitrineRoseBlock.CHARGES)))
+    );
+    public static final Supplier<Block> POTTED_CITRINE_ROSE = STRegistries.registerBlockNoItem(
+            "potted_citrine_rose",
+            () -> new PottedCitrineRoseBlock(CITRINE_ROSE.get(),
+                    BlockBehaviour.Properties.copy(Blocks.FLOWER_POT)
+                            .lightLevel(state -> state.getValue(PottedCitrineRoseBlock.CHARGES)))
     );
 
     public static final Supplier<Block> GLOW_ISIDIA = registerBlock(
