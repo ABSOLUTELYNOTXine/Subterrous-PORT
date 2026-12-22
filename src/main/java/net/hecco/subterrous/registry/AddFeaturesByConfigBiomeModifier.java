@@ -32,6 +32,8 @@ public record AddFeaturesByConfigBiomeModifier(
             case "overhauledLushCavesVegetation" -> STConfig.OVERHAULED_LUSH_CAVES_VEGETATION.get();
             case "azaleaLiliesCanGenerate" -> STConfig.AZALEA_LILIES_CAN_GENERATE.get();
             case "dripstoneCavesArkoseStrataCanGenerate" -> STConfig.ARKOSE_STRATA_CAN_GENERATE.get();
+            case "citrineGeodesCanGenerate" -> STConfig.CITRINE_GEODES_CAN_GENERATE.get();
+            case "ametrineGeodesCanGenerate" -> STConfig.AMETRINE_GEODES_CAN_GENERATE.get();
             default -> false;
         };
     }
