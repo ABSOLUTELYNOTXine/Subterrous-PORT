@@ -10,6 +10,7 @@ import net.hecco.subterrous.registry.content.STBlocks;
 import net.hecco.subterrous.registry.content.STSounds;
 import net.hecco.subterrous.registry.content.STParticles;
 import net.hecco.subterrous.registry.content.STItems;
+import net.hecco.subterrous.registry.content.STCreativeTabs;
 import net.minecraftforge.fml.common.Mod;
 import net.minecraftforge.fml.javafmlmod.FMLJavaModLoadingContext;
 import org.slf4j.Logger;
@@ -25,6 +26,7 @@ public final class SubterrousForge {
         STParticles.register();
         STBlocks.register();
         STItems.register();
+        STCreativeTabs.register();
         var modBus = FMLJavaModLoadingContext.get().getModEventBus();
         ModLoadingContext.get().registerConfig(ModConfig.Type.COMMON, STConfig.COMMON_SPEC);
         STWorldgenFeatures.register(modBus);
