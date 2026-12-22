@@ -1,6 +1,7 @@
 package net.hecco.subterrous.registry.content;
 
 import net.hecco.subterrous.SubterrousForge;
+import net.hecco.subterrous.definition.block.RootFruitBlock;
 import net.hecco.subterrous.registry.Mineables;
 import net.hecco.subterrous.registry.MinMiningToolTier;
 import net.hecco.subterrous.registry.STBlockFamilyCreator;
@@ -33,6 +34,10 @@ public final class STBlocks {
     public static final ArrayList<Supplier<Block>> NEEDS_IRON_TOOL = new ArrayList<>();
     public static final ArrayList<Supplier<Block>> NEEDS_DIAMOND_TOOL = new ArrayList<>();
     private static final Map<DyeColor, STBlockFamilyCreator> DYED_MARLSTONE = new HashMap<>();
+
+    public static final Supplier<Block> ROOT_FRUIT = STRegistries.registerBlockNoItem("root_fruit",
+            () -> new RootFruitBlock(BlockBehaviour.Properties.of().sound(SoundType.AZALEA)
+                    .noCollission().noOcclusion().pushReaction(PushReaction.DESTROY).randomTicks()));
 
     public static final Supplier<Block> MARL = registerBlock("marl", Mineables.SHOVEL,
             () -> new Block(BlockBehaviour.Properties.copy(Blocks.CLAY).strength(0.8F)));
