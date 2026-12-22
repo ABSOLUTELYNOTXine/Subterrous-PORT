@@ -34,6 +34,7 @@ public final class STGenerationRegistries {
     public static final ResourceKey<PlacedFeature> AMETRINE_GEODE_PLACED = placedFeature("ametrine_geode");
     public static final ResourceKey<PlacedFeature> AZALEAS = placedFeature("azaleas");
     public static final ResourceKey<PlacedFeature> AZALEA_LILIES = placedFeature("azalea_lilies");
+    public static final ResourceKey<PlacedFeature> GLIMMERING_ROSEBUD = placedFeature("glimmering_rosebud");
 
     private static ResourceKey<ConfiguredFeature<?, ?>> configuredFeature(String name) {
         return ResourceKey.create(
