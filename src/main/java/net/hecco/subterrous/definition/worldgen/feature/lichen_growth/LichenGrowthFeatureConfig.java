@@ -5,7 +5,6 @@ import com.mojang.serialization.DataResult;
 import com.mojang.serialization.codecs.RecordCodecBuilder;
 import it.unimi.dsi.fastutil.objects.ObjectArrayList;
 import net.hecco.subterrous.definition.block.IsidiaBlock;
-import net.hecco.subterrous.registry.content.STBlocks;
 import net.minecraft.Util;
 import net.minecraft.core.Direction;
 import net.minecraft.core.HolderSet;
@@ -14,12 +13,10 @@ import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.util.RandomSource;
 import net.minecraft.world.level.block.Block;
-import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.MultifaceBlock;
 import net.minecraft.world.level.levelgen.feature.configurations.FeatureConfiguration;
 
 import java.util.List;
-import java.util.Objects;
 
 public final class LichenGrowthFeatureConfig implements FeatureConfiguration {
     public static final Codec<LichenGrowthFeatureConfig> CODEC = RecordCodecBuilder.create(instance ->
@@ -27,12 +24,10 @@ public final class LichenGrowthFeatureConfig implements FeatureConfiguration {
                     BuiltInRegistries.BLOCK.byNameCodec()
                             .fieldOf("lichen")
                             .flatXmap(LichenGrowthFeatureConfig::applyLichen, DataResult::success)
-                            .orElse((MultifaceBlock) Blocks.GLOW_LICHEN)
                             .forGetter(config -> config.lichen),
                     BuiltInRegistries.BLOCK.byNameCodec()
                             .fieldOf("isidia")
                             .flatXmap(LichenGrowthFeatureConfig::applyIsidia, DataResult::success)
-                            .orElse((IsidiaBlock) STBlocks.GLOW_ISIDIA.get())
                             .forGetter(config -> config.isidia),
                     Codec.intRange(1, 64)
                             .fieldOf("search_range")
