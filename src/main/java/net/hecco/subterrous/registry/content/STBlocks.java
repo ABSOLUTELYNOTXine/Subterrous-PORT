@@ -4,6 +4,9 @@ import net.hecco.subterrous.SubterrousForge;
 import net.hecco.subterrous.definition.block.RootFruitBlock;
 import net.hecco.subterrous.definition.block.RootwoodRootletBlock;
 import net.hecco.subterrous.definition.block.IsidiaBlock;
+import net.hecco.subterrous.definition.block.ConfervaBlock;
+import net.hecco.subterrous.definition.block.SetaeBlock;
+import net.hecco.subterrous.definition.block.TallSetaeBlock;
 import net.hecco.subterrous.registry.Mineables;
 import net.hecco.subterrous.registry.MinMiningToolTier;
 import net.hecco.subterrous.registry.STBlockFamilyCreator;
@@ -39,6 +42,26 @@ public final class STBlocks {
     public static final ArrayList<Supplier<Block>> NEEDS_IRON_TOOL = new ArrayList<>();
     public static final ArrayList<Supplier<Block>> NEEDS_DIAMOND_TOOL = new ArrayList<>();
     private static final Map<DyeColor, STBlockFamilyCreator> DYED_MARLSTONE = new HashMap<>();
+
+    public static final Supplier<Block> CONFERVA = STRegistries.registerBlockNoItem(
+            "conferva",
+            () -> new ConfervaBlock(BlockBehaviour.Properties.of()
+                    .mapColor(MapColor.COLOR_GREEN)
+                    .noCollission()
+                    .instabreak()
+                    .noOcclusion()
+                    .replaceable()
+                    .pushReaction(PushReaction.DESTROY)
+                    .sound(SoundType.SMALL_DRIPLEAF))
+    );
+    public static final Supplier<Block> MOSS_SETAE = registerBlock(
+            "moss_setae",
+            () -> new SetaeBlock(BlockBehaviour.Properties.copy(Blocks.SHORT_GRASS).sound(SoundType.WET_GRASS))
+    );
+    public static final Supplier<Block> TALL_MOSS_SETAE = registerBlock(
+            "tall_moss_setae",
+            () -> new TallSetaeBlock(BlockBehaviour.Properties.copy(Blocks.TALL_GRASS).sound(SoundType.WET_GRASS))
+    );
 
     public static final Supplier<Block> GLOW_ISIDIA = registerBlock(
             "glow_isidia",
