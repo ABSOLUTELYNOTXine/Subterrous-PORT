@@ -7,7 +7,6 @@ import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.ResourceLocation;
-import net.minecraft.tags.BlockTags;
 import net.minecraft.tags.TagKey;
 import net.minecraft.util.RandomSource;
 import net.minecraft.world.level.LevelSimulatedReader;
@@ -18,14 +17,22 @@ import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.properties.BlockStateProperties;
 import net.minecraft.world.level.levelgen.feature.Feature;
 import net.minecraft.world.level.levelgen.feature.FeaturePlaceContext;
-import net.minecraft.world.level.levelgen.feature.configurations.FeatureConfiguration;
 import net.minecraft.world.level.material.Fluids;
+
+import java.util.ArrayList;
+import java.util.List;
 
 public class RootwoodFeature extends Feature<RootwoodFeatureConfig> {
     private static final TagKey<Block> ROOTWOOD_CANNOT_REPLACE = TagKey.create(
             Registries.BLOCK,
             new ResourceLocation("subterrous", "rootwood_cannot_replace")
     );
+    private static final Direction[] HORIZONTAL_DIRECTIONS = {
+            Direction.NORTH,
+            Direction.EAST,
+            Direction.SOUTH,
+            Direction.WEST
+    };
 
     private final Direction generationDirection;
 
@@ -67,60 +74,110 @@ public class RootwoodFeature extends Feature<RootwoodFeatureConfig> {
         BlockPos origin = context.origin();
         int trunkHeight = random.nextIntBetweenInclusive(8, context.config().height);
         BlockState verticalLog = rootwoodLog().defaultBlockState();
-
         boolean placedAny = false;
+
+        int[] branchHeights = new int[HORIZONTAL_DIRECTIONS.length];
+        for (int i = 0; i < branchHeights.length; i++) {
+            branchHeights[i] = random.nextIntBetweenInclusive(1, trunkHeight - 4);
+        }
+
         for (int i = 0; i < trunkHeight; i++) {
             placedAny |= placeLog(level, random, origin.relative(generationDirection, i), verticalLog);
         }
 
         for (Direction direction : Direction.Plane.HORIZONTAL) {
-            if (random.nextFloat() >= 0.6F) {
-                continue;
+            if (random.nextFloat() < 0.6F) {
+                int sideLength = random.nextIntBetweenInclusive(1, 2);
+                for (int i = 0; i < sideLength; i++) {
+                    placedAny |= placeLog(
+                            level,
+                            random,
+                            origin.relative(direction).relative(generationDirection, i),
+                            verticalLog
+                    );
+                }
             }
+        }
 
-            int branchHeight = random.nextIntBetweenInclusive(1, trunkHeight - 4);
-            BlockPos branchOrigin = origin.relative(generationDirection, branchHeight);
-            int branchLength = random.nextIntBetweenInclusive(2, 3);
+        for (int i = 0; i < HORIZONTAL_DIRECTIONS.length; i++) {
+            Direction direction = HORIZONTAL_DIRECTIONS[i];
+            BlockPos branchOrigin = origin.relative(generationDirection, branchHeights[i]);
+            int horizontalLength = random.nextIntBetweenInclusive(2, 3);
             BlockPos branchEnd = branchOrigin;
 
-            for (int i = 1; i <= branchLength; i++) {
-                BlockPos branchPos = branchOrigin.relative(direction, i);
+            for (int x = 1; x < horizontalLength; x++) {
+                BlockPos branchPos = branchOrigin.relative(direction, x);
                 BlockState branchLog = verticalLog.setValue(BlockStateProperties.AXIS, direction.getAxis());
                 placedAny |= placeLog(level, random, branchPos, branchLog);
-                branchEnd = branchPos;
+                branchEnd = branchPos.relative(direction);
             }
 
-            int upwardLength = random.nextIntBetweenInclusive(3, 5);
-            for (int i = 1; i <= upwardLength; i++) {
+            int verticalLength = random.nextIntBetweenInclusive(3, 5);
+            int lastVerticalIndex = 0;
+            for (int y = 0; y < verticalLength; y++) {
                 placedAny |= placeLog(
                         level,
                         random,
-                        branchEnd.relative(generationDirection, i),
+                        branchEnd.relative(generationDirection, y),
                         verticalLog
                 );
+                lastVerticalIndex = y;
             }
 
-            if (random.nextFloat() < 0.6F) {
-                Direction sideDirection = randomHorizontalExcept(direction.getOpposite(), random);
-                BlockPos sideOrigin = branchEnd.relative(generationDirection, random.nextIntBetweenInclusive(1, upwardLength));
-                int sideLength = random.nextIntBetweenInclusive(1, 2);
-                for (int i = 1; i <= sideLength; i++) {
-                    BlockPos sidePos = sideOrigin.relative(sideDirection, i);
-                    BlockState sideLog = verticalLog.setValue(BlockStateProperties.AXIS, sideDirection.getAxis());
-                    placedAny |= placeLog(level, random, sidePos, sideLog);
-                }
-            }
+            int tertiaryOffset = random.nextIntBetweenInclusive(0, lastVerticalIndex - 1);
+            placedAny |= generateTertiaryBranch(
+                    level,
+                    random,
+                    branchEnd.relative(generationDirection, tertiaryOffset),
+                    direction
+            );
         }
 
         return placedAny;
     }
 
-    private static Direction randomHorizontalExcept(Direction excluded, RandomSource random) {
-        Direction selected;
-        do {
-            selected = Direction.Plane.HORIZONTAL.getRandomDirection(random);
-        } while (selected == excluded);
-        return selected;
+    private boolean generateTertiaryBranch(
+            WorldGenLevel level,
+            RandomSource random,
+            BlockPos startPos,
+            Direction primaryDirection
+    ) {
+        if (random.nextFloat() >= 0.6F) {
+            return false;
+        }
+
+        List<Direction> branchDirections = new ArrayList<>(3);
+        for (Direction direction : HORIZONTAL_DIRECTIONS) {
+            if (direction != primaryDirection.getOpposite()) {
+                branchDirections.add(direction);
+            }
+        }
+
+        Direction direction = branchDirections.get(random.nextInt(branchDirections.size()));
+        int horizontalLength = random.nextIntBetweenInclusive(2, 3);
+        BlockPos branchEnd = startPos;
+        BlockState branchLog = rootwoodLog().defaultBlockState()
+                .setValue(BlockStateProperties.AXIS, direction.getAxis());
+        boolean placedAny = false;
+
+        for (int x = 1; x < horizontalLength; x++) {
+            BlockPos branchPos = startPos.relative(direction, x);
+            placedAny |= placeLog(level, random, branchPos, branchLog);
+            branchEnd = startPos.relative(direction, x + 1);
+        }
+
+        int verticalLength = random.nextIntBetweenInclusive(3, 5);
+        BlockState verticalLog = rootwoodLog().defaultBlockState();
+        for (int y = 0; y < verticalLength; y++) {
+            placedAny |= placeLog(
+                    level,
+                    random,
+                    branchEnd.relative(generationDirection, y),
+                    verticalLog
+            );
+        }
+
+        return placedAny;
     }
 
     private boolean placeLog(WorldGenLevel level, RandomSource random, BlockPos pos, BlockState state) {
