@@ -47,6 +47,7 @@ public final class STCreativeTabs {
                 output.accept(STBlocks.VERDANT_ISIDIA.get());
                 output.accept(STBlocks.BICE_LICHEN.get());
                 output.accept(STBlocks.BICE_ISIDIA.get());
+                output.accept(STItems.CITRINE_SHARD.get());
                 output.accept(STBlocks.CITRINE_BLOCK.get());
                 output.accept(STBlocks.BUDDING_CITRINE.get());
                 output.accept(STBlocks.SMALL_CITRINE_BUD.get());
