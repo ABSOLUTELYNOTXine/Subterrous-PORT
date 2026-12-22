@@ -34,6 +34,7 @@ public record AddFeaturesByConfigBiomeModifier(
             case "dripstoneCavesArkoseStrataCanGenerate" -> STConfig.ARKOSE_STRATA_CAN_GENERATE.get();
             case "citrineGeodesCanGenerate" -> STConfig.CITRINE_GEODES_CAN_GENERATE.get();
             case "ametrineGeodesCanGenerate" -> STConfig.AMETRINE_GEODES_CAN_GENERATE.get();
+            case "glimmeringRosebudCanGenerate" -> STConfig.GLIMMERING_ROSEBUD_CAN_GENERATE.get();
             default -> false;
         };
     }
