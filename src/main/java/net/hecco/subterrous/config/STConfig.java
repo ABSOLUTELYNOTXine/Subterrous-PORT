@@ -12,6 +12,7 @@ public final class STConfig {
     public static final ForgeConfigSpec.BooleanValue CITRINE_GEODES_CAN_GENERATE;
     public static final ForgeConfigSpec.BooleanValue AMETRINE_GEODES_CAN_GENERATE;
     public static final ForgeConfigSpec.BooleanValue BUDDING_AMETRINE_CAN_CONVERT;
+    public static final ForgeConfigSpec.BooleanValue GLIMMERING_ROSEBUD_CAN_GENERATE;
 
     static {
         ForgeConfigSpec.Builder builder = new ForgeConfigSpec.Builder();
@@ -51,6 +52,13 @@ public final class STConfig {
                 .comment("Allow budding ametrine to convert nearby amethyst and citrine blocks.")
                 .worldRestart()
                 .define("budding_ametrine_can_convert", true);
+        builder.pop();
+
+        builder.push("citrine_roses");
+        GLIMMERING_ROSEBUD_CAN_GENERATE = builder
+                .comment("Allow glimmering rosebuds to generate in lush caves.")
+                .worldRestart()
+                .define("glimmering_rosebud_can_generate", true);
         builder.pop();
         COMMON_SPEC = builder.build();
     }
