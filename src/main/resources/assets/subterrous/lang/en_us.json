@@ -1,0 +1,9 @@
+{
+  "itemGroup.subterrous": "Subterrous",
+  "item.subterrous.golden_root_fruit": "Golden Root Fruit",
+  "item.subterrous.root_fruit": "Root Fruit",
+  "advancement.subterrous.obtain_root_fruit": "A Strange Fruit",
+  "advancement.subterrous.obtain_root_fruit.description": "Find a root fruit.",
+  "advancement.subterrous.eat_golden_root_fruit": "Golden Nutrition",
+  "advancement.subterrous.eat_golden_root_fruit.description": "Eat a golden root fruit."
+}
