@@ -8,7 +8,7 @@ import net.minecraft.world.item.ItemStack;
 
 public final class STCreativeTabs {
     private static final CreativeModeTab SUBTERROUS = CreativeModeTab.builder()
-            .title(Component.translatable("itemGroup.subterrous"))
+            .title(Component.translatable("itemgroup.subterrous"))
             .icon(() -> new ItemStack(STItems.ROOT_FRUIT.get()))
             .displayItems((parameters, output) -> {
                 output.accept(STItems.ROOT_FRUIT.get());
