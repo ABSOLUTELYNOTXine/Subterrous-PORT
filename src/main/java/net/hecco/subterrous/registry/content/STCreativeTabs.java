@@ -57,6 +57,8 @@ public final class STCreativeTabs {
                 output.accept(STBlocks.BUDDING_AMETRINE.get());
                 output.accept(STBlocks.CHISELED_CITRINE.get());
                 output.accept(STBlocks.CHISELED_AMETRINE.get());
+                output.accept(STBlocks.GLIMMERING_ROSEBUD.get());
+                output.accept(STBlocks.CITRINE_ROSE.get());
             })
             .build();
 
