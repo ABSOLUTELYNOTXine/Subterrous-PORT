@@ -1,0 +1,11 @@
+{
+  "type": "subterrous:add_features_by_temperature_configurable",
+  "config_value": "coloredLichensGenerate",
+  "biomes": "#minecraft:is_overworld",
+  "min_temperature": -5,
+  "max_temperature": 0.4,
+  "features": [
+    "subterrous:bice_lichen_growth"
+  ],
+  "step": "vegetal_decoration"
+}
