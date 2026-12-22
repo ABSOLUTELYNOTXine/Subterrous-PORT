@@ -15,6 +15,20 @@ public final class STBiomeModifiers {
     private static final DeferredRegister<Codec<? extends BiomeModifier>> BIOME_MODIFIER_SERIALIZERS =
             DeferredRegister.create(ForgeRegistries.Keys.BIOME_MODIFIER_SERIALIZERS, SubterrousForge.MOD_ID);
 
+    public static final RegistryObject<Codec<? extends BiomeModifier>> ADD_FEATURES_BY_CONFIG =
+            BIOME_MODIFIER_SERIALIZERS.register("add_features_by_config", () ->
+                    RecordCodecBuilder.<AddFeaturesByConfigBiomeModifier>mapCodec(instance -> instance.group(
+                            Biome.LIST_CODEC.fieldOf("biomes")
+                                    .forGetter(AddFeaturesByConfigBiomeModifier::biomes),
+                            Codec.STRING.fieldOf("config_value")
+                                    .forGetter(AddFeaturesByConfigBiomeModifier::configValue),
+                            PlacedFeature.LIST_CODEC.fieldOf("features")
+                                    .forGetter(AddFeaturesByConfigBiomeModifier::features),
+                            GenerationStep.Decoration.CODEC.fieldOf("step")
+                                    .forGetter(AddFeaturesByConfigBiomeModifier::step)
+                    ).apply(instance, AddFeaturesByConfigBiomeModifier::new)).codec()
+            );
+
     public static final RegistryObject<Codec<? extends BiomeModifier>> ADD_FEATURES_BY_TEMPERATURE_CONFIGURABLE =
             BIOME_MODIFIER_SERIALIZERS.register("add_features_by_temperature_configurable", () ->
                     RecordCodecBuilder.<AddFeaturesByTemperatureConfigBiomeModifier>mapCodec(instance -> instance.group(
