@@ -69,7 +69,7 @@ public final class RootFruitBlock extends BushBlock implements BonemealableBlock
     }
 
     @Override
-    protected VoxelShape getShape(BlockState state, BlockGetter level, BlockPos pos, CollisionContext context) {
+    public VoxelShape getShape(BlockState state, BlockGetter level, BlockPos pos, CollisionContext context) {
         int age = state.getValue(AGE);
         return switch (state.getValue(FACING)) {
             case UP -> UP_SHAPES[age];
@@ -87,7 +87,7 @@ public final class RootFruitBlock extends BushBlock implements BonemealableBlock
     }
 
     @Override
-    protected BlockState updateShape(
+    public BlockState updateShape(
             BlockState state,
             Direction direction,
             BlockState neighborState,
@@ -118,7 +118,7 @@ public final class RootFruitBlock extends BushBlock implements BonemealableBlock
     }
 
     @Override
-    public boolean isValidBonemealTarget(LevelReader level, BlockPos pos, BlockState state) {
+    public boolean isValidBonemealTarget(LevelReader level, BlockPos pos, BlockState state, boolean isClient) {
         return !isFullyGrown(state);
     }
 
