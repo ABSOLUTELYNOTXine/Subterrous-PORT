@@ -6,6 +6,8 @@ import net.hecco.subterrous.definition.worldgen.feature.rootwood.RootwoodFeature
 import net.hecco.subterrous.definition.worldgen.feature.rootwood.UpsideDownRootwoodFeature;
 import net.hecco.subterrous.definition.worldgen.feature.lichen_growth.LichenGrowthFeature;
 import net.hecco.subterrous.definition.worldgen.feature.lichen_growth.LichenGrowthFeatureConfig;
+import net.hecco.subterrous.definition.worldgen.feature.strata_ore.StrataOreFeature;
+import net.hecco.subterrous.definition.worldgen.feature.strata_ore.StrataOreConfiguration;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.world.level.levelgen.feature.Feature;
 import net.minecraftforge.eventbus.api.IEventBus;
@@ -22,6 +24,9 @@ public final class STWorldgenFeatures {
 
     public static final net.minecraftforge.registries.RegistryObject<Feature<?>> LICHEN_GROWTH =
             FEATURES.register("lichen_growth", () -> new LichenGrowthFeature(LichenGrowthFeatureConfig.CODEC));
+
+    public static final net.minecraftforge.registries.RegistryObject<Feature<?>> STRATA_ORE =
+            FEATURES.register("strata_ore", () -> new StrataOreFeature(StrataOreConfiguration.CODEC));
 
     private STWorldgenFeatures() {
     }
