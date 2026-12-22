@@ -1,0 +1,9 @@
+{
+  "type": "subterrous:add_features_by_config",
+  "config_value": "dripstoneCavesArkoseStrataCanGenerate",
+  "biomes": "minecraft:dripstone_caves",
+  "features": [
+    "subterrous:ore_arkose_strata"
+  ],
+  "step": "underground_ores"
+}
