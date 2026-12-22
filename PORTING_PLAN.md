@@ -18,7 +18,7 @@ The new Forge 1.20.1 implementation starts in `src/main/java` and `src/main/reso
 
 ## Current port status (verified by CI)
 
-Last verified baseline: GitHub Actions run #61, commit `42d83c7fc9ba42e4aad7911ac46120bc2a8abcf3`.
+Main-branch baseline: GitHub Actions run #61, commit `42d83c7fc9ba42e4aad7911ac46120bc2a8abcf3`. The separate draft port branch `port/noncombat-worldgen-and-foundation` passed the full Windows Forge build in CI #106 at commit `3ddd63c67600e182dd364d5ad1786b69784fb869`.
 
 - ForgeGradle 6.x build targets Minecraft 1.20.1, Forge 47.4.28 and Java 17.
 - Windows 2022 CI completed `clean build` successfully.
@@ -27,7 +27,7 @@ Last verified baseline: GitHub Actions run #61, commit `42d83c7fc9ba42e4aad7911a
 - Initial block catalog is registered through Forge: rootwood/virid building families, several stone families, marlstone variants, amethyst/citrine/ametrine decorative families, wolfram ore/block, marl, grus and pillar blocks.
 - Basic sound and simple-particle registration is present.
 
-Not ported yet: most original custom block classes and block entities, the broader item and recipe catalog, entities, biome definitions, geological and structure worldgen, redstone devices, fog/render hooks, GUI, and compatibility integrations. The in-progress branch now registers rootwood configured-feature keys and Forge tree growers; the remaining feature families are still unported.
+Still unported: most of the original custom block/entity catalog, the broader item and recipe catalog, geological strata/geodes and structures, redstone devices, fog/render hooks, GUI, and compatibility integrations. The draft branch now contains several complete non-combat vertical slices described below; compile success does not imply that the remainder of the mod is ported.
 
 The original 1.21.1 modules under `common/`, `fabric/` and `neoforge/` remain source references and are not part of the root Forge compilation. Complex classes were deliberately not copied into the Forge source set before their 1.20.1 dependencies and APIs are ported.
 
@@ -83,13 +83,19 @@ The draft branch `port/noncombat-worldgen-and-foundation` tracks additional Forg
 
 ### Rootwood vegetation
 
-- Forge DeferredRegister entries for the rootwood and upside-down rootwood feature types.
-- Forge DeferredRegister entries for rootwood and upside-down rootwood feature types, plus configured-feature keys and target-version AbstractTreeGrower adapters.
+- Forge DeferredRegister entries for rootwood and upside-down rootwood feature types, configured-feature keys and target-version `AbstractTreeGrower` adapters.
 - Target-version configured/placed data preserves the source weighted count and the directional environment scan for finding floor or ceiling support.
 - Rootwood trunk, four cardinal branch levels, vertical continuations, tertiary branches, fruit and hanging-root generation use the feature context's deterministic random source.
 - Root fruit block states, shapes, orientation, growth, bonemeal behaviour and age-gated explosion-decay loot.
 - Rootwood rootlet floor/ceiling placement, support validation, bonemeal growth and source-compatible tree-grower selection.
 - Existing shared/generated rootwood assets are carried forward rather than replaced with placeholder models.
+
+### Conferva and Moss Setae
+
+- Conferva has a Forge block registration and water-placeable item, with its source loot table and the matching lush-caves world-generation feature.
+- Its biome modifier uses the local config-gated Forge serializer and `generation.conferva_can_generate`.
+- Moss Setae and Tall Moss Setae use dedicated block classes, source plantable-on tags, source loot behaviour and the shared vegetation assets.
+- The bonemeal spread implementation is bounded to 32 placement attempts; it does not use the upstream unbounded retry loop.
 
 ### Cave lichen
 
@@ -100,9 +106,29 @@ The draft branch `port/noncombat-worldgen-and-foundation` tracks additional Forg
 - Colored lichen modifiers use a local Forge `BiomeModifier` serializer with the source temperature ranges: ochre 1.5–5.0, rufous 0.85–1.5, verdant 0.4–0.85 and bice -5–0.4.
 - A Forge common config value `generation.colored_lichens_generate` preserves the source `coloredLichensGenerate` switch and defaults to enabled; it requires a world restart.
 - Configured/placed features, waterlogged isidia and source-style face-count loot tables are included.
-- The diagnostic branch also adds Golden Root Fruit with its source food effects, shaped recipe, recipe unlock and consumption advancement. A dedicated creative tab exposes only the currently ported non-combat content.
 
-The target Forge build has passed Windows CI #81 for the rootwood, rootlet, lichen and temperature-biome-modifier changes. A later queued build covers the exact source environment-scan placement data and the new food/creative-tab work. Compilation does not establish runtime world-generation parity; a fresh-world and client/server launch check is still required.
+### Lush Caves azaleas and lilies
+
+- Added the white and yellow azalea block variants, matching leaves and potted blocks, plus pink/white/yellow azalea lilies.
+- The lily item preserves the source placement flow for floor blocks and source water. Flower amount and facing variants are retained in configured-feature state providers.
+- White and yellow tree growers resolve their own configured features, which use the shared virid trunk and their respective leaf providers.
+- The source Perlin-noise selector is registered as a Forge feature. Its configured feature chooses pink, white or yellow azalea patches and a separate selector chooses the three lily colours.
+- The source noise seed is a 64-bit value (2585292682354); the Forge port decodes it as a long, avoiding truncation through the source's narrower Codec.INT.
+- Config-gated Forge biome modifiers preserve `overhauledLushCavesVegetation` and `azaleaLiliesCanGenerate`. The source temperature-colour selector remains separate.
+- Original replaceable-block tags, azalea/lily loot tables, and the existing generated block/item models and textures are included. A source loot-table typo that made white azalea leaves drop yellow leaves was corrected.
+
+### Food, item presentation and configuration
+
+- Golden Root Fruit preserves the source rarity, food values and effects, with shaped recipe, recipe unlock advancement and consumption advancement.
+- The dedicated creative tab exposes the currently ported non-combat content.
+- Forge common config options preserve the source switches for coloured lichens, Conferva patches, overhauled lush-caves vegetation and azalea lilies.
+
+### Verification state
+
+- Windows GitHub Actions CI #106: `clean build` passed for the complete current draft branch at commit `3ddd63c67600e182dd364d5ad1786b69784fb869` using Java 17 and Forge 47.4.28.
+- The JSON resources for azalea selectors, configured/placed features, biome modifiers and tags were also parsed successfully as JSON.
+- This is **BUILT**, not runtime-verified: there has not yet been a client/server launch or a fresh-world inspection of feature placement, block interactions or saved-world behaviour. Those checks remain mandatory before calling these systems complete.
+- Separately, 1N0F CI #568 passes the engine's own tests, but its generated full-Subterrous source set still reports 1,891 compiler diagnostics across 216 Java files, so no generated Forge JAR is claimed. That broad benchmark is not the same source tree as this manually ported Forge branch.
 
 ## Current no-lib target state
 
