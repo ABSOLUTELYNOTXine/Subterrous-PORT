@@ -1,0 +1,31 @@
+{
+  "parent": "subterrous:obtain_root_fruit",
+  "criteria": {
+    "eat_golden_root_fruit": {
+      "conditions": {
+        "item": {
+          "items": [
+            "subterrous:golden_root_fruit"
+          ]
+        }
+      },
+      "trigger": "minecraft:consume_item"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.subterrous.eat_golden_root_fruit.description"
+    },
+    "icon": {
+      "item": "subterrous:golden_root_fruit"
+    },
+    "title": {
+      "translate": "advancement.subterrous.eat_golden_root_fruit"
+    }
+  },
+  "requirements": [
+    [
+      "eat_golden_root_fruit"
+    ]
+  ]
+}
