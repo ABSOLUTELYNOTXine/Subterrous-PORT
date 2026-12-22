@@ -5,7 +5,9 @@
       "conditions": {
         "items": [
           {
-            "items": "subterrous:citrine_rose"
+            "items": [
+              "subterrous:citrine_rose"
+            ]
           }
         ]
       },
@@ -17,8 +19,7 @@
       "translate": "advancement.subterrous.obtain_citrine_rose.description"
     },
     "icon": {
-      "count": 1,
-      "id": "subterrous:citrine_rose"
+      "item": "subterrous:citrine_rose"
     },
     "title": {
       "translate": "advancement.subterrous.obtain_citrine_rose"
