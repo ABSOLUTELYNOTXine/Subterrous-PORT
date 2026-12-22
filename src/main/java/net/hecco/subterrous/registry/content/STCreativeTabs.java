@@ -13,6 +13,9 @@ public final class STCreativeTabs {
             .displayItems((parameters, output) -> {
                 output.accept(STItems.ROOT_FRUIT.get());
                 output.accept(STItems.GOLDEN_ROOT_FRUIT.get());
+                output.accept(STItems.CONFERVA.get());
+                output.accept(STBlocks.MOSS_SETAE.get());
+                output.accept(STBlocks.TALL_MOSS_SETAE.get());
 
                 output.accept(STBlocks.ROOTWOOD_DOOR.get());
                 output.accept(STBlocks.ROOTWOOD.getBlock("rootwood_log").get());
