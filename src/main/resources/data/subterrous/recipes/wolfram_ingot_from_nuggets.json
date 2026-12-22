@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "wolfram_ingot",
+  "key": {
+    "#": {
+      "item": "subterrous:wolfram_nugget"
+    }
+  },
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "result": {
+    "count": 1,
+    "item": "subterrous:wolfram_ingot"
+  }
+}
