@@ -14,7 +14,10 @@ public final class STGenerationRegistries {
             ResourceKey.create(Registries.CONFIGURED_FEATURE, new ResourceLocation(SubterrousForge.MOD_ID, "rootwood"));
     public static final ResourceKey<ConfiguredFeature<?, ?>> UPSIDE_DOWN_ROOTWOOD =
             ResourceKey.create(Registries.CONFIGURED_FEATURE, new ResourceLocation(SubterrousForge.MOD_ID, "upside_down_rootwood"));
-
+    public static final ResourceKey<ConfiguredFeature<?, ?>> YELLOW_AZALEA_TREE =
+            ResourceKey.create(Registries.CONFIGURED_FEATURE, new ResourceLocation(SubterrousForge.MOD_ID, "yellow_azalea_tree"));
+    public static final ResourceKey<ConfiguredFeature<?, ?>> WHITE_AZALEA_TREE =
+            ResourceKey.create(Registries.CONFIGURED_FEATURE, new ResourceLocation(SubterrousForge.MOD_ID, "white_azalea_tree"));
 
     public static final ResourceKey<PlacedFeature> ORE_ARKOSE_STRATA = placedFeature("ore_arkose_strata");
     public static final ResourceKey<PlacedFeature> ORE_DACITE = placedFeature("ore_dacite");
@@ -25,6 +28,8 @@ public final class STGenerationRegistries {
     public static final ResourceKey<PlacedFeature> SHORE_SHALE = placedFeature("shore_shale");
     public static final ResourceKey<PlacedFeature> DISK_MARL = placedFeature("disk_marl");
     public static final ResourceKey<PlacedFeature> DISK_OCEAN_MARL = placedFeature("disk_ocean_marl");
+    public static final ResourceKey<PlacedFeature> AZALEAS = placedFeature("azaleas");
+    public static final ResourceKey<PlacedFeature> AZALEA_LILIES = placedFeature("azalea_lilies");
 
     private static ResourceKey<PlacedFeature> placedFeature(String name) {
         return ResourceKey.create(
@@ -35,6 +40,8 @@ public final class STGenerationRegistries {
 
     public static final AbstractTreeGrower ROOTWOOD_GROWER = new RootwoodTreeGrower(ROOTWOOD);
     public static final AbstractTreeGrower UPSIDE_DOWN_ROOTWOOD_GROWER = new RootwoodTreeGrower(UPSIDE_DOWN_ROOTWOOD);
+    public static final AbstractTreeGrower YELLOW_AZALEA_GROWER = new RootwoodTreeGrower(YELLOW_AZALEA_TREE);
+    public static final AbstractTreeGrower WHITE_AZALEA_GROWER = new RootwoodTreeGrower(WHITE_AZALEA_TREE);
 
     private STGenerationRegistries() {
     }
