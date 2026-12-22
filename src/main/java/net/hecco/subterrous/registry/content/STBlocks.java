@@ -56,7 +56,7 @@ public final class STBlocks {
     );
     public static final Supplier<Block> MOSS_SETAE = registerBlock(
             "moss_setae",
-            () -> new SetaeBlock(BlockBehaviour.Properties.copy(Blocks.SHORT_GRASS).sound(SoundType.WET_GRASS))
+            () -> new SetaeBlock(BlockBehaviour.Properties.copy(Blocks.GRASS).sound(SoundType.WET_GRASS))
     );
     public static final Supplier<Block> TALL_MOSS_SETAE = registerBlock(
             "tall_moss_setae",
