@@ -9,6 +9,9 @@ public final class STConfig {
     public static final ForgeConfigSpec.BooleanValue OVERHAULED_LUSH_CAVES_VEGETATION;
     public static final ForgeConfigSpec.BooleanValue AZALEA_LILIES_CAN_GENERATE;
     public static final ForgeConfigSpec.BooleanValue ARKOSE_STRATA_CAN_GENERATE;
+    public static final ForgeConfigSpec.BooleanValue CITRINE_GEODES_CAN_GENERATE;
+    public static final ForgeConfigSpec.BooleanValue AMETRINE_GEODES_CAN_GENERATE;
+    public static final ForgeConfigSpec.BooleanValue BUDDING_AMETRINE_CAN_CONVERT;
 
     static {
         ForgeConfigSpec.Builder builder = new ForgeConfigSpec.Builder();
@@ -33,6 +36,21 @@ public final class STConfig {
                 .comment("Allow arkose strata to generate in dripstone caves.")
                 .worldRestart()
                 .define("dripstone_caves_arkose_strata_can_generate", true);
+        builder.pop();
+
+        builder.push("amethyst_and_citrine");
+        CITRINE_GEODES_CAN_GENERATE = builder
+                .comment("Allow citrine geodes to generate in Subterrous caves.")
+                .worldRestart()
+                .define("citrine_geodes_can_generate", true);
+        AMETRINE_GEODES_CAN_GENERATE = builder
+                .comment("Allow ametrine geodes to generate in Subterrous caves.")
+                .worldRestart()
+                .define("ametrine_geodes_can_generate", true);
+        BUDDING_AMETRINE_CAN_CONVERT = builder
+                .comment("Allow budding ametrine to convert nearby amethyst and citrine blocks.")
+                .worldRestart()
+                .define("budding_ametrine_can_convert", true);
         builder.pop();
         COMMON_SPEC = builder.build();
     }
