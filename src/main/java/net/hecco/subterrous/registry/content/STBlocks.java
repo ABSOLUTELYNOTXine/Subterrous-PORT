@@ -3,6 +3,7 @@ package net.hecco.subterrous.registry.content;
 import net.hecco.subterrous.SubterrousForge;
 import net.hecco.subterrous.definition.block.RootFruitBlock;
 import net.hecco.subterrous.definition.block.RootwoodRootletBlock;
+import net.hecco.subterrous.definition.block.IsidiaBlock;
 import net.hecco.subterrous.registry.Mineables;
 import net.hecco.subterrous.registry.MinMiningToolTier;
 import net.hecco.subterrous.registry.STBlockFamilyCreator;
@@ -17,6 +18,7 @@ import net.minecraft.world.level.block.SandBlock;
 import net.minecraft.world.level.block.DropExperienceBlock;
 import net.minecraft.world.level.block.DoorBlock;
 import net.minecraft.world.level.block.FlowerPotBlock;
+import net.minecraft.world.level.block.GlowLichenBlock;
 import net.minecraft.world.level.block.RotatedPillarBlock;
 import net.minecraft.world.level.block.SoundType;
 import net.minecraft.world.level.block.state.BlockBehaviour;
@@ -37,6 +39,59 @@ public final class STBlocks {
     public static final ArrayList<Supplier<Block>> NEEDS_IRON_TOOL = new ArrayList<>();
     public static final ArrayList<Supplier<Block>> NEEDS_DIAMOND_TOOL = new ArrayList<>();
     private static final Map<DyeColor, STBlockFamilyCreator> DYED_MARLSTONE = new HashMap<>();
+
+    public static final Supplier<Block> GLOW_ISIDIA = registerBlock(
+            "glow_isidia",
+            () -> new IsidiaBlock(BlockBehaviour.Properties.copy(Blocks.GLOW_LICHEN).lightLevel(state -> 7))
+    );
+    public static final Supplier<Block> OCHRE_LICHEN = registerBlock(
+            "ochre_lichen",
+            () -> new GlowLichenBlock(BlockBehaviour.Properties.of().mapColor(MapColor.TERRACOTTA_YELLOW)
+                    .replaceable().noCollission().strength(0.2F).sound(SoundType.GLOW_LICHEN)
+                    .pushReaction(PushReaction.DESTROY))
+    );
+    public static final Supplier<Block> OCHRE_ISIDIA = registerBlock(
+            "ochre_isidia",
+            () -> new IsidiaBlock(BlockBehaviour.Properties.of().mapColor(MapColor.TERRACOTTA_YELLOW)
+                    .replaceable().noCollission().strength(0.2F).sound(SoundType.GLOW_LICHEN)
+                    .pushReaction(PushReaction.DESTROY))
+    );
+    public static final Supplier<Block> RUFOUS_LICHEN = registerBlock(
+            "rufous_lichen",
+            () -> new GlowLichenBlock(BlockBehaviour.Properties.of().mapColor(MapColor.TERRACOTTA_RED)
+                    .replaceable().noCollission().strength(0.2F).sound(SoundType.GLOW_LICHEN)
+                    .pushReaction(PushReaction.DESTROY))
+    );
+    public static final Supplier<Block> RUFOUS_ISIDIA = registerBlock(
+            "rufous_isidia",
+            () -> new IsidiaBlock(BlockBehaviour.Properties.of().mapColor(MapColor.TERRACOTTA_RED)
+                    .replaceable().noCollission().strength(0.2F).sound(SoundType.GLOW_LICHEN)
+                    .pushReaction(PushReaction.DESTROY))
+    );
+    public static final Supplier<Block> VERDANT_LICHEN = registerBlock(
+            "verdant_lichen",
+            () -> new GlowLichenBlock(BlockBehaviour.Properties.of().mapColor(MapColor.TERRACOTTA_GREEN)
+                    .replaceable().noCollission().strength(0.2F).sound(SoundType.GLOW_LICHEN)
+                    .pushReaction(PushReaction.DESTROY))
+    );
+    public static final Supplier<Block> VERDANT_ISIDIA = registerBlock(
+            "verdant_isidia",
+            () -> new IsidiaBlock(BlockBehaviour.Properties.of().mapColor(MapColor.TERRACOTTA_GREEN)
+                    .replaceable().noCollission().strength(0.2F).sound(SoundType.GLOW_LICHEN)
+                    .pushReaction(PushReaction.DESTROY))
+    );
+    public static final Supplier<Block> BICE_LICHEN = registerBlock(
+            "bice_lichen",
+            () -> new GlowLichenBlock(BlockBehaviour.Properties.of().mapColor(MapColor.CLAY)
+                    .replaceable().noCollission().strength(0.2F).sound(SoundType.GLOW_LICHEN)
+                    .pushReaction(PushReaction.DESTROY))
+    );
+    public static final Supplier<Block> BICE_ISIDIA = registerBlock(
+            "bice_isidia",
+            () -> new IsidiaBlock(BlockBehaviour.Properties.of().mapColor(MapColor.CLAY)
+                    .replaceable().noCollission().strength(0.2F).sound(SoundType.GLOW_LICHEN)
+                    .pushReaction(PushReaction.DESTROY))
+    );
 
     public static final Supplier<Block> ROOT_FRUIT = STRegistries.registerBlockNoItem("root_fruit",
             () -> new RootFruitBlock(BlockBehaviour.Properties.of().sound(SoundType.AZALEA)
