@@ -44,6 +44,11 @@ public final class STItems {
             () -> new AzaleaLilyItem((net.hecco.subterrous.definition.block.AzaleaLiliesBlock) STBlocks.YELLOW_AZALEA_LILIES.get(), new Item.Properties())
     );
 
+    public static final Supplier<Item> CITRINE_SHARD = STRegistries.registerItem(
+            "citrine_shard",
+            () -> new Item(new Item.Properties())
+    );
+
     public static final Supplier<Item> GOLDEN_ROOT_FRUIT = STRegistries.registerItem(
             "golden_root_fruit",
             () -> new Item(
