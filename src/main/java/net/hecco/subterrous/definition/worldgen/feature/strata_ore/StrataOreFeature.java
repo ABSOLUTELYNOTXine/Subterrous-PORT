@@ -41,11 +41,12 @@ public final class StrataOreFeature extends Feature<StrataOreConfiguration> {
         double startY = origin.getY();
         double endY = origin.getY();
 
+        int verticalRadius = random.nextFloat() < 0.2F ? 2 : 1;
         int minX = origin.getX() - Mth.ceil(horizontalRadius) - margin;
-        int minY = origin.getY() - 2;
+        int minY = origin.getY() - verticalRadius;
         int minZ = origin.getZ() - Mth.ceil(horizontalRadius) - margin;
         int width = 2 * (Mth.ceil(horizontalRadius) + margin);
-        int height = 5;
+        int height = 2 * verticalRadius + 1;
 
         WorldGenLevel level = context.level();
         for (int x = minX; x <= minX + width; x++) {
@@ -65,7 +66,8 @@ public final class StrataOreFeature extends Feature<StrataOreConfiguration> {
                             minY,
                             minZ,
                             width,
-                            height
+                            height,
+                            verticalRadius
                     );
                 }
             }
@@ -88,10 +90,10 @@ public final class StrataOreFeature extends Feature<StrataOreConfiguration> {
             int minY,
             int minZ,
             int width,
-            int height
+            int height,
+            int verticalRadius
     ) {
         int size = config.size;
-        int verticalRadius = random.nextFloat() < 0.2F ? 2 : 1;
         double[] ellipsoids = new double[size * 4];
 
         for (int index = 0; index < size; index++) {
