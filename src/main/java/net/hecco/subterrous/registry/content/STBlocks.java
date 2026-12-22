@@ -2,9 +2,11 @@ package net.hecco.subterrous.registry.content;
 
 import net.hecco.subterrous.SubterrousForge;
 import net.hecco.subterrous.definition.block.RootFruitBlock;
+import net.hecco.subterrous.definition.block.RootwoodRootletBlock;
 import net.hecco.subterrous.registry.Mineables;
 import net.hecco.subterrous.registry.MinMiningToolTier;
 import net.hecco.subterrous.registry.STBlockFamilyCreator;
+import net.hecco.subterrous.registry.STGenerationRegistries;
 import net.hecco.subterrous.registry.STRegistries;
 import net.hecco.subterrous.registry.misc.STBlockItemRegistries;
 import net.minecraft.util.valueproviders.UniformInt;
@@ -14,6 +16,7 @@ import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.SandBlock;
 import net.minecraft.world.level.block.DropExperienceBlock;
 import net.minecraft.world.level.block.DoorBlock;
+import net.minecraft.world.level.block.FlowerPotBlock;
 import net.minecraft.world.level.block.RotatedPillarBlock;
 import net.minecraft.world.level.block.SoundType;
 import net.minecraft.world.level.block.state.BlockBehaviour;
@@ -38,6 +41,20 @@ public final class STBlocks {
     public static final Supplier<Block> ROOT_FRUIT = STRegistries.registerBlockNoItem("root_fruit",
             () -> new RootFruitBlock(BlockBehaviour.Properties.of().sound(SoundType.AZALEA)
                     .noCollission().noOcclusion().pushReaction(PushReaction.DESTROY).randomTicks()));
+
+    public static final Supplier<Block> ROOTWOOD_ROOTLET = STRegistries.registerBlockNoItem(
+            "rootwood_rootlet",
+            () -> new RootwoodRootletBlock(
+                    STGenerationRegistries.ROOTWOOD_GROWER,
+                    STGenerationRegistries.UPSIDE_DOWN_ROOTWOOD_GROWER,
+                    BlockBehaviour.Properties.of().mapColor(MapColor.PLANT).randomTicks()
+                            .noCollission().instabreak().sound(SoundType.GRASS).pushReaction(PushReaction.DESTROY)
+            )
+    );
+    public static final Supplier<Block> POTTED_ROOTWOOD_ROOTLET = STRegistries.registerBlockNoItem(
+            "potted_rootwood_rootlet",
+            () -> new FlowerPotBlock(ROOTWOOD_ROOTLET.get(), BlockBehaviour.Properties.copy(Blocks.FLOWER_POT))
+    );
 
     public static final Supplier<Block> MARL = registerBlock("marl", Mineables.SHOVEL,
             () -> new Block(BlockBehaviour.Properties.copy(Blocks.CLAY).strength(0.8F)));
