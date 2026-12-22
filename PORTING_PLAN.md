@@ -107,6 +107,15 @@ The draft branch `port/noncombat-worldgen-and-foundation` tracks additional Forg
 - A Forge common config value `generation.colored_lichens_generate` preserves the source `coloredLichensGenerate` switch and defaults to enabled; it requires a world restart.
 - Configured/placed features, waterlogged isidia and source-style face-count loot tables are included.
 
+### Glimmering Rosebud and Citrine Rose
+
+- Added Glimmering Rosebud crop states, its Lush Caves configured/placed feature, config-gated Forge biome modifier, support tag, potted variant and loot tables.
+- Glimmering Rosebud grows only on budding Citrine/Ametrine blocks, advances through the three source visual stages, and becomes a fully charged Citrine Rose.
+- Citrine Rose and its potted form retain the source 0–8 charge state, daylight-based charging, light-level output and the charge-dependent glimmer/bloom particles.
+- The source `CitrineRoseBlockEntity` also searches for tagged entities and applies fire damage. That entity-targeting/damage system is deliberately **not ported** in this non-combat branch. Consequently the rose has no entity-targeting radius, ignition/depletion loop or source use-trigger advancement; its charge remains a visual/growth state.
+- The potted rose charges independently using the same daylight rules and retains the source potted blockstate/model variants.
+- Obtain advancements for the two plant stages are included using the 1.20.1 item-predicate and icon schema.
+
 ### Citrine and Ametrine crystal growth
 
 - Registered Citrine and Ametrine base blocks, budding variants, facing/waterlogged crystal buds, and final clusters.
@@ -143,7 +152,7 @@ The draft branch `port/noncombat-worldgen-and-foundation` tracks additional Forg
 
 ### Verification state
 
-- Windows GitHub Actions CI #119: `clean build` passed for the complete current draft branch at commit `20316ac87f60acefe844453b7c0c3c9da7b05659` using Java 17 and Forge 47.4.28. This run includes geological modifiers, Citrine/Ametrine crystal blocks and both geode feature graphs.
+- Windows GitHub Actions CI #129: `clean build` passed for the complete current draft branch at commit `f72e43300bc715c7bdd1f3bee25d581faab10163` using Java 17 and Forge 47.4.28. This run includes geological modifiers, Citrine/Ametrine crystal blocks and both geode feature graphs, plus Glimmering Rosebud and the non-combat Citrine Rose charge/visual cycle.
 - The JSON resources for azalea selectors, configured/placed features, biome modifiers and tags were also parsed successfully as JSON.
 - This is **BUILT**, not runtime-verified: there has not yet been a client/server launch or a fresh-world inspection of feature placement, block interactions or saved-world behaviour. Those checks remain mandatory before calling these systems complete.
 - Separately, 1N0F CI #568 passes the engine's own tests, but its generated full-Subterrous source set still reports 1,891 compiler diagnostics across 216 Java files, so no generated Forge JAR is claimed. That broad benchmark is not the same source tree as this manually ported Forge branch.
