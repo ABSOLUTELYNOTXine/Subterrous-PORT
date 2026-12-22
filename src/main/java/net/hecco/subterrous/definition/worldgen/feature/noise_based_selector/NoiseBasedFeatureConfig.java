@@ -21,17 +21,17 @@ public final class NoiseBasedFeatureConfig implements FeatureConfiguration {
                             .forGetter(config -> config.features),
                     Codec.DOUBLE.fieldOf("noise_factor")
                             .forGetter(config -> config.noiseFactor),
-                    Codec.INT.fieldOf("noise_seed")
+                    Codec.LONG.fieldOf("noise_seed")
                             .forGetter(config -> config.seed)
             ).apply(instance, NoiseBasedFeatureConfig::new)
     );
 
     public final List<NoiseSelection> features;
     public final double noiseFactor;
-    public final int seed;
+    public final long seed;
     public final PerlinNoise noise;
 
-    public NoiseBasedFeatureConfig(List<NoiseSelection> features, double noiseFactor, int seed) {
+    public NoiseBasedFeatureConfig(List<NoiseSelection> features, double noiseFactor, long seed) {
         this.features = List.copyOf(features);
         this.noiseFactor = noiseFactor;
         this.seed = seed;
