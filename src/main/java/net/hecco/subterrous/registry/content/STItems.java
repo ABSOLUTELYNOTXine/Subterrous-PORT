@@ -7,6 +7,7 @@ import net.minecraft.world.food.FoodProperties;
 import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.Rarity;
+import net.minecraft.world.item.PlaceOnWaterBlockItem;
 
 import java.util.function.Supplier;
 
@@ -22,6 +23,11 @@ public final class STItems {
                                     .build()
                     )
             )
+    );
+
+    public static final Supplier<Item> CONFERVA = STRegistries.registerItem(
+            "conferva",
+            () -> new PlaceOnWaterBlockItem(STBlocks.CONFERVA.get(), new Item.Properties())
     );
 
     public static final Supplier<Item> GOLDEN_ROOT_FRUIT = STRegistries.registerItem(
