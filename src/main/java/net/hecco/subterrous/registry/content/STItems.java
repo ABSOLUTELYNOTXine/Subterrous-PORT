@@ -49,6 +49,27 @@ public final class STItems {
             () -> new Item(new Item.Properties())
     );
 
+    public static final Supplier<Item> MARL_BALL = STRegistries.registerItem(
+            "marl_ball",
+            () -> new Item(new Item.Properties())
+    );
+    public static final Supplier<Item> GRAY_BRICK = STRegistries.registerItem(
+            "gray_brick",
+            () -> new Item(new Item.Properties())
+    );
+    public static final Supplier<Item> RAW_WOLFRAM = STRegistries.registerItem(
+            "raw_wolfram",
+            () -> new Item(new Item.Properties())
+    );
+    public static final Supplier<Item> WOLFRAM_INGOT = STRegistries.registerItem(
+            "wolfram_ingot",
+            () -> new Item(new Item.Properties())
+    );
+    public static final Supplier<Item> WOLFRAM_NUGGET = STRegistries.registerItem(
+            "wolfram_nugget",
+            () -> new Item(new Item.Properties())
+    );
+
     public static final Supplier<Item> GOLDEN_ROOT_FRUIT = STRegistries.registerItem(
             "golden_root_fruit",
             () -> new Item(
