@@ -8,6 +8,7 @@ public final class STConfig {
     public static final ForgeConfigSpec.BooleanValue CONFERVA_CAN_GENERATE;
     public static final ForgeConfigSpec.BooleanValue OVERHAULED_LUSH_CAVES_VEGETATION;
     public static final ForgeConfigSpec.BooleanValue AZALEA_LILIES_CAN_GENERATE;
+    public static final ForgeConfigSpec.BooleanValue ARKOSE_STRATA_CAN_GENERATE;
 
     static {
         ForgeConfigSpec.Builder builder = new ForgeConfigSpec.Builder();
@@ -28,6 +29,10 @@ public final class STConfig {
                 .comment("Allow colored azalea lilies to generate in lush caves.")
                 .worldRestart()
                 .define("azalea_lilies_can_generate", true);
+        ARKOSE_STRATA_CAN_GENERATE = builder
+                .comment("Allow arkose strata to generate in dripstone caves.")
+                .worldRestart()
+                .define("dripstone_caves_arkose_strata_can_generate", true);
         builder.pop();
         COMMON_SPEC = builder.build();
     }
