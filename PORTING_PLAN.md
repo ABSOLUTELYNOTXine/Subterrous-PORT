@@ -77,6 +77,29 @@ Each group must compile before the next group is added. Do not mark a subsystem 
 The port must not retain `net.hecco.nexuslib` imports in its Forge source set. The original `common/`, `fabric/`, and `neoforge/` trees remain reference material only.
 
 
+## Non-combat port work in progress
+
+The draft branch `port/noncombat-worldgen-and-foundation` tracks additional Forge 1.20.1 work independently from the verified main baseline. Its current scope is limited to non-combat content.
+
+### Rootwood vegetation
+
+- Forge DeferredRegister entries for the rootwood and upside-down rootwood feature types.
+- Target-version feature configuration and placement data.
+- Rootwood trunk, branch, fruit and hanging-root generation using the feature context's deterministic random source.
+- Root fruit block states, shapes, orientation, growth, bonemeal behaviour and loot.
+- Rootwood rootlet floor/ceiling placement, support validation, bonemeal growth and target-version AbstractTreeGrower adapters.
+- Existing shared/generated rootwood assets are used rather than replaced with placeholder models.
+
+### Cave lichen
+
+- Forge registrations for glow isidia and the ochre, rufous, verdant and bice lichen/isidia variants.
+- Target-version waterlogged IsidiaBlock and reusable lichen-growth feature/configuration.
+- Configured and placed feature data for all five source variants, with block loot tables.
+- The plain glow-lichen modifier is converted to Forge `forge:add_features`.
+- Colored lichen modifiers in the source use the custom `add_features_by_temperature_configurable` behavior and the `coloredLichensGenerate` setting. Their configured/placed features are retained, but automatic biome injection is not enabled until that condition is ported with equivalent semantics. Do not replace it with an unrestricted Overworld modifier.
+
+These changes are compile-tested through the PR workflow. Compilation does not establish runtime world-generation parity; a fresh-world check is still required.
+
 ## Current no-lib target state
 
 The root Forge source set contains local compatibility foundations rather than a NexusLib dependency:
