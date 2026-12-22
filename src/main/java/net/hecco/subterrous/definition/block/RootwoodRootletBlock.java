@@ -18,20 +18,21 @@ import net.minecraft.world.level.block.BushBlock;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.StateDefinition;
 import net.minecraft.world.level.block.state.properties.BooleanProperty;
+import net.minecraft.world.level.block.grower.AbstractTreeGrower;
 import net.minecraft.world.phys.shapes.CollisionContext;
 import net.minecraft.world.phys.shapes.VoxelShape;
 
-import javax.annotation.Nullable;
+import org.jetbrains.annotations.Nullable;
 
 public final class RootwoodRootletBlock extends BushBlock implements BonemealableBlock {
     public static final BooleanProperty CEILING = BooleanProperty.create("ceiling");
 
-    private final net.minecraft.world.level.block.grower.AbstractTreeGrower generator;
-    private final net.minecraft.world.level.block.grower.AbstractTreeGrower ceilingGenerator;
+    private final AbstractTreeGrower generator;
+    private final AbstractTreeGrower ceilingGenerator;
 
     public RootwoodRootletBlock(
-            net.minecraft.world.level.block.grower.AbstractTreeGrower generator,
-            net.minecraft.world.level.block.grower.AbstractTreeGrower ceilingGenerator,
+            AbstractTreeGrower generator,
+            AbstractTreeGrower ceilingGenerator,
             Properties properties
     ) {
         super(properties);
