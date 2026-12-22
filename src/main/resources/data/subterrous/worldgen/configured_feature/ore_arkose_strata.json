@@ -1,0 +1,17 @@
+{
+  "type": "subterrous:strata_ore",
+  "config": {
+    "size": 64,
+    "targets": [
+      {
+        "state": {
+          "Name": "subterrous:arkose"
+        },
+        "target": {
+          "predicate_type": "minecraft:tag_match",
+          "tag": "minecraft:base_stone_overworld"
+        }
+      }
+    ]
+  }
+}
