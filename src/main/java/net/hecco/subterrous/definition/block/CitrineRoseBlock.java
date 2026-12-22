@@ -38,7 +38,7 @@ public final class CitrineRoseBlock extends BushBlock {
     }
 
     @Override
-    protected void randomTick(BlockState state, ServerLevel level, BlockPos pos, RandomSource random) {
+    public void randomTick(BlockState state, ServerLevel level, BlockPos pos, RandomSource random) {
         if (state.getValue(CHARGES) >= MAX_CHARGES
                 || random.nextInt(5) != 0
                 || level.getBrightness(LightLayer.SKY, pos) <= 10
@@ -78,7 +78,7 @@ public final class CitrineRoseBlock extends BushBlock {
     }
 
     @Override
-    protected VoxelShape getShape(BlockState state, BlockGetter level, BlockPos pos, CollisionContext context) {
+    public VoxelShape getShape(BlockState state, BlockGetter level, BlockPos pos, CollisionContext context) {
         return SHAPE;
     }
 
