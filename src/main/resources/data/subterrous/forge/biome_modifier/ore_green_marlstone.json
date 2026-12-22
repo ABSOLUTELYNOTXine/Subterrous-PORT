@@ -1,0 +1,8 @@
+{
+  "type": "forge:add_features",
+  "biomes": "minecraft:lush_caves",
+  "features": [
+    "subterrous:ore_green_marlstone"
+  ],
+  "step": "underground_ores"
+}
