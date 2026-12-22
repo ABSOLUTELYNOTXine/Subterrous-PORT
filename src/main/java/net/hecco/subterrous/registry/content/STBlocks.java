@@ -189,6 +189,7 @@ public final class STBlocks {
             "potted_citrine_rose",
             () -> new PottedCitrineRoseBlock(CITRINE_ROSE.get(),
                     BlockBehaviour.Properties.copy(Blocks.FLOWER_POT)
+                            .randomTicks()
                             .lightLevel(state -> state.getValue(PottedCitrineRoseBlock.CHARGES)))
     );
 
