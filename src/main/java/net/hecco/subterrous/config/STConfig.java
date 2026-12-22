@@ -6,6 +6,8 @@ public final class STConfig {
     public static final ForgeConfigSpec COMMON_SPEC;
     public static final ForgeConfigSpec.BooleanValue COLORED_LICHENS_GENERATE;
     public static final ForgeConfigSpec.BooleanValue CONFERVA_CAN_GENERATE;
+    public static final ForgeConfigSpec.BooleanValue OVERHAULED_LUSH_CAVES_VEGETATION;
+    public static final ForgeConfigSpec.BooleanValue AZALEA_LILIES_CAN_GENERATE;
 
     static {
         ForgeConfigSpec.Builder builder = new ForgeConfigSpec.Builder();
@@ -18,6 +20,14 @@ public final class STConfig {
                 .comment("Allow Conferva patches to generate in lush caves.")
                 .worldRestart()
                 .define("conferva_can_generate", true);
+        OVERHAULED_LUSH_CAVES_VEGETATION = builder
+                .comment("Allow the custom azalea vegetation patches to generate in lush caves.")
+                .worldRestart()
+                .define("overhauled_lush_caves_vegetation", true);
+        AZALEA_LILIES_CAN_GENERATE = builder
+                .comment("Allow colored azalea lilies to generate in lush caves.")
+                .worldRestart()
+                .define("azalea_lilies_can_generate", true);
         builder.pop();
         COMMON_SPEC = builder.build();
     }
