@@ -1,11 +1,13 @@
 {
-  "parent": "subterrous:obtain_geode_crystals",
+  "parent": "minecraft:recipes/root",
   "criteria": {
     "obtain_glimmering_rosebud": {
       "conditions": {
         "items": [
           {
-            "items": "subterrous:glimmering_rosebud"
+            "items": [
+              "subterrous:glimmering_rosebud"
+            ]
           }
         ]
       },
@@ -17,8 +19,7 @@
       "translate": "advancement.subterrous.obtain_glimmering_rosebud.description"
     },
     "icon": {
-      "count": 1,
-      "id": "subterrous:glimmering_rosebud"
+      "item": "subterrous:glimmering_rosebud"
     },
     "title": {
       "translate": "advancement.subterrous.obtain_glimmering_rosebud"
