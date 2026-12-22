@@ -7,6 +7,8 @@ import net.hecco.subterrous.definition.block.IsidiaBlock;
 import net.hecco.subterrous.definition.block.ConfervaBlock;
 import net.hecco.subterrous.definition.block.SetaeBlock;
 import net.hecco.subterrous.definition.block.TallSetaeBlock;
+import net.hecco.subterrous.definition.block.AzaleaLiliesBlock;
+import net.hecco.subterrous.definition.block.AzaleaVariantBlock;
 import net.hecco.subterrous.registry.Mineables;
 import net.hecco.subterrous.registry.MinMiningToolTier;
 import net.hecco.subterrous.registry.STBlockFamilyCreator;
@@ -22,6 +24,7 @@ import net.minecraft.world.level.block.DropExperienceBlock;
 import net.minecraft.world.level.block.DoorBlock;
 import net.minecraft.world.level.block.FlowerPotBlock;
 import net.minecraft.world.level.block.GlowLichenBlock;
+import net.minecraft.world.level.block.LeavesBlock;
 import net.minecraft.world.level.block.RotatedPillarBlock;
 import net.minecraft.world.level.block.SoundType;
 import net.minecraft.world.level.block.state.BlockBehaviour;
@@ -61,6 +64,47 @@ public final class STBlocks {
     public static final Supplier<Block> TALL_MOSS_SETAE = registerBlock(
             "tall_moss_setae",
             () -> new TallSetaeBlock(BlockBehaviour.Properties.copy(Blocks.TALL_GRASS).sound(SoundType.WET_GRASS))
+    );
+
+    public static final Supplier<Block> PINK_AZALEA_LILIES = STRegistries.registerBlockNoItem(
+            "pink_azalea_lilies",
+            () -> new AzaleaLiliesBlock(BlockBehaviour.Properties.copy(Blocks.PINK_PETALS))
+    );
+    public static final Supplier<Block> WHITE_AZALEA_LILIES = STRegistries.registerBlockNoItem(
+            "white_azalea_lilies",
+            () -> new AzaleaLiliesBlock(BlockBehaviour.Properties.copy(Blocks.PINK_PETALS))
+    );
+    public static final Supplier<Block> YELLOW_AZALEA_LILIES = STRegistries.registerBlockNoItem(
+            "yellow_azalea_lilies",
+            () -> new AzaleaLiliesBlock(BlockBehaviour.Properties.copy(Blocks.PINK_PETALS))
+    );
+
+    public static final Supplier<Block> YELLOW_AZALEA_LEAVES = registerBlock(
+            "yellow_azalea_leaves", Mineables.HOE,
+            () -> new LeavesBlock(BlockBehaviour.Properties.copy(Blocks.FLOWERING_AZALEA_LEAVES))
+    );
+    public static final Supplier<Block> YELLOW_AZALEA = registerBlock(
+            "yellow_azalea", Mineables.NONE,
+            () -> new AzaleaVariantBlock(STGenerationRegistries.YELLOW_AZALEA_GROWER,
+                    BlockBehaviour.Properties.copy(Blocks.FLOWERING_AZALEA))
+    );
+    public static final Supplier<Block> POTTED_YELLOW_AZALEA = STRegistries.registerBlockNoItem(
+            "potted_yellow_azalea",
+            () -> new FlowerPotBlock(YELLOW_AZALEA.get(), BlockBehaviour.Properties.copy(Blocks.POTTED_AZALEA))
+    );
+
+    public static final Supplier<Block> WHITE_AZALEA_LEAVES = registerBlock(
+            "white_azalea_leaves", Mineables.HOE,
+            () -> new LeavesBlock(BlockBehaviour.Properties.copy(Blocks.FLOWERING_AZALEA_LEAVES))
+    );
+    public static final Supplier<Block> WHITE_AZALEA = registerBlock(
+            "white_azalea", Mineables.NONE,
+            () -> new AzaleaVariantBlock(STGenerationRegistries.WHITE_AZALEA_GROWER,
+                    BlockBehaviour.Properties.copy(Blocks.FLOWERING_AZALEA))
+    );
+    public static final Supplier<Block> POTTED_WHITE_AZALEA = STRegistries.registerBlockNoItem(
+            "potted_white_azalea",
+            () -> new FlowerPotBlock(WHITE_AZALEA.get(), BlockBehaviour.Properties.copy(Blocks.POTTED_AZALEA))
     );
 
     public static final Supplier<Block> GLOW_ISIDIA = registerBlock(
