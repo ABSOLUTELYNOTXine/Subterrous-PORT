@@ -1,0 +1,49 @@
+package net.hecco.subterrous.registry.content;
+
+import net.hecco.subterrous.SubterrousForge;
+import net.hecco.subterrous.registry.STRegistries;
+import net.minecraft.network.chat.Component;
+import net.minecraft.world.item.CreativeModeTab;
+import net.minecraft.world.item.ItemStack;
+
+public final class STCreativeTabs {
+    private static final CreativeModeTab SUBTERROUS = CreativeModeTab.builder()
+            .title(Component.translatable("itemGroup.subterrous"))
+            .icon(() -> new ItemStack(STItems.ROOT_FRUIT.get()))
+            .displayItems((parameters, output) -> {
+                output.accept(STItems.ROOT_FRUIT.get());
+                output.accept(STItems.GOLDEN_ROOT_FRUIT.get());
+
+                output.accept(STBlocks.ROOTWOOD_DOOR.get());
+                output.accept(STBlocks.ROOTWOOD.getBlock("rootwood_log").get());
+                output.accept(STBlocks.ROOTWOOD.getBlock("rootwood").get());
+                output.accept(STBlocks.ROOTWOOD.getBlock("stripped_rootwood_log").get());
+                output.accept(STBlocks.ROOTWOOD.getBlock("stripped_rootwood").get());
+                output.accept(STBlocks.ROOTWOOD.getBlock("rootwood_planks").get());
+                output.accept(STBlocks.ROOTWOOD.getBlock("rootwood_stairs").get());
+                output.accept(STBlocks.ROOTWOOD.getBlock("rootwood_slab").get());
+                output.accept(STBlocks.ROOTWOOD.getBlock("rootwood_fence").get());
+                output.accept(STBlocks.ROOTWOOD.getBlock("rootwood_fence_gate").get());
+                output.accept(STBlocks.ROOTWOOD.getBlock("rootwood_trapdoor").get());
+                output.accept(STBlocks.ROOTWOOD.getBlock("rootwood_button").get());
+                output.accept(STBlocks.ROOTWOOD.getBlock("rootwood_pressure_plate").get());
+
+                output.accept(STBlocks.GLOW_ISIDIA.get());
+                output.accept(STBlocks.OCHRE_LICHEN.get());
+                output.accept(STBlocks.OCHRE_ISIDIA.get());
+                output.accept(STBlocks.RUFOUS_LICHEN.get());
+                output.accept(STBlocks.RUFOUS_ISIDIA.get());
+                output.accept(STBlocks.VERDANT_LICHEN.get());
+                output.accept(STBlocks.VERDANT_ISIDIA.get());
+                output.accept(STBlocks.BICE_LICHEN.get());
+                output.accept(STBlocks.BICE_ISIDIA.get());
+            })
+            .build();
+
+    private STCreativeTabs() {
+    }
+
+    public static void register() {
+        STRegistries.CREATIVE_TABS.register("subterrous", () -> SUBTERROUS);
+    }
+}
