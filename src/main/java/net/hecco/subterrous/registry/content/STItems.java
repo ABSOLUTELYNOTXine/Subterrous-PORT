@@ -1,6 +1,7 @@
 package net.hecco.subterrous.registry.content;
 
 import net.hecco.subterrous.registry.STRegistries;
+import net.hecco.subterrous.definition.item.AzaleaLilyItem;
 import net.minecraft.world.effect.MobEffectInstance;
 import net.minecraft.world.effect.MobEffects;
 import net.minecraft.world.food.FoodProperties;
@@ -28,6 +29,19 @@ public final class STItems {
     public static final Supplier<Item> CONFERVA = STRegistries.registerItem(
             "conferva",
             () -> new PlaceOnWaterBlockItem(STBlocks.CONFERVA.get(), new Item.Properties())
+    );
+
+    public static final Supplier<Item> PINK_AZALEA_LILIES = STRegistries.registerItem(
+            "pink_azalea_lilies",
+            () -> new AzaleaLilyItem((net.hecco.subterrous.definition.block.AzaleaLiliesBlock) STBlocks.PINK_AZALEA_LILIES.get(), new Item.Properties())
+    );
+    public static final Supplier<Item> WHITE_AZALEA_LILIES = STRegistries.registerItem(
+            "white_azalea_lilies",
+            () -> new AzaleaLilyItem((net.hecco.subterrous.definition.block.AzaleaLiliesBlock) STBlocks.WHITE_AZALEA_LILIES.get(), new Item.Properties())
+    );
+    public static final Supplier<Item> YELLOW_AZALEA_LILIES = STRegistries.registerItem(
+            "yellow_azalea_lilies",
+            () -> new AzaleaLilyItem((net.hecco.subterrous.definition.block.AzaleaLiliesBlock) STBlocks.YELLOW_AZALEA_LILIES.get(), new Item.Properties())
     );
 
     public static final Supplier<Item> GOLDEN_ROOT_FRUIT = STRegistries.registerItem(
