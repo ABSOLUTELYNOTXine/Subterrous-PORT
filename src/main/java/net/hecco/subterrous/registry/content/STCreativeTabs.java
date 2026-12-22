@@ -48,6 +48,13 @@ public final class STCreativeTabs {
                 output.accept(STBlocks.BICE_LICHEN.get());
                 output.accept(STBlocks.BICE_ISIDIA.get());
                 output.accept(STItems.CITRINE_SHARD.get());
+                output.accept(STItems.MARL_BALL.get());
+                output.accept(STItems.GRAY_BRICK.get());
+                output.accept(STItems.RAW_WOLFRAM.get());
+                output.accept(STBlocks.RAW_WOLFRAM_BLOCK.get());
+                output.accept(STItems.WOLFRAM_INGOT.get());
+                output.accept(STItems.WOLFRAM_NUGGET.get());
+                output.accept(STBlocks.WOLFRAM_BLOCK.get());
                 output.accept(STBlocks.CITRINE_BLOCK.get());
                 output.accept(STBlocks.BUDDING_CITRINE.get());
                 output.accept(STBlocks.SMALL_CITRINE_BUD.get());
