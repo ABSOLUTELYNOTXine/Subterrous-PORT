@@ -9,6 +9,11 @@ import net.hecco.subterrous.definition.block.SetaeBlock;
 import net.hecco.subterrous.definition.block.TallSetaeBlock;
 import net.hecco.subterrous.definition.block.AzaleaLiliesBlock;
 import net.hecco.subterrous.definition.block.AzaleaVariantBlock;
+import net.hecco.subterrous.definition.block.CitrineBlock;
+import net.hecco.subterrous.definition.block.AmetrineBlock;
+import net.hecco.subterrous.definition.block.BuddingCitrineBlock;
+import net.hecco.subterrous.definition.block.BuddingAmetrineBlock;
+import net.hecco.subterrous.definition.block.CitrineClusterBlock;
 import net.hecco.subterrous.registry.Mineables;
 import net.hecco.subterrous.registry.MinMiningToolTier;
 import net.hecco.subterrous.registry.STBlockFamilyCreator;
@@ -105,6 +110,61 @@ public final class STBlocks {
     public static final Supplier<Block> POTTED_WHITE_AZALEA = STRegistries.registerBlockNoItem(
             "potted_white_azalea",
             () -> new FlowerPotBlock(WHITE_AZALEA.get(), BlockBehaviour.Properties.copy(Blocks.POTTED_AZALEA))
+    );
+
+    public static final Supplier<Block> CITRINE_BLOCK = registerBlock(
+            "citrine_block", Mineables.PICKAXE,
+            () -> new CitrineBlock(BlockBehaviour.Properties.copy(Blocks.AMETHYST_BLOCK)
+                    .mapColor(MapColor.GOLD).strength(1.5F).sound(STSounds.CITRINE.get()))
+    );
+    public static final Supplier<Block> BUDDING_CITRINE = registerBlock(
+            "budding_citrine", Mineables.PICKAXE,
+            () -> new BuddingCitrineBlock(BlockBehaviour.Properties.copy(Blocks.AMETHYST_BLOCK)
+                    .mapColor(MapColor.GOLD).strength(1.5F).sound(STSounds.CITRINE.get()).randomTicks())
+    );
+    public static final Supplier<Block> SMALL_CITRINE_BUD = registerBlock(
+            "small_citrine_bud", Mineables.PICKAXE,
+            () -> new CitrineClusterBlock(3.0F, 4.0F,
+                    BlockBehaviour.Properties.copy(Blocks.SMALL_AMETHYST_BUD)
+                            .lightLevel(state -> 2).sound(STSounds.CITRINE.get()))
+    );
+    public static final Supplier<Block> MEDIUM_CITRINE_BUD = registerBlock(
+            "medium_citrine_bud", Mineables.PICKAXE,
+            () -> new CitrineClusterBlock(4.0F, 3.0F,
+                    BlockBehaviour.Properties.copy(Blocks.MEDIUM_AMETHYST_BUD)
+                            .lightLevel(state -> 3).sound(STSounds.CITRINE.get()))
+    );
+    public static final Supplier<Block> LARGE_CITRINE_BUD = registerBlock(
+            "large_citrine_bud", Mineables.PICKAXE,
+            () -> new CitrineClusterBlock(5.0F, 3.0F,
+                    BlockBehaviour.Properties.copy(Blocks.LARGE_AMETHYST_BUD)
+                            .lightLevel(state -> 5).sound(STSounds.CITRINE.get()))
+    );
+    public static final Supplier<Block> CITRINE_CLUSTER = registerBlock(
+            "citrine_cluster", Mineables.PICKAXE,
+            () -> new CitrineClusterBlock(7.0F, 3.0F,
+                    BlockBehaviour.Properties.copy(Blocks.AMETHYST_CLUSTER)
+                            .lightLevel(state -> 7).sound(STSounds.CITRINE.get()))
+    );
+    public static final Supplier<Block> AMETRINE_BLOCK = registerBlock(
+            "ametrine_block", Mineables.PICKAXE,
+            () -> new AmetrineBlock(BlockBehaviour.Properties.copy(Blocks.AMETHYST_BLOCK)
+                    .mapColor(MapColor.COLOR_PURPLE).strength(1.5F).sound(SoundType.AMETHYST))
+    );
+    public static final Supplier<Block> BUDDING_AMETRINE = registerBlock(
+            "budding_ametrine", Mineables.PICKAXE,
+            () -> new BuddingAmetrineBlock(BlockBehaviour.Properties.copy(Blocks.AMETHYST_BLOCK)
+                    .mapColor(MapColor.COLOR_PURPLE).strength(1.5F).sound(SoundType.AMETHYST).randomTicks())
+    );
+    public static final Supplier<Block> CHISELED_CITRINE = registerBlock(
+            "chiseled_citrine", Mineables.PICKAXE,
+            () -> new CitrineBlock(BlockBehaviour.Properties.copy(Blocks.AMETHYST_BLOCK)
+                    .mapColor(MapColor.GOLD).strength(1.5F).sound(STSounds.CITRINE.get()))
+    );
+    public static final Supplier<Block> CHISELED_AMETRINE = registerBlock(
+            "chiseled_ametrine", Mineables.PICKAXE,
+            () -> new AmetrineBlock(BlockBehaviour.Properties.copy(Blocks.AMETHYST_BLOCK)
+                    .mapColor(MapColor.COLOR_PURPLE).strength(1.5F).sound(SoundType.AMETHYST))
     );
 
     public static final Supplier<Block> GLOW_ISIDIA = registerBlock(
