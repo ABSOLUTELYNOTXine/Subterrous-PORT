@@ -17,7 +17,7 @@ public final class STBiomeModifiers {
 
     public static final RegistryObject<Codec<? extends BiomeModifier>> ADD_FEATURES_BY_TEMPERATURE_CONFIGURABLE =
             BIOME_MODIFIER_SERIALIZERS.register("add_features_by_temperature_configurable", () ->
-                    RecordCodecBuilder.mapCodec(instance -> instance.group(
+                    RecordCodecBuilder.<AddFeaturesByTemperatureConfigBiomeModifier>mapCodec(instance -> instance.group(
                             Biome.LIST_CODEC.fieldOf("biomes")
                                     .forGetter(AddFeaturesByTemperatureConfigBiomeModifier::biomes),
                             Codec.STRING.fieldOf("config_value")
