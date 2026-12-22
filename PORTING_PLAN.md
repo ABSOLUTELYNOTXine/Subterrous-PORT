@@ -27,7 +27,7 @@ Last verified baseline: GitHub Actions run #61, commit `42d83c7fc9ba42e4aad7911a
 - Initial block catalog is registered through Forge: rootwood/virid building families, several stone families, marlstone variants, amethyst/citrine/ametrine decorative families, wolfram ore/block, marl, grus and pillar blocks.
 - Basic sound and simple-particle registration is present.
 
-Not ported yet: original custom block classes and block entities, item catalog, entities, recipes, biome definitions, configured/placed features, worldgen JSON, redstone devices, fog/render hooks, GUI, and compatibility integrations. `STGenerationRegistries` currently contains resource keys only; it does not register or generate those features.
+Not ported yet: most original custom block classes and block entities, the broader item and recipe catalog, entities, biome definitions, geological and structure worldgen, redstone devices, fog/render hooks, GUI, and compatibility integrations. The in-progress branch now registers rootwood configured-feature keys and Forge tree growers; the remaining feature families are still unported.
 
 The original 1.21.1 modules under `common/`, `fabric/` and `neoforge/` remain source references and are not part of the root Forge compilation. Complex classes were deliberately not copied into the Forge source set before their 1.20.1 dependencies and APIs are ported.
 
@@ -84,11 +84,12 @@ The draft branch `port/noncombat-worldgen-and-foundation` tracks additional Forg
 ### Rootwood vegetation
 
 - Forge DeferredRegister entries for the rootwood and upside-down rootwood feature types.
-- Target-version feature configuration and placement data.
-- Rootwood trunk, branch, fruit and hanging-root generation using the feature context's deterministic random source.
-- Root fruit block states, shapes, orientation, growth, bonemeal behaviour and loot.
-- Rootwood rootlet floor/ceiling placement, support validation, bonemeal growth and target-version AbstractTreeGrower adapters.
-- Existing shared/generated rootwood assets are used rather than replaced with placeholder models.
+- Forge DeferredRegister entries for rootwood and upside-down rootwood feature types, plus configured-feature keys and target-version AbstractTreeGrower adapters.
+- Target-version configured/placed data preserves the source weighted count and the directional environment scan for finding floor or ceiling support.
+- Rootwood trunk, four cardinal branch levels, vertical continuations, tertiary branches, fruit and hanging-root generation use the feature context's deterministic random source.
+- Root fruit block states, shapes, orientation, growth, bonemeal behaviour and age-gated explosion-decay loot.
+- Rootwood rootlet floor/ceiling placement, support validation, bonemeal growth and source-compatible tree-grower selection.
+- Existing shared/generated rootwood assets are carried forward rather than replaced with placeholder models.
 
 ### Cave lichen
 
@@ -96,9 +97,12 @@ The draft branch `port/noncombat-worldgen-and-foundation` tracks additional Forg
 - Target-version waterlogged IsidiaBlock and reusable lichen-growth feature/configuration.
 - Configured and placed feature data for all five source variants, with block loot tables.
 - The plain glow-lichen modifier is converted to Forge `forge:add_features`.
-- Colored lichen modifiers in the source use the custom `add_features_by_temperature_configurable` behavior and the `coloredLichensGenerate` setting. Their configured/placed features are retained, but automatic biome injection is not enabled until that condition is ported with equivalent semantics. Do not replace it with an unrestricted Overworld modifier.
+- Colored lichen modifiers use a local Forge `BiomeModifier` serializer with the source temperature ranges: ochre 1.5–5.0, rufous 0.85–1.5, verdant 0.4–0.85 and bice -5–0.4.
+- A Forge common config value `generation.colored_lichens_generate` preserves the source `coloredLichensGenerate` switch and defaults to enabled; it requires a world restart.
+- Configured/placed features, waterlogged isidia and source-style face-count loot tables are included.
+- The diagnostic branch also adds Golden Root Fruit with its source food effects, shaped recipe, recipe unlock and consumption advancement. A dedicated creative tab exposes only the currently ported non-combat content.
 
-These changes are compile-tested through the PR workflow. Compilation does not establish runtime world-generation parity; a fresh-world check is still required.
+The target Forge build has passed Windows CI #81 for the rootwood, rootlet, lichen and temperature-biome-modifier changes. A later queued build covers the exact source environment-scan placement data and the new food/creative-tab work. Compilation does not establish runtime world-generation parity; a fresh-world and client/server launch check is still required.
 
 ## Current no-lib target state
 
