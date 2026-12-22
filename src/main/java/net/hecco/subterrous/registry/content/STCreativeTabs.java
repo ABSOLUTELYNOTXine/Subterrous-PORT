@@ -16,6 +16,13 @@ public final class STCreativeTabs {
                 output.accept(STItems.CONFERVA.get());
                 output.accept(STBlocks.MOSS_SETAE.get());
                 output.accept(STBlocks.TALL_MOSS_SETAE.get());
+                output.accept(STItems.PINK_AZALEA_LILIES.get());
+                output.accept(STItems.WHITE_AZALEA_LILIES.get());
+                output.accept(STItems.YELLOW_AZALEA_LILIES.get());
+                output.accept(STBlocks.WHITE_AZALEA.get());
+                output.accept(STBlocks.WHITE_AZALEA_LEAVES.get());
+                output.accept(STBlocks.YELLOW_AZALEA.get());
+                output.accept(STBlocks.YELLOW_AZALEA_LEAVES.get());
 
                 output.accept(STBlocks.ROOTWOOD_DOOR.get());
                 output.accept(STBlocks.ROOTWOOD.getBlock("rootwood_log").get());
