@@ -122,6 +122,8 @@ The draft branch `port/noncombat-worldgen-and-foundation` tracks additional Forg
 - Budding Citrine advances through small, medium, large and cluster stages; budding Ametrine can grow either vanilla amethyst or Citrine clusters, matching the source growth sequence.
 - Ametrine block conversion is gated by the source `buddingAmetrineCanConvert` setting. The target condition applies the setting to both Citrine and vanilla amethyst conversion paths; this avoids the upstream operator-precedence bug that could convert amethyst even when the option was disabled.
 - Added the two configured geodes and their placed features with the original layer providers, weighted inner Ametrine composition, crack chances, rarity and height ranges.
+- Added the `citrine_shard` item and 1.20.1 loot tables for all ten crystal blocks. Budding blocks remain non-dropping, growth buds require Silk Touch, and the final Citrine Cluster preserves its shard-count/Fortune behaviour.
+- Ported 25 crafting and stonecutting recipes for Citrine/Ametrine blocks, chiseled variants, cut blocks, stairs and slabs. Recipe result entries were converted from the 1.21.1 `id` field to the 1.20.1 `item` field.
 - Added config-gated Forge biome modifiers for both geode families in Overworld biomes, preserving the source `citrineGeodesCanGenerate` and `ametrineGeodesCanGenerate` switches.
 - Existing shared/generated blockstates, models, textures, loot tables and language names are reused.
 
@@ -152,7 +154,7 @@ The draft branch `port/noncombat-worldgen-and-foundation` tracks additional Forg
 
 ### Verification state
 
-- Windows GitHub Actions CI #129: `clean build` passed for the complete current draft branch at commit `f72e43300bc715c7bdd1f3bee25d581faab10163` using Java 17 and Forge 47.4.28. This run includes geological modifiers, Citrine/Ametrine crystal blocks and both geode feature graphs, plus Glimmering Rosebud and the non-combat Citrine Rose charge/visual cycle.
+- Windows GitHub Actions CI #136: `clean build` passed for the complete current draft branch at commit `3c75ea6ebfe6862fdbcc5c4f0f20e572fdea909b` using Java 17 and Forge 47.4.28. This run includes geological modifiers, Citrine/Ametrine blocks and geodes, Glimmering Rosebud/Citrine Rose charge visuals, Citrine Shard loot and the 25 crystal recipes.
 - The JSON resources for azalea selectors, configured/placed features, biome modifiers and tags were also parsed successfully as JSON.
 - This is **BUILT**, not runtime-verified: there has not yet been a client/server launch or a fresh-world inspection of feature placement, block interactions or saved-world behaviour. Those checks remain mandatory before calling these systems complete.
 - Separately, 1N0F CI #568 passes the engine's own tests, but its generated full-Subterrous source set still reports 1,891 compiler diagnostics across 216 Java files, so no generated Forge JAR is claimed. That broad benchmark is not the same source tree as this manually ported Forge branch.
