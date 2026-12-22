@@ -19,13 +19,14 @@ import net.minecraft.world.phys.shapes.VoxelShape;
 
 public final class ConfervaBlock extends BushBlock implements BonemealableBlock {
     private static final VoxelShape SHAPE = Block.box(0.0D, 0.0D, 0.0D, 16.0D, 1.5D, 16.0D);
+    private static final int BONEMEAL_PLACEMENT_ATTEMPTS = 32;
 
     public ConfervaBlock(Properties properties) {
         super(properties);
     }
 
     @Override
-    protected VoxelShape getShape(BlockState state, BlockGetter level, BlockPos pos, CollisionContext context) {
+    public VoxelShape getShape(BlockState state, BlockGetter level, BlockPos pos, CollisionContext context) {
         return SHAPE;
     }
 
@@ -37,12 +38,12 @@ public final class ConfervaBlock extends BushBlock implements BonemealableBlock 
     }
 
     @Override
-    protected boolean propagatesSkylightDown(BlockState state, BlockGetter level, BlockPos pos) {
+    public boolean propagatesSkylightDown(BlockState state, BlockGetter level, BlockPos pos) {
         return true;
     }
 
     @Override
-    public boolean isValidBonemealTarget(LevelReader level, BlockPos pos, BlockState state) {
+    public boolean isValidBonemealTarget(LevelReader level, BlockPos pos, BlockState state, boolean isClient) {
         for (Direction direction : Direction.Plane.HORIZONTAL) {
             BlockPos target = pos.relative(direction);
             if (level.getBlockState(target).isAir()
@@ -60,10 +61,10 @@ public final class ConfervaBlock extends BushBlock implements BonemealableBlock 
 
     @Override
     public void performBonemeal(ServerLevel level, RandomSource random, BlockPos pos, BlockState state) {
-        for (int attempts = 0; attempts < 32; attempts++) {
+        for (int attempt = 0; attempt < BONEMEAL_PLACEMENT_ATTEMPTS; attempt++) {
             Direction direction = Direction.Plane.HORIZONTAL.getRandomDirection(random);
             BlockPos target = pos.relative(direction);
-            if (level.getBlockState(target).isAir()
+            if (level.isEmptyBlock(target)
                     && level.getBlockState(target.below()).getFluidState().is(Fluids.WATER)) {
                 level.setBlockAndUpdate(target, STBlocks.CONFERVA.get().defaultBlockState());
                 return;
