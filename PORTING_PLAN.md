@@ -107,6 +107,15 @@ The draft branch `port/noncombat-worldgen-and-foundation` tracks additional Forg
 - A Forge common config value `generation.colored_lichens_generate` preserves the source `coloredLichensGenerate` switch and defaults to enabled; it requires a world restart.
 - Configured/placed features, waterlogged isidia and source-style face-count loot tables are included.
 
+### Citrine and Ametrine crystal growth
+
+- Registered Citrine and Ametrine base blocks, budding variants, facing/waterlogged crystal buds, and final clusters.
+- Budding Citrine advances through small, medium, large and cluster stages; budding Ametrine can grow either vanilla amethyst or Citrine clusters, matching the source growth sequence.
+- Ametrine block conversion is gated by the source `buddingAmetrineCanConvert` setting. The target condition applies the setting to both Citrine and vanilla amethyst conversion paths; this avoids the upstream operator-precedence bug that could convert amethyst even when the option was disabled.
+- Added the two configured geodes and their placed features with the original layer providers, weighted inner Ametrine composition, crack chances, rarity and height ranges.
+- Added config-gated Forge biome modifiers for both geode families in Overworld biomes, preserving the source `citrineGeodesCanGenerate` and `ametrineGeodesCanGenerate` switches.
+- Existing shared/generated blockstates, models, textures, loot tables and language names are reused.
+
 ### Geological strata and marl deposits
 
 - Registered Forge biome modifiers for dacite and gabbro in Overworld biomes, shale in Dripstone Caves, and config-gated arkose strata in Dripstone Caves.
@@ -134,7 +143,7 @@ The draft branch `port/noncombat-worldgen-and-foundation` tracks additional Forg
 
 ### Verification state
 
-- Windows GitHub Actions CI #111: `clean build` passed for the complete current draft branch at commit `61d6f18f6f3a59fc584d1534b94bbcadf513fe3f` using Java 17 and Forge 47.4.28. This run includes the geological modifiers and configured/placed data.
+- Windows GitHub Actions CI #119: `clean build` passed for the complete current draft branch at commit `20316ac87f60acefe844453b7c0c3c9da7b05659` using Java 17 and Forge 47.4.28. This run includes geological modifiers, Citrine/Ametrine crystal blocks and both geode feature graphs.
 - The JSON resources for azalea selectors, configured/placed features, biome modifiers and tags were also parsed successfully as JSON.
 - This is **BUILT**, not runtime-verified: there has not yet been a client/server launch or a fresh-world inspection of feature placement, block interactions or saved-world behaviour. Those checks remain mandatory before calling these systems complete.
 - Separately, 1N0F CI #568 passes the engine's own tests, but its generated full-Subterrous source set still reports 1,891 compiler diagnostics across 216 Java files, so no generated Forge JAR is claimed. That broad benchmark is not the same source tree as this manually ported Forge branch.
