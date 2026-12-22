@@ -4,6 +4,8 @@ import net.hecco.subterrous.SubterrousForge;
 import net.hecco.subterrous.definition.worldgen.feature.rootwood.RootwoodFeature;
 import net.hecco.subterrous.definition.worldgen.feature.rootwood.RootwoodFeatureConfig;
 import net.hecco.subterrous.definition.worldgen.feature.rootwood.UpsideDownRootwoodFeature;
+import net.hecco.subterrous.definition.worldgen.feature.lichen_growth.LichenGrowthFeature;
+import net.hecco.subterrous.definition.worldgen.feature.lichen_growth.LichenGrowthFeatureConfig;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.world.level.levelgen.feature.Feature;
 import net.minecraftforge.eventbus.api.IEventBus;
@@ -17,6 +19,9 @@ public final class STWorldgenFeatures {
             FEATURES.register("rootwood", () -> new RootwoodFeature(RootwoodFeatureConfig.CODEC));
     public static final net.minecraftforge.registries.RegistryObject<Feature<?>> UPSIDE_DOWN_ROOTWOOD =
             FEATURES.register("upside_down_rootwood", () -> new UpsideDownRootwoodFeature(RootwoodFeatureConfig.CODEC));
+
+    public static final net.minecraftforge.registries.RegistryObject<Feature<?>> LICHEN_GROWTH =
+            FEATURES.register("lichen_growth", () -> new LichenGrowthFeature(LichenGrowthFeatureConfig.CODEC));
 
     private STWorldgenFeatures() {
     }
