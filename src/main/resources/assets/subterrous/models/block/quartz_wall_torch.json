@@ -1,6 +1,0 @@
-{
-  "parent": "subterrous:block/template_crystal_torch_wall",
-  "textures": {
-    "torch": "subterrous:block/quartz_torch"
-  }
-}

@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "minecraft:diamond"
+    },
+    "T": {
+      "item": "minecraft:torch"
+    }
+  },
+  "pattern": [
+    " T ",
+    "TCT",
+    " T "
+  ],
+  "result": {
+    "item": "subterrous:diamond_torch",
+    "count": 4
+  }
+}

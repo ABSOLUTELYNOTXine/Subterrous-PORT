@@ -164,13 +164,15 @@ The draft branch `port/noncombat-worldgen-and-foundation` tracks additional Forg
 
 - Ported the six source crystal torch families (amethyst, citrine, quartz, emerald, diamond and lapis) with both standing and wall-mounted block states.
 - The Forge implementation uses the 1.20.1 `TorchBlock` constructor with each source gleam particle; wall variants preserve the source support-face checks, direction, collision shapes and custom particle offset.
-- Each family uses the existing shared block texture, gleam particle and gem-torch sound set. Forge-target wrapper models inherit the existing shared Blockbench templates.
-- Added one dual-placement `StandingAndWallBlockItem` per family, exposed all six in the dedicated creative tab, and added loot tables so either block form drops the corresponding item.
-- No crafting recipe was invented: the current upstream data tree does not provide a crystal-torch recipe. Runtime placement, support loss, particles, sound and drops still need in-game verification.
+- Each family uses the original generated blockstates and models from the common generated-assets source, plus the original textures, particles and gem-torch sound events. The Forge resource root deliberately does not shadow those existing generated assets.
+- Added one dual-placement `StandingAndWallBlockItem` per family and exposed all six in the dedicated creative tab.
+- Ported all six shaped recipes and their recipe-unlock advancements to the 1.20.1 data layout and schema. The recipes retain the original four-torch-plus-gem pattern and yield four matching crystal torches.
+- Added Forge-target 1.20.1 block loot tables for both standing and wall variants, preserving the source survives-explosion condition and dropping the matching torch item.
+- Runtime placement, support loss, particles, sound, recipe unlocking and drops still need in-game verification.
 
 ### Verification state
 
-- Windows GitHub Actions CI #151: `clean build` passed for the current draft branch at commit `73c026618c9f7ef56b3f0790850bffae190024c1` using Java 17 and Forge 47.4.28. This run includes geological modifiers, Citrine/Ametrine blocks and geodes, Glimmering Rosebud/Citrine Rose visual growth, crystal loot/25 recipes, and Raw Wolfram/Marl material progression. It also fixes two Forge 1.20.1 method-visibility errors in the redstone growth blocks and restores the source default of disabled budding-Ametrine conversion.
+- Windows GitHub Actions CI #151: `clean build` passed for the pre-torch baseline at commit `73c026618c9f7ef56b3f0790850bffae190024c1` using Java 17 and Forge 47.4.28. The later crystal-torch integration is tracked by subsequent CI runs and must pass before this branch can claim a new build baseline. The baseline includes geological modifiers, Citrine/Ametrine blocks and geodes, Glimmering Rosebud/Citrine Rose visual growth, crystal loot/25 recipes, and Raw Wolfram/Marl material progression.
 - The JSON resources for azalea selectors, configured/placed features, biome modifiers and tags were also parsed successfully as JSON.
 - This is **BUILT**, not runtime-verified: there has not yet been a client/server launch or a fresh-world inspection of feature placement, block interactions or saved-world behaviour. Those checks remain mandatory before calling these systems complete.
 - Separately, 1N0F CI #584 passes the engine's own tests, but its generated full-Subterrous source set still reports 1,597 compiler diagnostics across 216 Java files, so no generated Forge JAR is claimed. That broad benchmark is not the same source tree as this manually ported Forge branch.
