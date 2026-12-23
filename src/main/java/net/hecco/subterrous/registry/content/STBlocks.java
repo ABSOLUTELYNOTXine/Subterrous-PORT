@@ -20,6 +20,8 @@ import net.hecco.subterrous.definition.block.PottedCitrineRoseBlock;
 import net.hecco.subterrous.definition.block.CrystalTorchBlock;
 import net.hecco.subterrous.definition.block.CrystalWallTorchBlock;
 import net.hecco.subterrous.definition.block.GlassBulbBlock;
+import net.hecco.subterrous.definition.block.LucentGlassBlock;
+import net.hecco.subterrous.definition.block.LucentGlassPaneBlock;
 import net.hecco.subterrous.definition.block.RedstoneCrustBlock;
 import net.hecco.subterrous.definition.block.RedstoneBudsBlock;
 import net.hecco.subterrous.definition.block.RedstoneClusterBlock;
@@ -122,6 +124,17 @@ public final class STBlocks {
     public static final Supplier<Block> POTTED_WHITE_AZALEA = STRegistries.registerBlockNoItem(
             "potted_white_azalea",
             () -> new FlowerPotBlock(WHITE_AZALEA.get(), BlockBehaviour.Properties.copy(Blocks.POTTED_AZALEA))
+    );
+
+    public static final Supplier<Block> LUCENT_GLASS = registerBlock(
+            "lucent_glass",
+            () -> new LucentGlassBlock(BlockBehaviour.Properties.copy(Blocks.GLASS)
+                    .sound(STSounds.LUCENT_GLASS.get()).lightLevel(state -> 8))
+    );
+    public static final Supplier<Block> LUCENT_GLASS_PANE = registerBlock(
+            "lucent_glass_pane",
+            () -> new LucentGlassPaneBlock(BlockBehaviour.Properties.copy(Blocks.GLASS_PANE)
+                    .sound(STSounds.LUCENT_GLASS.get()).lightLevel(state -> 8))
     );
 
     public static final Supplier<Block> CITRINE_BLOCK = registerBlock(
