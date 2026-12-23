@@ -17,6 +17,9 @@ import net.hecco.subterrous.definition.block.CitrineClusterBlock;
 import net.hecco.subterrous.definition.block.CitrineRoseCropBlock;
 import net.hecco.subterrous.definition.block.CitrineRoseBlock;
 import net.hecco.subterrous.definition.block.PottedCitrineRoseBlock;
+import net.hecco.subterrous.definition.block.RedstoneCrustBlock;
+import net.hecco.subterrous.definition.block.RedstoneBudsBlock;
+import net.hecco.subterrous.definition.block.RedstoneClusterBlock;
 import net.hecco.subterrous.registry.Mineables;
 import net.hecco.subterrous.registry.MinMiningToolTier;
 import net.hecco.subterrous.registry.STBlockFamilyCreator;
@@ -280,6 +283,32 @@ public final class STBlocks {
                     BlockBehaviour.Properties.copy(Blocks.DEEPSLATE_IRON_ORE).strength(4.5F, 3.0F),
                     UniformInt.of(3, 7)
             ));
+    public static final Supplier<Block> REDSTONE_CRUST = registerBlock(
+            "redstone_crust", Mineables.PICKAXE,
+            () -> new RedstoneCrustBlock(BlockBehaviour.Properties.of()
+                    .mapColor(MapColor.COLOR_RED).sound(STSounds.REDSTONE_CRYSTAL.get())
+                    .strength(1.5F, 6.0F).requiresCorrectToolForDrops())
+    );
+    public static final Supplier<Block> DEEPSLATE_REDSTONE_CRUST = registerBlock(
+            "deepslate_redstone_crust", Mineables.PICKAXE,
+            () -> new RedstoneCrustBlock(BlockBehaviour.Properties.of()
+                    .mapColor(MapColor.COLOR_RED).sound(STSounds.REDSTONE_CRYSTAL.get())
+                    .strength(3.0F, 6.0F).requiresCorrectToolForDrops())
+    );
+    public static final Supplier<Block> REDSTONE_BUDS = registerBlock(
+            "redstone_buds", Mineables.PICKAXE,
+            () -> new RedstoneBudsBlock(BlockBehaviour.Properties.of()
+                    .mapColor(MapColor.NONE).offsetType(BlockBehaviour.OffsetType.XZ)
+                    .sound(STSounds.REDSTONE_CRYSTAL.get()).noOcclusion().noCollission()
+                    .strength(0.6F, 1.0F))
+    );
+    public static final Supplier<Block> REDSTONE_CLUSTER = registerBlock(
+            "redstone_cluster", Mineables.PICKAXE,
+            () -> new RedstoneClusterBlock(BlockBehaviour.Properties.of()
+                    .mapColor(MapColor.COLOR_RED).sound(STSounds.REDSTONE_CRYSTAL.get())
+                    .noOcclusion().noCollission().strength(0.8F, 1.0F).lightLevel(state -> 3))
+    );
+
     public static final Supplier<Block> RAW_WOLFRAM_BLOCK = registerBlock("raw_wolfram_block", Mineables.PICKAXE, MinMiningToolTier.IRON,
             () -> new Block(BlockBehaviour.Properties.copy(Blocks.RAW_IRON_BLOCK)
                     .mapColor(MapColor.GLOW_LICHEN).strength(7.0F, 200.0F).pushReaction(PushReaction.BLOCK)));
