@@ -51,7 +51,7 @@ public final class STConfig {
         BUDDING_AMETRINE_CAN_CONVERT = builder
                 .comment("Allow budding ametrine to convert nearby amethyst and citrine blocks.")
                 .worldRestart()
-                .define("budding_ametrine_can_convert", true);
+                .define("budding_ametrine_can_convert", false);
         builder.pop();
 
         builder.push("citrine_roses");
