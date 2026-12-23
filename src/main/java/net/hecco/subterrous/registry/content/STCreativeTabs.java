@@ -66,6 +66,7 @@ public final class STCreativeTabs {
                 output.accept(STItems.WOLFRAM_NUGGET.get());
                 output.accept(STBlocks.WOLFRAM_BLOCK.get());
                 output.accept(STBlocks.CITRINE_BLOCK.get());
+                output.accept(STBlocks.CHISELED_AMETHYST.get());
                 output.accept(STBlocks.BUDDING_CITRINE.get());
                 output.accept(STBlocks.SMALL_CITRINE_BUD.get());
                 output.accept(STBlocks.MEDIUM_CITRINE_BUD.get());

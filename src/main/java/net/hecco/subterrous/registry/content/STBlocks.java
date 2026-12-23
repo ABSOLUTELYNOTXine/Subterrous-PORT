@@ -187,6 +187,10 @@ public final class STBlocks {
             () -> new BuddingAmetrineBlock(BlockBehaviour.Properties.copy(Blocks.AMETHYST_BLOCK)
                     .mapColor(MapColor.COLOR_PURPLE).strength(1.5F).sound(SoundType.AMETHYST).randomTicks())
     );
+    public static final Supplier<Block> CHISELED_AMETHYST = registerBlock(
+            "chiseled_amethyst", Mineables.PICKAXE,
+            () -> new Block(BlockBehaviour.Properties.copy(Blocks.AMETHYST_BLOCK))
+    );
     public static final Supplier<Block> CHISELED_CITRINE = registerBlock(
             "chiseled_citrine", Mineables.PICKAXE,
             () -> new CitrineBlock(BlockBehaviour.Properties.copy(Blocks.AMETHYST_BLOCK)

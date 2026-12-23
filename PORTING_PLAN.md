@@ -172,7 +172,7 @@ The draft branch `port/noncombat-worldgen-and-foundation` tracks additional Forg
 
 ### Verification state
 
-- Windows GitHub Actions CI #162: `clean build` passed for the current Forge branch after Lucent Glass integration, using Java 17 and Forge 47.4.28. The calibrated daylight detector changes below are newer and await their own validation.
+- Windows GitHub Actions CI #163: `clean build` passed for the current Forge branch after the calibrated daylight detector integration, using Java 17 and Forge 47.4.28. The calibrated daylight detector changes below are newer and await their own validation.
 - The JSON resources for azalea selectors, configured/placed features, biome modifiers, tags, glass-bulb variants and crystal torches were parsed before commit.
 - 1N0F CI #590 passed the engine build and unit tests, but the extracted generated-Subterrous compiler report records **FAILED: 1,591 diagnostics across 216 Java files**. The workflow's diagnostic-capture step still concluded successfully; that must not be read as a successful generated-mod compile. No generated Forge JAR was produced.
 - Since CI #585, the 1N0F profile removed five unsupported `GlobalPos` constructors and one exact `Block MapCodec` field/getter pair. The other 1,591 generated-source errors remain unresolved. The MapCodec rule is limited to reviewed benign block classes and leaves all other subclasses untouched.
@@ -203,6 +203,14 @@ The draft branch `port/noncombat-worldgen-and-foundation` tracks additional Forg
 - Registered the block and BlockEntity, added it to the dedicated creative tab, and retained the upstream axe mining tag.
 - Reused the common resource blockstate, 24 directional/time models, item model and translation. Converted the shaped recipe, recipe-unlock advancement and explosion-aware loot table to 1.20.1 data paths and schema.
 - Day/night switching, north/south time selection, inversion, light-level output and saved-world behaviour still need in-game verification.
+
+## Chiseled Amethyst
+
+- Added the missing decorative block using the vanilla Amethyst Block property profile and the existing pickaxe mining category.
+- Reused the common generated blockstate, cube model, item model, texture and translation; no duplicate asset overrides were added.
+- Ported the source two-slab shaped recipe, recipe-unlock advancement and explosion-aware loot table to Forge 1.20.1 data paths and schema.
+- Placement, mining tags, recipe unlock and drop behaviour still need in-game verification.
+
 
 
 ## Current no-lib target state
