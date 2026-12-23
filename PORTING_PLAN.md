@@ -127,6 +127,14 @@ The draft branch `port/noncombat-worldgen-and-foundation` tracks additional Forg
 - Added config-gated Forge biome modifiers for both geode families in Overworld biomes, preserving the source `citrineGeodesCanGenerate` and `ametrineGeodesCanGenerate` switches.
 - Existing shared/generated blockstates, models, textures, loot tables and language names are reused.
 
+### Raw materials and basic processing
+
+- Registered standalone `raw_wolfram`, `wolfram_ingot`, `wolfram_nugget`, `marl_ball` and `gray_brick` items. These do not require the optional Caverns & Chasms integration.
+- Ported safe crafting, smelting and blasting recipes for raw Wolfram blocks, Wolfram blocks, ingots and nuggets, plus Marl Ball to Gray Brick smelting.
+- Ported ore loot with Silk Touch preservation and Fortune-aware Raw Wolfram drops; Raw Wolfram and Wolfram storage blocks drop themselves. Marl drops four Marl Balls without Silk Touch and the block with Silk Touch.
+- Added a reduced root mining advancement and the Raw Wolfram obtain advancement. The upstream Throwing Pick criterion is omitted because that item belongs to the excluded weapon/projectile system.
+- The upstream recipe that smelts broken Wolfram tools and armour into nuggets is deliberately omitted with combat equipment.
+
 ### Geological strata and marl deposits
 
 - Registered Forge biome modifiers for dacite and gabbro in Overworld biomes, shale in Dripstone Caves, and config-gated arkose strata in Dripstone Caves.
@@ -154,7 +162,7 @@ The draft branch `port/noncombat-worldgen-and-foundation` tracks additional Forg
 
 ### Verification state
 
-- Windows GitHub Actions CI #136: `clean build` passed for the complete current draft branch at commit `3c75ea6ebfe6862fdbcc5c4f0f20e572fdea909b` using Java 17 and Forge 47.4.28. This run includes geological modifiers, Citrine/Ametrine blocks and geodes, Glimmering Rosebud/Citrine Rose charge visuals, Citrine Shard loot and the 25 crystal recipes.
+- Windows GitHub Actions CI #143: `clean build` passed for the complete current draft branch at commit `a9a3f34e23d7df6211117bc76c63ea26e177e7f3` using Java 17 and Forge 47.4.28. This run includes geological modifiers, Citrine/Ametrine blocks and geodes, Glimmering Rosebud/Citrine Rose visual growth, crystal loot/25 recipes, and the Raw Wolfram/Marl material progression.
 - The JSON resources for azalea selectors, configured/placed features, biome modifiers and tags were also parsed successfully as JSON.
 - This is **BUILT**, not runtime-verified: there has not yet been a client/server launch or a fresh-world inspection of feature placement, block interactions or saved-world behaviour. Those checks remain mandatory before calling these systems complete.
 - Separately, 1N0F CI #568 passes the engine's own tests, but its generated full-Subterrous source set still reports 1,891 compiler diagnostics across 216 Java files, so no generated Forge JAR is claimed. That broad benchmark is not the same source tree as this manually ported Forge branch.
