@@ -181,6 +181,7 @@ The draft branch `port/noncombat-worldgen-and-foundation` tracks additional Forg
 
 - Ported the source glass bulb block behaviour to Forge 1.20.1: directional shape, six facing states, redstone power/lit state, waterlogging, activation and ambient sounds.
 - Registered the clear bulb plus all sixteen dye variants through the Forge block/item registry and included them in the Subterrous creative tab.
+- Added Forge 1.20.1 data resources for all 17 variants: recipes, recipe-unlock advancements, explosion-aware block loot tables, and the `glass_bulbs` block tag. The dye recipes use the matching vanilla stained-glass ingredient and preserve the source three-bulb output.
 - Reused the original generated blockstates, models, item models, textures, sounds and translations from the common resource roots. The generated 1.21.1 data output is converted separately to Forge 1.20.1 recipe, advancement, loot-table and block-tag paths.
 - Omitted the source 1.21.1 MapCodec field and `codec()` override because the Forge 1.20.1 target does not use that block codec API.
 - Redstone timing, waterlogging, drops and all dye variants still require in-game verification. Custom-rendered Lucent Glass remains separate because its renderer and client render-type dependencies need their own port.

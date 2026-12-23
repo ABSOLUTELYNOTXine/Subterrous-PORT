@@ -1,0 +1,61 @@
+{
+  "values": [
+    "subterrous:black_glass_bulb",
+    "subterrous:blue_glass_bulb",
+    "subterrous:brown_glass_bulb",
+    "subterrous:cyan_glass_bulb",
+    "subterrous:glass_bulb",
+    "subterrous:gray_glass_bulb",
+    "subterrous:green_glass_bulb",
+    "subterrous:light_blue_glass_bulb",
+    "subterrous:light_gray_glass_bulb",
+    "subterrous:lime_glass_bulb",
+    "subterrous:magenta_glass_bulb",
+    "subterrous:orange_glass_bulb",
+    "subterrous:pink_glass_bulb",
+    "subterrous:purple_glass_bulb",
+    "subterrous:red_glass_bulb",
+    "subterrous:white_glass_bulb",
+    "subterrous:yellow_glass_bulb",
+    {
+      "id": "delicate_dyes:blurple_glass_bulb",
+      "required": false
+    },
+    {
+      "id": "delicate_dyes:canary_glass_bulb",
+      "required": false
+    },
+    {
+      "id": "delicate_dyes:coral_glass_bulb",
+      "required": false
+    },
+    {
+      "id": "delicate_dyes:lavender_glass_bulb",
+      "required": false
+    },
+    {
+      "id": "delicate_dyes:rose_glass_bulb",
+      "required": false
+    },
+    {
+      "id": "delicate_dyes:sacramento_glass_bulb",
+      "required": false
+    },
+    {
+      "id": "delicate_dyes:sangria_glass_bulb",
+      "required": false
+    },
+    {
+      "id": "delicate_dyes:sky_glass_bulb",
+      "required": false
+    },
+    {
+      "id": "delicate_dyes:umber_glass_bulb",
+      "required": false
+    },
+    {
+      "id": "delicate_dyes:wasabi_glass_bulb",
+      "required": false
+    }
+  ]
+}
