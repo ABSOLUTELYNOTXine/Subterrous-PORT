@@ -177,6 +177,14 @@ The draft branch `port/noncombat-worldgen-and-foundation` tracks additional Forg
 - This is **BUILT**, not runtime-verified: there has not yet been a client/server launch or a fresh-world inspection of feature placement, block interactions or saved-world behaviour. Those checks remain mandatory before calling these systems complete.
 - Separately, 1N0F CI #584 passes the engine's own tests, but its generated full-Subterrous source set still reports 1,597 compiler diagnostics across 216 Java files, so no generated Forge JAR is claimed. That broad benchmark is not the same source tree as this manually ported Forge branch.
 
+## Glass bulb port
+
+- Ported the source glass bulb block behaviour to Forge 1.20.1: directional shape, six facing states, redstone power/lit state, waterlogging, activation and ambient sounds.
+- Registered the clear bulb plus all sixteen dye variants through the Forge block/item registry and included them in the Subterrous creative tab.
+- Reused the original generated blockstates, models, item models, textures, sounds and translations from the common resource roots. The generated 1.21.1 data output is converted separately to Forge 1.20.1 recipe, advancement, loot-table and block-tag paths.
+- Omitted the source 1.21.1 MapCodec field and `codec()` override because the Forge 1.20.1 target does not use that block codec API.
+- Redstone timing, waterlogging, drops and all dye variants still require in-game verification. Custom-rendered Lucent Glass remains separate because its renderer and client render-type dependencies need their own port.
+
 ## Current no-lib target state
 
 The root Forge source set contains local compatibility foundations rather than a NexusLib dependency:
