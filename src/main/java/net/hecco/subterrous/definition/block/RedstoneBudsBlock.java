@@ -32,7 +32,7 @@ public final class RedstoneBudsBlock extends Block {
     }
 
     @Override
-    protected VoxelShape getShape(BlockState state, BlockGetter level, BlockPos pos, CollisionContext context) {
+    public VoxelShape getShape(BlockState state, BlockGetter level, BlockPos pos, CollisionContext context) {
         return state.getValue(FACE) == Direction.UP ? UP_SHAPE : DOWN_SHAPE;
     }
 
