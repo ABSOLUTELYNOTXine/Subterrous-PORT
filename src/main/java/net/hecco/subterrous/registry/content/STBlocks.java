@@ -19,6 +19,7 @@ import net.hecco.subterrous.definition.block.CitrineRoseBlock;
 import net.hecco.subterrous.definition.block.PottedCitrineRoseBlock;
 import net.hecco.subterrous.definition.block.CrystalTorchBlock;
 import net.hecco.subterrous.definition.block.CrystalWallTorchBlock;
+import net.hecco.subterrous.definition.block.GlassBulbBlock;
 import net.hecco.subterrous.definition.block.RedstoneCrustBlock;
 import net.hecco.subterrous.definition.block.RedstoneBudsBlock;
 import net.hecco.subterrous.definition.block.RedstoneClusterBlock;
@@ -41,11 +42,13 @@ import net.minecraft.world.level.block.LeavesBlock;
 import net.minecraft.world.level.block.RotatedPillarBlock;
 import net.minecraft.world.level.block.SoundType;
 import net.minecraft.world.level.block.state.BlockBehaviour;
+import net.minecraft.world.level.block.state.properties.BlockStateProperties;
 import net.minecraft.world.level.material.MapColor;
 import net.minecraft.world.level.material.PushReaction;
 
 import java.util.ArrayList;
 import java.util.HashMap;
+import java.util.LinkedHashMap;
 import java.util.Map;
 import java.util.function.Supplier;
 
@@ -58,6 +61,7 @@ public final class STBlocks {
     public static final ArrayList<Supplier<Block>> NEEDS_IRON_TOOL = new ArrayList<>();
     public static final ArrayList<Supplier<Block>> NEEDS_DIAMOND_TOOL = new ArrayList<>();
     private static final Map<DyeColor, STBlockFamilyCreator> DYED_MARLSTONE = new HashMap<>();
+    public static final Map<DyeColor, Supplier<Block>> GLASS_BULBS = new LinkedHashMap<>();
 
     public static final Supplier<Block> CONFERVA = STRegistries.registerBlockNoItem(
             "conferva",
@@ -546,7 +550,27 @@ public final class STBlocks {
         }
     }
 
+    private static void registerColoredGlassBulbs() {
+        GLASS_BULBS.put(null, registerBlock(
+                "glass_bulb",
+                Mineables.PICKAXE,
+                () -> new GlassBulbBlock(BlockBehaviour.Properties.copy(Blocks.LANTERN)
+                        .mapColor(MapColor.NONE)
+                        .lightLevel(state -> state.getValue(BlockStateProperties.LIT) ? 12 : 0))
+        ));
+        for (DyeColor color : DyeColor.values()) {
+            GLASS_BULBS.put(color, registerBlock(
+                    color.getName() + "_glass_bulb",
+                    Mineables.PICKAXE,
+                    () -> new GlassBulbBlock(BlockBehaviour.Properties.copy(Blocks.LANTERN)
+                            .mapColor(MapColor.NONE)
+                            .lightLevel(state -> state.getValue(BlockStateProperties.LIT) ? 12 : 0))
+            ));
+        }
+    }
+
     public static void register() {
+        registerColoredGlassBulbs();
         for (DyeColor color : DyeColor.values()) {
             DYED_MARLSTONE.put(color, new STBlockFamilyCreator(SubterrousForge.MOD_ID,
                     color.getName() + "_marlstone",
