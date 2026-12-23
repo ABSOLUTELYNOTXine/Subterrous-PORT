@@ -4,6 +4,9 @@ import net.minecraftforge.common.ForgeConfigSpec;
 
 public final class STConfig {
     public static final ForgeConfigSpec COMMON_SPEC;
+    public static final ForgeConfigSpec CLIENT_SPEC;
+    public static final ForgeConfigSpec.BooleanValue LUCENT_GLASS_GLOW_RENDERING;
+    public static final ForgeConfigSpec.IntValue LUCENT_GLASS_GLOW_RENDER_DISTANCE;
     public static final ForgeConfigSpec.BooleanValue COLORED_LICHENS_GENERATE;
     public static final ForgeConfigSpec.BooleanValue CONFERVA_CAN_GENERATE;
     public static final ForgeConfigSpec.BooleanValue OVERHAULED_LUSH_CAVES_VEGETATION;
@@ -61,6 +64,17 @@ public final class STConfig {
                 .define("glimmering_rosebud_can_generate", true);
         builder.pop();
         COMMON_SPEC = builder.build();
+
+        ForgeConfigSpec.Builder clientBuilder = new ForgeConfigSpec.Builder();
+        clientBuilder.push("rendering");
+        LUCENT_GLASS_GLOW_RENDERING = clientBuilder
+                .comment("Enable the additional near-camera glow pass for Lucent Glass.")
+                .define("lucent_glass_glow_rendering", true);
+        LUCENT_GLASS_GLOW_RENDER_DISTANCE = clientBuilder
+                .comment("Maximum distance at which Lucent Glass uses its additional glow pass.")
+                .defineInRange("lucent_glass_glow_render_distance", 128, 16, 256);
+        clientBuilder.pop();
+        CLIENT_SPEC = clientBuilder.build();
     }
 
     private STConfig() {
