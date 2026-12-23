@@ -162,7 +162,7 @@ The draft branch `port/noncombat-worldgen-and-foundation` tracks additional Forg
 
 ### Verification state
 
-- Windows GitHub Actions CI #143: `clean build` passed for the complete current draft branch at commit `a9a3f34e23d7df6211117bc76c63ea26e177e7f3` using Java 17 and Forge 47.4.28. This run includes geological modifiers, Citrine/Ametrine blocks and geodes, Glimmering Rosebud/Citrine Rose visual growth, crystal loot/25 recipes, and the Raw Wolfram/Marl material progression.
+- Windows GitHub Actions CI #150: `clean build` passed for the current draft branch at commit `6d345b157241273d7e945203b8a28583b1d13036` using Java 17 and Forge 47.4.28. This run includes geological modifiers, Citrine/Ametrine blocks and geodes, Glimmering Rosebud/Citrine Rose visual growth, crystal loot/25 recipes, and Raw Wolfram/Marl material progression. It also fixes two Forge 1.20.1 method-visibility errors in the redstone growth blocks and restores the source default of disabled budding-Ametrine conversion.
 - The JSON resources for azalea selectors, configured/placed features, biome modifiers and tags were also parsed successfully as JSON.
 - This is **BUILT**, not runtime-verified: there has not yet been a client/server launch or a fresh-world inspection of feature placement, block interactions or saved-world behaviour. Those checks remain mandatory before calling these systems complete.
 - Separately, 1N0F CI #568 passes the engine's own tests, but its generated full-Subterrous source set still reports 1,891 compiler diagnostics across 216 Java files, so no generated Forge JAR is claimed. That broad benchmark is not the same source tree as this manually ported Forge branch.
