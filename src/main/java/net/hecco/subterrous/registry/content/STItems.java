@@ -9,6 +9,8 @@ import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.Rarity;
 import net.minecraft.world.item.PlaceOnWaterBlockItem;
+import net.minecraft.core.Direction;
+import net.minecraft.world.item.StandingAndWallBlockItem;
 
 import java.util.function.Supplier;
 
@@ -47,6 +49,37 @@ public final class STItems {
     public static final Supplier<Item> CITRINE_SHARD = STRegistries.registerItem(
             "citrine_shard",
             () -> new Item(new Item.Properties())
+    );
+
+    public static final Supplier<Item> AMETHYST_TORCH = STRegistries.registerItem(
+            "amethyst_torch",
+            () -> new StandingAndWallBlockItem(STBlocks.AMETHYST_TORCH.get(),
+                    STBlocks.AMETHYST_WALL_TORCH.get(), new Item.Properties(), Direction.DOWN)
+    );
+    public static final Supplier<Item> CITRINE_TORCH = STRegistries.registerItem(
+            "citrine_torch",
+            () -> new StandingAndWallBlockItem(STBlocks.CITRINE_TORCH.get(),
+                    STBlocks.CITRINE_WALL_TORCH.get(), new Item.Properties(), Direction.DOWN)
+    );
+    public static final Supplier<Item> QUARTZ_TORCH = STRegistries.registerItem(
+            "quartz_torch",
+            () -> new StandingAndWallBlockItem(STBlocks.QUARTZ_TORCH.get(),
+                    STBlocks.QUARTZ_WALL_TORCH.get(), new Item.Properties(), Direction.DOWN)
+    );
+    public static final Supplier<Item> EMERALD_TORCH = STRegistries.registerItem(
+            "emerald_torch",
+            () -> new StandingAndWallBlockItem(STBlocks.EMERALD_TORCH.get(),
+                    STBlocks.EMERALD_WALL_TORCH.get(), new Item.Properties(), Direction.DOWN)
+    );
+    public static final Supplier<Item> DIAMOND_TORCH = STRegistries.registerItem(
+            "diamond_torch",
+            () -> new StandingAndWallBlockItem(STBlocks.DIAMOND_TORCH.get(),
+                    STBlocks.DIAMOND_WALL_TORCH.get(), new Item.Properties(), Direction.DOWN)
+    );
+    public static final Supplier<Item> LAPIS_TORCH = STRegistries.registerItem(
+            "lapis_torch",
+            () -> new StandingAndWallBlockItem(STBlocks.LAPIS_TORCH.get(),
+                    STBlocks.LAPIS_WALL_TORCH.get(), new Item.Properties(), Direction.DOWN)
     );
 
     public static final Supplier<Item> MARL_BALL = STRegistries.registerItem(

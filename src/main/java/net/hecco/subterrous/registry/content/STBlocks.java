@@ -17,6 +17,8 @@ import net.hecco.subterrous.definition.block.CitrineClusterBlock;
 import net.hecco.subterrous.definition.block.CitrineRoseCropBlock;
 import net.hecco.subterrous.definition.block.CitrineRoseBlock;
 import net.hecco.subterrous.definition.block.PottedCitrineRoseBlock;
+import net.hecco.subterrous.definition.block.CrystalTorchBlock;
+import net.hecco.subterrous.definition.block.CrystalWallTorchBlock;
 import net.hecco.subterrous.definition.block.RedstoneCrustBlock;
 import net.hecco.subterrous.definition.block.RedstoneBudsBlock;
 import net.hecco.subterrous.definition.block.RedstoneClusterBlock;
@@ -194,6 +196,80 @@ public final class STBlocks {
                     BlockBehaviour.Properties.copy(Blocks.FLOWER_POT)
                             .randomTicks()
                             .lightLevel(state -> state.getValue(PottedCitrineRoseBlock.CHARGES)))
+    );
+
+    // CRYSTAL TORCHES
+    public static final Supplier<Block> AMETHYST_TORCH = STRegistries.registerBlockNoItem(
+            "amethyst_torch",
+            () -> new CrystalTorchBlock(STParticles.AMETHYST_GLEAM,
+                    BlockBehaviour.Properties.copy(Blocks.TORCH)
+                            .sound(STSounds.GEM_TORCH.get()).lightLevel(state -> 12))
+    );
+    public static final Supplier<Block> AMETHYST_WALL_TORCH = STRegistries.registerBlockNoItem(
+            "amethyst_wall_torch",
+            () -> new CrystalWallTorchBlock(STParticles.AMETHYST_GLEAM,
+                    BlockBehaviour.Properties.copy(Blocks.WALL_TORCH)
+                            .sound(STSounds.GEM_TORCH.get()).lightLevel(state -> 12))
+    );
+    public static final Supplier<Block> CITRINE_TORCH = STRegistries.registerBlockNoItem(
+            "citrine_torch",
+            () -> new CrystalTorchBlock(STParticles.CITRINE_GLEAM,
+                    BlockBehaviour.Properties.copy(Blocks.TORCH)
+                            .sound(STSounds.GEM_TORCH.get()).lightLevel(state -> 13))
+    );
+    public static final Supplier<Block> CITRINE_WALL_TORCH = STRegistries.registerBlockNoItem(
+            "citrine_wall_torch",
+            () -> new CrystalWallTorchBlock(STParticles.CITRINE_GLEAM,
+                    BlockBehaviour.Properties.copy(Blocks.WALL_TORCH)
+                            .sound(STSounds.GEM_TORCH.get()).lightLevel(state -> 13))
+    );
+    public static final Supplier<Block> QUARTZ_TORCH = STRegistries.registerBlockNoItem(
+            "quartz_torch",
+            () -> new CrystalTorchBlock(STParticles.QUARTZ_GLEAM,
+                    BlockBehaviour.Properties.copy(Blocks.TORCH)
+                            .sound(STSounds.GEM_TORCH.get()).lightLevel(state -> 12))
+    );
+    public static final Supplier<Block> QUARTZ_WALL_TORCH = STRegistries.registerBlockNoItem(
+            "quartz_wall_torch",
+            () -> new CrystalWallTorchBlock(STParticles.QUARTZ_GLEAM,
+                    BlockBehaviour.Properties.copy(Blocks.WALL_TORCH)
+                            .sound(STSounds.GEM_TORCH.get()).lightLevel(state -> 12))
+    );
+    public static final Supplier<Block> EMERALD_TORCH = STRegistries.registerBlockNoItem(
+            "emerald_torch",
+            () -> new CrystalTorchBlock(STParticles.EMERALD_GLEAM,
+                    BlockBehaviour.Properties.copy(Blocks.TORCH)
+                            .sound(STSounds.GEM_TORCH.get()).lightLevel(state -> 12))
+    );
+    public static final Supplier<Block> EMERALD_WALL_TORCH = STRegistries.registerBlockNoItem(
+            "emerald_wall_torch",
+            () -> new CrystalWallTorchBlock(STParticles.EMERALD_GLEAM,
+                    BlockBehaviour.Properties.copy(Blocks.WALL_TORCH)
+                            .sound(STSounds.GEM_TORCH.get()).lightLevel(state -> 12))
+    );
+    public static final Supplier<Block> DIAMOND_TORCH = STRegistries.registerBlockNoItem(
+            "diamond_torch",
+            () -> new CrystalTorchBlock(STParticles.DIAMOND_GLEAM,
+                    BlockBehaviour.Properties.copy(Blocks.TORCH)
+                            .sound(STSounds.GEM_TORCH.get()).lightLevel(state -> 12))
+    );
+    public static final Supplier<Block> DIAMOND_WALL_TORCH = STRegistries.registerBlockNoItem(
+            "diamond_wall_torch",
+            () -> new CrystalWallTorchBlock(STParticles.DIAMOND_GLEAM,
+                    BlockBehaviour.Properties.copy(Blocks.WALL_TORCH)
+                            .sound(STSounds.GEM_TORCH.get()).lightLevel(state -> 12))
+    );
+    public static final Supplier<Block> LAPIS_TORCH = STRegistries.registerBlockNoItem(
+            "lapis_torch",
+            () -> new CrystalTorchBlock(STParticles.LAPIS_GLEAM,
+                    BlockBehaviour.Properties.copy(Blocks.TORCH)
+                            .sound(STSounds.GEM_TORCH.get()).lightLevel(state -> 12))
+    );
+    public static final Supplier<Block> LAPIS_WALL_TORCH = STRegistries.registerBlockNoItem(
+            "lapis_wall_torch",
+            () -> new CrystalWallTorchBlock(STParticles.LAPIS_GLEAM,
+                    BlockBehaviour.Properties.copy(Blocks.WALL_TORCH)
+                            .sound(STSounds.GEM_TORCH.get()).lightLevel(state -> 12))
     );
 
     public static final Supplier<Block> GLOW_ISIDIA = registerBlock(
