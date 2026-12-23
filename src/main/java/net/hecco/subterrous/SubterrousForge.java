@@ -1,6 +1,7 @@
 package net.hecco.subterrous;
 
 import net.hecco.subterrous.registry.STRegistries;
+import net.hecco.subterrous.registry.content.STBlockEntities;
 import net.hecco.subterrous.registry.STBiomeModifiers;
 import net.hecco.subterrous.config.STConfig;
 import net.minecraftforge.fml.ModLoadingContext;
@@ -25,10 +26,12 @@ public final class SubterrousForge {
         STSounds.register();
         STParticles.register();
         STBlocks.register();
+        STBlockEntities.register();
         STItems.register();
         STCreativeTabs.register();
         var modBus = FMLJavaModLoadingContext.get().getModEventBus();
         ModLoadingContext.get().registerConfig(ModConfig.Type.COMMON, STConfig.COMMON_SPEC);
+        ModLoadingContext.get().registerConfig(ModConfig.Type.CLIENT, STConfig.CLIENT_SPEC);
         STWorldgenFeatures.register(modBus);
         STBiomeModifiers.register(modBus);
         STRegistries.registerAll(modBus);
