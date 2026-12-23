@@ -67,6 +67,10 @@ public final class STCreativeTabs {
                 output.accept(STBlocks.CHISELED_AMETRINE.get());
                 output.accept(STBlocks.GLIMMERING_ROSEBUD.get());
                 output.accept(STBlocks.CITRINE_ROSE.get());
+                output.accept(STBlocks.REDSTONE_CRUST.get());
+                output.accept(STBlocks.DEEPSLATE_REDSTONE_CRUST.get());
+                output.accept(STBlocks.REDSTONE_BUDS.get());
+                output.accept(STBlocks.REDSTONE_CLUSTER.get());
             })
             .build();
 
