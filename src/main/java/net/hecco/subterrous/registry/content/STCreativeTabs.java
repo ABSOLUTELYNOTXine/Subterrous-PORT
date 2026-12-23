@@ -54,6 +54,7 @@ public final class STCreativeTabs {
                 output.accept(STItems.EMERALD_TORCH.get());
                 output.accept(STItems.DIAMOND_TORCH.get());
                 output.accept(STItems.LAPIS_TORCH.get());
+                STBlocks.GLASS_BULBS.values().forEach(bulb -> output.accept(bulb.get()));
                 output.accept(STItems.MARL_BALL.get());
                 output.accept(STItems.GRAY_BRICK.get());
                 output.accept(STItems.RAW_WOLFRAM.get());
