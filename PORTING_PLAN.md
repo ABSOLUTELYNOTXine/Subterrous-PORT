@@ -172,10 +172,10 @@ The draft branch `port/noncombat-worldgen-and-foundation` tracks additional Forg
 
 ### Verification state
 
-- Windows GitHub Actions CI #151: `clean build` passed for the pre-torch baseline at commit `73c026618c9f7ef56b3f0790850bffae190024c1` using Java 17 and Forge 47.4.28. The later crystal-torch integration is tracked by subsequent CI runs and must pass before this branch can claim a new build baseline. The baseline includes geological modifiers, Citrine/Ametrine blocks and geodes, Glimmering Rosebud/Citrine Rose visual growth, crystal loot/25 recipes, and Raw Wolfram/Marl material progression.
-- The JSON resources for azalea selectors, configured/placed features, biome modifiers and tags were also parsed successfully as JSON.
-- This is **BUILT**, not runtime-verified: there has not yet been a client/server launch or a fresh-world inspection of feature placement, block interactions or saved-world behaviour. Those checks remain mandatory before calling these systems complete.
-- Separately, 1N0F CI #584 passes the engine's own tests, but its generated full-Subterrous source set still reports 1,597 compiler diagnostics across 216 Java files, so no generated Forge JAR is claimed. That broad benchmark is not the same source tree as this manually ported Forge branch.
+- Windows GitHub Actions CI #157: `clean build` passed for the manual Forge branch after the crystal-torch and 17 glass-bulb variant integrations, using Java 17 and Forge 47.4.28. The Lucent Glass changes are newer than that build and await their own validation.
+- The JSON resources for azalea selectors, configured/placed features, biome modifiers, tags, glass-bulb variants and crystal torches were parsed before commit.
+- 1N0F CI #590 passed the engine build and unit tests, but the extracted generated-Subterrous compiler report records **FAILED: 1,591 diagnostics across 216 Java files**. The workflow's diagnostic-capture step still concluded successfully; that must not be read as a successful generated-mod compile. No generated Forge JAR was produced.
+- Since CI #585, the 1N0F profile removed five unsupported `GlobalPos` constructors and one exact `Block MapCodec` field/getter pair. The other 1,591 generated-source errors remain unresolved. The MapCodec rule is limited to reviewed benign block classes and leaves all other subclasses untouched.
 
 ## Glass bulb port
 
@@ -184,7 +184,17 @@ The draft branch `port/noncombat-worldgen-and-foundation` tracks additional Forg
 - Added Forge 1.20.1 data resources for all 17 variants: recipes, recipe-unlock advancements, explosion-aware block loot tables, and the `glass_bulbs` block tag. The dye recipes use the matching vanilla stained-glass ingredient and preserve the source three-bulb output.
 - Reused the original generated blockstates, models, item models, textures, sounds and translations from the common resource roots. The generated 1.21.1 data output is converted separately to Forge 1.20.1 recipe, advancement, loot-table and block-tag paths.
 - Omitted the source 1.21.1 MapCodec field and `codec()` override because the Forge 1.20.1 target does not use that block codec API.
-- Redstone timing, waterlogging, drops and all dye variants still require in-game verification. Custom-rendered Lucent Glass remains separate because its renderer and client render-type dependencies need their own port.
+- Redstone timing, waterlogging, drops and all dye variants still require in-game verification.
+
+## Lucent Glass port
+
+- Added the full Lucent Glass block and pane pair with a shared BlockEntity type, retaining the per-block texture identity.
+- Registered the BlockEntity through Forge's DeferredRegister. The generic helper now resolves valid block suppliers inside the deferred factory instead of calling `.get()` before block registration.
+- Added an isolated client-only renderer subscriber, so dedicated servers do not load client renderer classes.
+- Ported the custom translucent blend layer without reflection. Since its required vanilla state constants are protected in Forge 1.20.1, the access is contained in a small RenderStateShard subclass.
+- Added client settings for the additional glow pass (enabled by default) and its render distance (128 blocks by default; configurable from 16 to 256).
+- Reused original common generated models, blockstates, textures, and sound assets. Converted the two crafting recipes, two recipe-unlock advancements, and silk-touch loot tables to Forge 1.20.1 paths and predicates.
+- The client renderer, visual blending, block culling, and config behaviour still require in-game validation on a client; block entity registration also needs a dedicated-server smoke test.
 
 ## Current no-lib target state
 
