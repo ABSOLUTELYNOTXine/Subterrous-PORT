@@ -57,6 +57,7 @@ public final class STCreativeTabs {
                 STBlocks.GLASS_BULBS.values().forEach(bulb -> output.accept(bulb.get()));
                 output.accept(STBlocks.LUCENT_GLASS.get());
                 output.accept(STBlocks.LUCENT_GLASS_PANE.get());
+                output.accept(STBlocks.CALIBRATED_DAYLIGHT_DETECTOR.get());
                 output.accept(STItems.MARL_BALL.get());
                 output.accept(STItems.GRAY_BRICK.get());
                 output.accept(STItems.RAW_WOLFRAM.get());

@@ -22,6 +22,7 @@ import net.hecco.subterrous.definition.block.CrystalWallTorchBlock;
 import net.hecco.subterrous.definition.block.GlassBulbBlock;
 import net.hecco.subterrous.definition.block.LucentGlassBlock;
 import net.hecco.subterrous.definition.block.LucentGlassPaneBlock;
+import net.hecco.subterrous.definition.block.CalibratedDaylightDetectorBlock;
 import net.hecco.subterrous.definition.block.RedstoneCrustBlock;
 import net.hecco.subterrous.definition.block.RedstoneBudsBlock;
 import net.hecco.subterrous.definition.block.RedstoneClusterBlock;
@@ -135,6 +136,11 @@ public final class STBlocks {
             "lucent_glass_pane",
             () -> new LucentGlassPaneBlock(BlockBehaviour.Properties.copy(Blocks.GLASS_PANE)
                     .sound(STSounds.LUCENT_GLASS.get()).lightLevel(state -> 8))
+    );
+
+    public static final Supplier<Block> CALIBRATED_DAYLIGHT_DETECTOR = registerBlock(
+            "calibrated_daylight_detector", Mineables.AXE,
+            () -> new CalibratedDaylightDetectorBlock(BlockBehaviour.Properties.copy(Blocks.DAYLIGHT_DETECTOR))
     );
 
     public static final Supplier<Block> CITRINE_BLOCK = registerBlock(

@@ -172,7 +172,7 @@ The draft branch `port/noncombat-worldgen-and-foundation` tracks additional Forg
 
 ### Verification state
 
-- Windows GitHub Actions CI #157: `clean build` passed for the manual Forge branch after the crystal-torch and 17 glass-bulb variant integrations, using Java 17 and Forge 47.4.28. The Lucent Glass changes are newer than that build and await their own validation.
+- Windows GitHub Actions CI #162: `clean build` passed for the current Forge branch after Lucent Glass integration, using Java 17 and Forge 47.4.28. The calibrated daylight detector changes below are newer and await their own validation.
 - The JSON resources for azalea selectors, configured/placed features, biome modifiers, tags, glass-bulb variants and crystal torches were parsed before commit.
 - 1N0F CI #590 passed the engine build and unit tests, but the extracted generated-Subterrous compiler report records **FAILED: 1,591 diagnostics across 216 Java files**. The workflow's diagnostic-capture step still concluded successfully; that must not be read as a successful generated-mod compile. No generated Forge JAR was produced.
 - Since CI #585, the 1N0F profile removed five unsupported `GlobalPos` constructors and one exact `Block MapCodec` field/getter pair. The other 1,591 generated-source errors remain unresolved. The MapCodec rule is limited to reviewed benign block classes and leaves all other subclasses untouched.
@@ -195,6 +195,15 @@ The draft branch `port/noncombat-worldgen-and-foundation` tracks additional Forg
 - Added client settings for the additional glow pass (enabled by default) and its render distance (128 blocks by default; configurable from 16 to 256).
 - Reused original common generated models, blockstates, textures, and sound assets. Converted the two crafting recipes, two recipe-unlock advancements, and silk-touch loot tables to Forge 1.20.1 paths and predicates.
 - The client renderer, visual blending, block culling, and config behaviour still require in-game validation on a client; block entity registration also needs a dedicated-server smoke test.
+
+## Calibrated daylight detector
+
+- Ported the 12-slot time selector and inversion behaviour to Forge 1.20.1's `BaseEntityBlock` and the 1.20.1 `use(..., InteractionHand, ...)` interaction API.
+- Added a server-side BlockEntity ticker that refreshes the day-time slot every 200 game ticks; signal strength still accounts for sky brightness and dimension sky-darkening.
+- Registered the block and BlockEntity, added it to the dedicated creative tab, and retained the upstream axe mining tag.
+- Reused the common resource blockstate, 24 directional/time models, item model and translation. Converted the shaped recipe, recipe-unlock advancement and explosion-aware loot table to 1.20.1 data paths and schema.
+- Day/night switching, north/south time selection, inversion, light-level output and saved-world behaviour still need in-game verification.
+
 
 ## Current no-lib target state
 
