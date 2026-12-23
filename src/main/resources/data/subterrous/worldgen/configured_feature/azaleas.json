@@ -1,0 +1,24 @@
+{
+  "type": "subterrous:noise_based_selector",
+  "config": {
+    "noise_factor": 80,
+    "noise_seed": 2585292682354,
+    "features": [
+      {
+        "min": -10,
+        "max": -0.2,
+        "feature": "subterrous:azalea_white"
+      },
+      {
+        "min": -0.2,
+        "max": 0.1,
+        "feature": "subterrous:azalea_pink"
+      },
+      {
+        "min": 0.1,
+        "max": 10,
+        "feature": "subterrous:azalea_yellow"
+      }
+    ]
+  }
+}

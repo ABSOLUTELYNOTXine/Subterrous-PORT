@@ -762,5 +762,11 @@
   "variant.minecraft.axolotl.minecraft.6": "Light",
   "variant.minecraft.axolotl.minecraft.7": "Lime",
   "variant.minecraft.axolotl.minecraft.8": "Copper",
-  "variant.minecraft.axolotl.minecraft.9": "Axanthic"
+  "variant.minecraft.axolotl.minecraft.9": "Axanthic",
+  "block.subterrous.amethyst_wall_torch": "Amethyst Wall Torch",
+  "block.subterrous.citrine_wall_torch": "Citrine Wall Torch",
+  "block.subterrous.quartz_wall_torch": "Quartz Wall Torch",
+  "block.subterrous.emerald_wall_torch": "Emerald Wall Torch",
+  "block.subterrous.diamond_wall_torch": "Diamond Wall Torch",
+  "block.subterrous.lapis_wall_torch": "Lapis Wall Torch"
 }

@@ -1,0 +1,47 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_citrine_shard": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "subterrous:citrine_shard"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "subterrous:citrine_torch"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_torch": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:torch"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_citrine_shard",
+      "has_torch"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "subterrous:citrine_torch"
+    ]
+  }
+}

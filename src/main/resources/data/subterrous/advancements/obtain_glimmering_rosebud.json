@@ -1,0 +1,34 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "obtain_glimmering_rosebud": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "subterrous:glimmering_rosebud"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.subterrous.obtain_glimmering_rosebud.description"
+    },
+    "icon": {
+      "item": "subterrous:glimmering_rosebud"
+    },
+    "title": {
+      "translate": "advancement.subterrous.obtain_glimmering_rosebud"
+    }
+  },
+  "requirements": [
+    [
+      "obtain_glimmering_rosebud"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

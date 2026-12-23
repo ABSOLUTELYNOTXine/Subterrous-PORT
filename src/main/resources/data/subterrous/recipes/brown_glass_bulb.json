@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "glass_bulb",
+  "key": {
+    "#": {
+      "item": "minecraft:brown_stained_glass"
+    },
+    "R": {
+      "item": "minecraft:redstone"
+    },
+    "W": {
+      "item": "subterrous:wolfram_nugget"
+    }
+  },
+  "pattern": [
+    " # ",
+    "#R#",
+    " W "
+  ],
+  "result": {
+    "count": 3,
+    "item": "subterrous:brown_glass_bulb"
+  }
+}

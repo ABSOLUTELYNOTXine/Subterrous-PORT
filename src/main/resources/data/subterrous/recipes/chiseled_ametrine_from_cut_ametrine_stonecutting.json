@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "subterrous:cut_ametrine"
+  },
+  "result": {
+    "count": 1,
+    "item": "subterrous:chiseled_ametrine"
+  }
+}

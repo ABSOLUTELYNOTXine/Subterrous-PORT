@@ -1,0 +1,8 @@
+{
+  "type": "forge:add_features",
+  "biomes": "minecraft:stony_shore",
+  "features": [
+    "subterrous:shore_shale"
+  ],
+  "step": "local_modifications"
+}

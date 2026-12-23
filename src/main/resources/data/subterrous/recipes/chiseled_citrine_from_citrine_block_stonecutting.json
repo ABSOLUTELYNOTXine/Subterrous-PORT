@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "subterrous:citrine_block"
+  },
+  "result": {
+    "count": 1,
+    "item": "subterrous:chiseled_citrine"
+  }
+}

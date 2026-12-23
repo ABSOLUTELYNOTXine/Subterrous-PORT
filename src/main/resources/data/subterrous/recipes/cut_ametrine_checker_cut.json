@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "A": {
+      "item": "subterrous:cut_amethyst"
+    },
+    "C": {
+      "item": "subterrous:cut_citrine"
+    }
+  },
+  "pattern": [
+    "AC",
+    "CA"
+  ],
+  "result": {
+    "count": 4,
+    "item": "subterrous:cut_ametrine"
+  }
+}

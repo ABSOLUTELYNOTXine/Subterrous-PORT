@@ -1,0 +1,8 @@
+{
+  "type": "forge:add_features",
+  "biomes": "#minecraft:is_deep_ocean",
+  "features": [
+    "subterrous:disk_ocean_marl"
+  ],
+  "step": "underground_decoration"
+}

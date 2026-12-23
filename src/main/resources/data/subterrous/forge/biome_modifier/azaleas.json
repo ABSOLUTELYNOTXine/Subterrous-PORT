@@ -1,0 +1,9 @@
+{
+  "type": "subterrous:add_features_by_config",
+  "config_value": "overhauledLushCavesVegetation",
+  "biomes": "minecraft:lush_caves",
+  "features": [
+    "subterrous:azaleas"
+  ],
+  "step": "underground_decoration"
+}
