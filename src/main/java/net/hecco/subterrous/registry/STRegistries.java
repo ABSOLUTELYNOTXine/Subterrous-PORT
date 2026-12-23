@@ -111,10 +111,12 @@ public final class STRegistries {
             BlockEntityType.BlockEntitySupplier<T> factory,
             Supplier<? extends Block>... validBlocks
     ) {
-        Block[] blocks = Arrays.stream(validBlocks).map(Supplier::get).toArray(Block[]::new);
         return (RegistryObject<BlockEntityType<T>>) (RegistryObject<?>) BLOCK_ENTITY_TYPES.register(
                 id,
-                () -> BlockEntityType.Builder.of(factory, blocks).build(null)
+                () -> {
+                    Block[] blocks = Arrays.stream(validBlocks).map(Supplier::get).toArray(Block[]::new);
+                    return BlockEntityType.Builder.of(factory, blocks).build(null);
+                }
         );
     }
 
